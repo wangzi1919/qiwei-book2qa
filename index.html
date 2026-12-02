@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>启微书证 · 现当代文学跨教材页码库</title>
+  <meta name="description" content="启微书证（qiweibook.cn）：综合钱理群、程光炜、洪子诚、陈思和四部现当代文学核心教材，为高频考研真题提供跨书整合示范稿、精确印刷页码定位与跨教材视角取舍说明。" />
+  <meta name="theme-color" content="#FAF8F4" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23B44332'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23FAF8F4' font-family='serif' font-size='28' font-weight='700'%3E启微%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="./assets/style.css" />
+</head>
+<body>
+  <!-- 顶部导航 -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#/" class="brand" id="brandHomeLink" aria-label="返回启微书证首页">
+        <span class="seal" aria-hidden="true">启微</span>
+        <span class="brand-text">
+          <span class="brand-title">启微书证</span>
+          <span class="brand-sub">现当代文学跨教材页码库</span>
+        </span>
+      </a>
+      <nav class="header-actions" aria-label="站点导航">
+        <button type="button" class="btn btn-ghost" id="openRequestBtn">
+          <span class="dot-live" aria-hidden="true"></span>
+          留言点题
+        </button>
+        <button type="button" class="btn btn-outline" id="openAboutBtn">关于核验</button>
+        <a href="#" class="btn btn-subtle" id="githubHeaderLink" target="_blank" rel="noopener noreferrer" title="GitHub 开源仓库">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+          </svg>
+          <span class="hide-xs">GitHub</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-wrap">
+    <!-- 列表首页视图 -->
+    <section id="listView" class="view-section">
+      <!-- 首屏导语 -->
+      <div class="hero">
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <p class="hero-kicker">持续日更 · 开源免费 · 仅含脱敏页码指针</p>
+            <h1 class="hero-title">句句有本，精确到教材原页</h1>
+            <p class="hero-desc">
+              综合<strong>钱理群、程光炜、洪子诚、陈思和</strong>四部现当代文学核心教材，为高频考研真题提供跨书整合示范稿、精确印刷页码定位与跨教材视角取舍，帮你省去翻四本书找对应页码的苦力。
+            </p>
+          </div>
+          <div class="stats-grid" id="statsGrid" aria-label="题库核验统计">
+            <div class="stat-card">
+              <div class="stat-num" id="statQuestions">--</div>
+              <div class="stat-label">已核验真题</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-num" id="statCitations">--</div>
+              <div class="stat-label">精确页码核验</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-num" id="statCrossBook">--</div>
+              <div class="stat-label">跨教材综合率</div>
+            </div>
+            <div class="stat-card">
+              <div class="stat-num" id="statUpdated">--</div>
+              <div class="stat-label">最近更新日期</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 搜索与筛选区 -->
+      <div class="container controls-wrap">
+        <div class="search-box">
+          <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input
+            type="search"
+            id="searchInput"
+            class="search-input"
+            placeholder="搜索考点、作家、作品或题干，如：九叶诗派、穆旦、汪曾祺、北京书写、市场…"
+            autocomplete="off"
+          />
+          <button type="button" id="clearSearchBtn" class="clear-search-btn hidden" aria-label="清空搜索">✕</button>
+        </div>
+
+        <div class="filter-rows">
+          <div class="filter-group">
+            <span class="filter-label">题型</span>
+            <div class="chip-list" id="formFilters"></div>
+          </div>
+          <div class="filter-group">
+            <span class="filter-label">教材</span>
+            <div class="chip-list" id="bookFilters"></div>
+          </div>
+        </div>
+
+        <div class="list-status-bar">
+          <span id="resultCountText">正在加载题库…</span>
+          <button type="button" id="resetFiltersBtn" class="link-btn hidden">重置筛选</button>
+        </div>
+      </div>
+
+      <!-- 题目卡片列表 -->
+      <div class="container">
+        <div id="questionGrid" class="question-grid" aria-live="polite"></div>
+        <div id="emptyState" class="empty-state hidden">
+          <p class="empty-title">暂未检索到匹配的真题</p>
+          <p class="empty-sub">换个关键词试试，或点击右上角「留言点题」，优先为你翻遍四本教材加入下一批更新。</p>
+          <button type="button" class="btn btn-primary" id="emptyRequestBtn">去留言点题</button>
+        </div>
+      </div>
+
+      <!-- 教材版本说明卡 -->
+      <div class="container books-band">
+        <div class="section-head">
+          <h2>本库对齐的四部核心教材版本</h2>
+          <p>页码严格对应以下出版版次的印刷页码；若你手头是其他版次，可按章节名快速定位。</p>
+        </div>
+        <div id="booksCatalogGrid" class="books-catalog-grid"></div>
+      </div>
+    </section>
+
+    <!-- 沉浸阅读详情视图 -->
+    <section id="detailView" class="view-section hidden" aria-live="polite">
+      <!-- 吸顶阅读控制栏 -->
+      <div class="detail-sticky-bar">
+        <div class="container detail-bar-inner">
+          <button type="button" class="btn btn-ghost back-btn" id="backToListBtn">
+            ← 返回题库
+          </button>
+
+          <div class="mode-switch" role="tablist" aria-label="阅读模式切换">
+            <button type="button" class="mode-btn active" data-mode="cited" role="tab" aria-selected="true">
+              书证页码版
+            </button>
+            <button type="button" class="mode-btn" data-mode="clean" role="tab" aria-selected="false">
+              纯背诵版
+            </button>
+          </div>
+
+          <div class="detail-bar-right">
+            <button type="button" class="btn btn-outline copy-btn" id="copyCleanBtn">复制背诵稿</button>
+          </div>
+        </div>
+      </div>
+
+      <article class="container detail-article">
+        <header class="detail-header">
+          <div class="detail-meta-row" id="detailMetaRow"></div>
+          <h1 class="detail-title" id="detailTitle"></h1>
+          <div class="detail-verify-strip" id="detailVerifyStrip"></div>
+          <p class="mode-tip" id="modeTip">
+            提示：点击正文中的教材页码胶囊（如 <span class="sample-pill">钱 P511</span>）可查看完整版次与章节；上方可随时切换「纯背诵版」。
+          </p>
+        </header>
+
+        <!-- 答案正文 -->
+        <div class="answer-paper">
+          <div id="detailAnswerBody" class="answer-body"></div>
+        </div>
+
+        <!-- 按教材汇总的页码速查表 -->
+        <section class="detail-block" aria-labelledby="pageIndexHeading">
+          <div class="block-header">
+            <h2 id="pageIndexHeading">本题四本教材页码速查</h2>
+            <span class="block-hint">按教材聚合去重，方便翻书直达对应页</span>
+          </div>
+          <div id="detailBookGroups" class="book-groups-grid"></div>
+        </section>
+
+        <!-- 跨教材视角取舍 -->
+        <section class="detail-block notes-block" aria-labelledby="notesHeading">
+          <div class="block-header">
+            <h2 id="notesHeading">跨教材视角取舍说明</h2>
+            <span class="block-hint">多部文学史口径差异与整合逻辑</span>
+          </div>
+          <div id="detailNotesBody" class="notes-body"></div>
+        </section>
+
+        <!-- 可折叠的逐条书证核验明细 -->
+        <section class="detail-block">
+          <details class="cite-details" id="citeDetailsEl">
+            <summary class="cite-details-summary">
+              <span>展开逐条书证核验指针清单</span>
+              <span class="cite-details-count" id="detailCiteCount"></span>
+            </summary>
+            <ol id="detailAllCitations" class="all-citations-list"></ol>
+          </details>
+        </section>
+
+        <!-- 上一题 / 下一题 -->
+        <nav class="detail-pager" aria-label="题目切换">
+          <button type="button" class="pager-btn" id="prevQuestionBtn"></button>
+          <button type="button" class="pager-btn pager-next" id="nextQuestionBtn"></button>
+        </nav>
+
+        <!-- 点题卡片 -->
+        <div class="inline-cta">
+          <div>
+            <strong>有其他真题卡壳，或想查某位作家的跨书页码？</strong>
+            <p>留言题干，优先排进下一批翻书更新到本页。</p>
+          </div>
+          <button type="button" class="btn btn-primary" id="detailRequestBtn">去留言点题</button>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <!-- 书证页码浮卡（点击正文中任意页码胶囊触发） -->
+  <div id="citePopoverBackdrop" class="popover-backdrop hidden" aria-hidden="true"></div>
+  <aside id="citePopover" class="cite-popover hidden" role="dialog" aria-modal="false" aria-labelledby="popoverTitle">
+    <div class="popover-head">
+      <span class="popover-badge" id="popoverBadge"></span>
+      <button type="button" class="popover-close" id="closePopoverBtn" aria-label="关闭书证浮卡">✕</button>
+    </div>
+    <h3 class="popover-title" id="popoverTitle"></h3>
+    <p class="popover-meta" id="popoverMeta"></p>
+    <div class="popover-loc">
+      <div class="popover-loc-item">
+        <span class="loc-label">印刷页码</span>
+        <strong id="popoverPage" class="loc-value"></strong>
+      </div>
+      <div class="popover-loc-item">
+        <span class="loc-label">所在章节</span>
+        <strong id="popoverChapter" class="loc-value"></strong>
+      </div>
+    </div>
+    <p class="popover-foot">为尊重教材著作权，本站仅提供脱敏印刷页码与章节指针，请对照正版纸质教材核读。</p>
+  </aside>
+
+  <!-- 留言点题弹窗 -->
+  <div id="requestModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="requestModalTitle">
+    <div class="modal-backdrop" data-close-modal="requestModal"></div>
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="requestModalTitle">留言点题 · 优先插队翻书</h2>
+        <button type="button" class="popover-close" data-close-modal="requestModal" aria-label="关闭弹窗">✕</button>
+      </div>
+      <div class="modal-body">
+        <p>目前优先覆盖<strong>中国现当代文学</strong>高频名校考研真题（钱理群 / 程光炜 / 洪子诚 / 陈思和四部核心教材体系全通用）。</p>
+        <div class="step-cards">
+          <div class="step-item">
+            <span class="step-no">方式一</span>
+            <div>
+              <strong>小红书评论区直接留题干（最快）</strong>
+              <p>在博主置顶日更笔记评论区留下「高校/年份（如有）+ 完整题干」，每批日更优先插队，上线后会在评论区 @ 你通知。</p>
+            </div>
+          </div>
+          <div class="step-item">
+            <span class="step-no">方式二</span>
+            <div>
+              <strong>GitHub 仓库提 Issue 点题 / 纠错</strong>
+              <p>如果你熟悉 GitHub，欢迎在 <a id="modalGithubIssueLink" href="#" target="_blank" rel="noopener noreferrer">qiwei-book2qa Issues</a> 提交点题或指出任何表述可商榷之处。</p>
+            </div>
+          </div>
+        </div>
+        <p class="modal-note">
+          注：本站所有题目均为公益开源整理，不售卖课程或内部资料，也欢迎高校师生与教研同行批评指正。
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 关于核验与方法说明弹窗（后台透明 AI） -->
+  <div id="aboutModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="aboutModalTitle">
+    <div class="modal-backdrop" data-close-modal="aboutModal"></div>
+    <div class="modal-card">
+      <div class="modal-head">
+        <h2 id="aboutModalTitle">关于「启微书证」与页码核验机制</h2>
+        <button type="button" class="popover-close" data-close-modal="aboutModal" aria-label="关闭弹窗">✕</button>
+      </div>
+      <div class="modal-body">
+        <p><strong>为什么要做「启微书证」？</strong></p>
+        <p>现当代文学考研复习中，同一个作家或思潮往往分散在钱理群、程光炜、洪子诚、陈思和四部教材的不同章节里；而直接拿通用 AI 写论述题，又经常出现套话空泛、胡编作品与页码的问题。</p>
+        <p><strong>跨书页码是怎么生成的？</strong></p>
+        <p>本站跨四本教材的页码检索与初稿，由作者自研的<strong>只读教材翻书核验程序（Qiwei Harness）</strong>完成——程序强制模型像查图书馆一样检索目录、阅读原文段落、逐句绑定出处并通过离线机械核验（严禁脱离教材编造），再经作者人工抽检复核后，以脱敏页码指针形式开源发布。</p>
+        <p><strong>定位边界与版权协议</strong></p>
+        <p>本站定位为开源的<strong>「教材页码定位器」与「跨书综合示范本」</strong>，旨在帮学习者省去翻找页码的苦力，不能替代系统读书与导师指导。全站不含任何教材原文，采用 <strong>CC BY-NC-SA 4.0</strong> 协议，仅供个人学习交流、严禁商业挪用。</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 全局轻提示 -->
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <!-- 页脚（版权与后台透明说明） -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>启微书证 · qiweibook.cn</strong>
+        <p>基于公开真题与个人正版教材页码索引构建，由只读教材翻书核验工具辅助检索、程序逐句核验页码并经人工复核发布。</p>
+      </div>
+      <div class="footer-legal">
+        <p>对外仅展示《书名·版次·页码·章节》指针，不含任何教材原文 · 采用 <strong>CC BY-NC-SA 4.0</strong> 协议，仅供学习交流、严禁商用 · 欢迎高校师生与教研同行指正交流。</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 兼容本地 file:// 预览的脱敏数据包，HTTP 环境下优先走 fetch -->
+  <script src="./data/bundle.js"></script>
+  <script src="./assets/app.js"></script>
+</body>
+</html>

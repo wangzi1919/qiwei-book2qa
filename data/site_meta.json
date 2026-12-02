@@ -1,0 +1,71 @@
+{
+  "brand": "启微书证",
+  "subtitle": "现当代文学跨教材页码库",
+  "domain": "qiweibook.cn",
+  "repo": "qiwei-book2qa",
+  "license": "CC BY-NC-SA 4.0",
+  "updated_at": "2026-12-02 23:57",
+  "stats": {
+    "total_questions": 15,
+    "total_exact_citations": 400,
+    "total_citations": 400,
+    "cross_book_questions": 15,
+    "cross_book_ratio": 1.0,
+    "form_counts": {
+      "简答": 6,
+      "名词解释": 5,
+      "论述": 3,
+      "主观题": 1
+    }
+  },
+  "books": [
+    {
+      "book_id": "qianliqu-sanshinian-3e2024",
+      "short": "钱理群《现代文学三十年》",
+      "abbr": "钱",
+      "color": "indigo",
+      "order": 1,
+      "title": "中国现代文学三十年（第三版）",
+      "authors": "钱理群、温儒敏、吴福辉",
+      "edition": "第3版，北京大学出版社 2024",
+      "field": "中国现代文学",
+      "question_count": 12
+    },
+    {
+      "book_id": "chengguangwei-xiandai-3e",
+      "short": "程光炜《现代文学史》",
+      "abbr": "程",
+      "color": "teal",
+      "order": 2,
+      "title": "中国现代文学史（第三版）",
+      "authors": "程光炜、刘勇、吴晓东、孔庆东、郜元宝",
+      "edition": "第三版，北京大学出版社 2011",
+      "field": "中国现代文学",
+      "question_count": 12
+    },
+    {
+      "book_id": "hongzicheng-dangdai-revised",
+      "short": "洪子诚《当代文学史》",
+      "abbr": "洪",
+      "color": "crimson",
+      "order": 3,
+      "title": "中国当代文学史（修订版）",
+      "authors": "洪子诚",
+      "edition": "第2版，北京大学出版社 2007",
+      "field": "中国当代文学",
+      "question_count": 12
+    },
+    {
+      "book_id": "chensihe-dangdai-2e",
+      "short": "陈思和《当代文学史教程》",
+      "abbr": "陈",
+      "color": "ochre",
+      "order": 4,
+      "title": "中国当代文学史教程（第二版）",
+      "authors": "陈思和",
+      "edition": "第2版，复旦大学出版社 2005",
+      "field": "中国当代文学",
+      "question_count": 11
+    }
+  ]
+}
