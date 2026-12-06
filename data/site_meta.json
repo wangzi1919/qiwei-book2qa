@@ -4,19 +4,19 @@
   "domain": "qiweibook.cn",
   "repo": "qiwei-book2qa",
   "license": "CC BY-NC-SA 4.0",
-  "updated_at": "2026-12-05 12:30",
+  "updated_at": "2026-12-06 16:05",
   "stats": {
-    "total_questions": 59,
-    "total_exact_citations": 1237,
-    "total_citations": 1237,
-    "cross_book_questions": 59,
-    "cross_book_ratio": 1.0,
+    "total_questions": 90,
+    "total_exact_citations": 1776,
+    "total_citations": 1778,
+    "cross_book_questions": 88,
+    "cross_book_ratio": 0.9778,
     "form_counts": {
       "简答": 18,
       "名词解释": 5,
-      "论述": 18,
-      "主观题": 15,
-      "比较": 3
+      "论述": 19,
+      "主观题": 44,
+      "比较": 4
     }
   },
   "books": [
@@ -30,7 +30,7 @@
       "authors": "钱理群、温儒敏、吴福辉",
       "edition": "第3版，北京大学出版社 2024",
       "field": "中国现代文学",
-      "question_count": 38
+      "question_count": 59
     },
     {
       "book_id": "chengguangwei-xiandai-3e",
@@ -42,7 +42,7 @@
       "authors": "程光炜、刘勇、吴晓东、孔庆东、郜元宝",
       "edition": "第三版，北京大学出版社 2011",
       "field": "中国现代文学",
-      "question_count": 36
+      "question_count": 57
     },
     {
       "book_id": "hongzicheng-dangdai-revised",
@@ -54,7 +54,7 @@
       "authors": "洪子诚",
       "edition": "第2版，北京大学出版社 2007",
       "field": "中国当代文学",
-      "question_count": 42
+      "question_count": 62
     },
     {
       "book_id": "chensihe-dangdai-2e",
@@ -66,7 +66,7 @@
       "authors": "陈思和",
       "edition": "第2版，复旦大学出版社 2005",
       "field": "中国当代文学",
-      "question_count": 36
+      "question_count": 50
     }
   ]
 }
