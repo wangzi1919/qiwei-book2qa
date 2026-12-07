@@ -397,6 +397,26 @@ button {
   border-color: var(--primary);
 }
 
+.filter-select {
+  height: 32px;
+  max-width: 100%;
+  padding: 0 28px 0 12px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text-secondary);
+  font-size: 13px;
+  outline: none;
+  cursor: pointer;
+  transition: border-color 0.15s ease, color 0.15s ease;
+}
+
+.filter-select:hover,
+.filter-select:focus {
+  border-color: var(--primary);
+  color: var(--text);
+}
+
 .book-dot {
   width: 8px;
   height: 8px;

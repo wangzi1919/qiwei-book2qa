@@ -14,6 +14,7 @@
     search: "",
     formFilter: "全部",
     bookFilter: "全部",
+    schoolFilter: "全部",
     currentId: null,
     readMode: "cited", // 'cited' | 'clean'
   };
@@ -31,6 +32,8 @@
     clearSearchBtn: $("clearSearchBtn"),
     formFilters: $("formFilters"),
     bookFilters: $("bookFilters"),
+    schoolFilterGroup: $("schoolFilterGroup"),
+    schoolFilterSelect: $("schoolFilterSelect"),
     resultCountText: $("resultCountText"),
     resetFiltersBtn: $("resetFiltersBtn"),
     questionGrid: $("questionGrid"),
@@ -147,14 +150,39 @@
       .join("");
   }
 
+  function getDisplayForm(q) {
+    return q.display_form || q.effective_form || q.form || "论述";
+  }
+
+  function formatSchoolsCard(schools) {
+    const arr = Array.isArray(schools) ? schools.filter(Boolean) : [];
+    if (!arr.length) return "公开真题";
+    if (arr.length <= 2) return arr.join(" / ");
+    return `${arr.slice(0, 2).join(" / ")} 等${arr.length}校`;
+  }
+
   function renderFilters() {
-    const formOrder = ["全部", "论述", "比较", "简答", "名词解释", "主观题"];
-    const counts = state.meta?.stats?.form_counts || {};
-    const availableForms = formOrder.filter((f) => f === "全部" || counts[f] > 0);
+    const formCounts = {};
+    const schoolCounts = {};
+    for (const q of state.questions) {
+      const df = getDisplayForm(q);
+      formCounts[df] = (formCounts[df] || 0) + 1;
+      for (const sc of q.schools || []) {
+        if (sc) schoolCounts[sc] = (schoolCounts[sc] || 0) + 1;
+      }
+    }
+
+    const preferredOrder = ["论述", "比较", "简答", "名词解释", "主观题"];
+    const extraForms = Object.keys(formCounts).filter((f) => !preferredOrder.includes(f));
+    const availableForms = [
+      "全部",
+      ...preferredOrder.filter((f) => formCounts[f] > 0),
+      ...extraForms,
+    ];
 
     els.formFilters.innerHTML = availableForms
       .map((f) => {
-        const countLabel = f === "全部" ? state.questions.length : counts[f];
+        const countLabel = f === "全部" ? state.questions.length : formCounts[f];
         const active = state.formFilter === f ? "active" : "";
         return `<button type="button" class="chip ${active}" data-form="${escapeHtml(f)}">${escapeHtml(f)} <span>${countLabel}</span></button>`;
       })
@@ -172,21 +200,42 @@
       }),
     ];
     els.bookFilters.innerHTML = bookChips.join("");
+
+    const sortedSchools = Object.entries(schoolCounts).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "zh-CN"));
+    if (sortedSchools.length >= 2 && els.schoolFilterGroup && els.schoolFilterSelect) {
+      els.schoolFilterGroup.classList.remove("hidden");
+      const opts = [
+        `<option value="全部">全部院校（${sortedSchools.length} 所 · ${state.questions.length} 题）</option>`,
+        ...sortedSchools.map(
+          ([sc, cnt]) => `<option value="${escapeHtml(sc)}">${escapeHtml(sc)}（${cnt} 题）</option>`
+        ),
+      ];
+      els.schoolFilterSelect.innerHTML = opts.join("");
+      els.schoolFilterSelect.value = schoolCounts[state.schoolFilter] ? state.schoolFilter : "全部";
+    } else if (els.schoolFilterGroup) {
+      els.schoolFilterGroup.classList.add("hidden");
+    }
   }
 
   function applyFilters() {
     const kw = state.search.trim().toLowerCase();
     state.filtered = state.questions.filter((q) => {
-      if (state.formFilter !== "全部" && q.form !== state.formFilter) return false;
+      const df = getDisplayForm(q);
+      if (state.formFilter !== "全部" && df !== state.formFilter) return false;
       if (state.bookFilter !== "全部") {
         const hasBook = (q.book_groups || []).some((bg) => bg.book_id === state.bookFilter);
         if (!hasBook) return false;
+      }
+      if (state.schoolFilter !== "全部") {
+        const hasSchool = (q.schools || []).includes(state.schoolFilter);
+        if (!hasSchool) return false;
       }
       if (kw) {
         const hay = [
           q.question,
           q.short_topic,
           q.form,
+          df,
           String(q.year || ""),
           ...(q.schools || []),
           stripCitations((q.answer_paragraphs || []).join(" ")),
@@ -199,7 +248,11 @@
       return true;
     });
 
-    const isFiltered = Boolean(kw) || state.formFilter !== "全部" || state.bookFilter !== "全部";
+    const isFiltered =
+      Boolean(kw) ||
+      state.formFilter !== "全部" ||
+      state.bookFilter !== "全部" ||
+      state.schoolFilter !== "全部";
     els.resetFiltersBtn.classList.toggle("hidden", !isFiltered);
     els.clearSearchBtn.classList.toggle("hidden", !kw);
     els.resultCountText.textContent = isFiltered
@@ -220,7 +273,8 @@
     els.questionGrid.innerHTML = state.filtered
       .map((q) => {
         const excerpt = stripCitations((q.answer_paragraphs || [])[0] || "");
-        const schoolLabel = (q.schools || [])[0] || "名校真题";
+        const schoolLabel = formatSchoolsCard(q.schools);
+        const displayForm = getDisplayForm(q);
         const bookTags = (q.book_groups || [])
           .map(
             (bg) =>
@@ -231,7 +285,7 @@
         <article class="q-card" data-qid="${escapeHtml(q.id)}" tabindex="0" role="button" aria-label="查看真题：${escapeHtml(q.question)}">
           <div class="q-card-top">
             <div class="q-badges">
-              <span class="badge badge-form">${escapeHtml(q.form)}</span>
+              <span class="badge badge-form">${escapeHtml(displayForm)}</span>
               <span class="badge badge-year">${escapeHtml(q.year || "-")} · ${escapeHtml(schoolLabel)}</span>
               <span class="badge badge-universal">全国现当代通用</span>
             </div>
@@ -293,8 +347,9 @@
     }
 
     const schoolLabel = (q.schools || []).join(" / ") || "公开真题";
+    const displayForm = getDisplayForm(q);
     els.detailMetaRow.innerHTML = `
-      <span class="badge badge-form">${escapeHtml(q.form)}</span>
+      <span class="badge badge-form">${escapeHtml(displayForm)}</span>
       <span class="badge badge-year">${escapeHtml(q.year || "-")} · ${escapeHtml(schoolLabel)}</span>
       <span class="badge badge-universal">钱 / 程 / 洪 / 陈 教材体系全通用</span>
       <span class="badge badge-year">编号 ${escapeHtml(q.id)}</span>
@@ -497,11 +552,20 @@
       applyFilters();
     });
 
+    if (els.schoolFilterSelect) {
+      els.schoolFilterSelect.addEventListener("change", (e) => {
+        state.schoolFilter = e.target.value || "全部";
+        applyFilters();
+      });
+    }
+
     els.resetFiltersBtn.addEventListener("click", () => {
       state.search = "";
       state.formFilter = "全部";
       state.bookFilter = "全部";
+      state.schoolFilter = "全部";
       els.searchInput.value = "";
+      if (els.schoolFilterSelect) els.schoolFilterSelect.value = "全部";
       renderFilters();
       applyFilters();
     });

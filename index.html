@@ -82,7 +82,7 @@
             type="search"
             id="searchInput"
             class="search-input"
-            placeholder="搜索考点、作家、作品或题干，如：九叶诗派、穆旦、汪曾祺、北京书写、市场…"
+            placeholder="搜索考点、作家、作品、高校或题干，如：九叶诗派、赵树理、华东师范大学、汪曾祺…"
             autocomplete="off"
           />
           <button type="button" id="clearSearchBtn" class="clear-search-btn hidden" aria-label="清空搜索">✕</button>
@@ -96,6 +96,10 @@
           <div class="filter-group">
             <span class="filter-label">教材</span>
             <div class="chip-list" id="bookFilters"></div>
+          </div>
+          <div class="filter-group hidden" id="schoolFilterGroup">
+            <span class="filter-label">院校</span>
+            <select id="schoolFilterSelect" class="filter-select" aria-label="按院校筛选真题"></select>
           </div>
         </div>
 
