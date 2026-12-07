@@ -351,13 +351,9 @@
     els.detailMetaRow.innerHTML = `
       <span class="badge badge-form">${escapeHtml(displayForm)}</span>
       <span class="badge badge-year">${escapeHtml(q.year || "-")} · ${escapeHtml(schoolLabel)}</span>
-      <span class="badge badge-universal">钱 / 程 / 洪 / 陈 教材体系全通用</span>
-      <span class="badge badge-year">编号 ${escapeHtml(q.id)}</span>
     `;
     els.detailTitle.textContent = q.question;
     els.detailVerifyStrip.innerHTML = `
-      <span class="verify-ok">✓ 页码核验 ${q.stats.exact_citations}/${q.stats.total_citations} 精确匹配</span>
-      <span>跨 ${q.stats.books_count} 部核心教材</span>
       <span>正文约 ${q.answer_chars} 字</span>
       <span>更新于 ${escapeHtml(q.updated_date)}</span>
     `;
