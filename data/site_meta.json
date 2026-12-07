@@ -4,11 +4,11 @@
   "domain": "qiweibook.cn",
   "repo": "qiwei-book2qa",
   "license": "CC BY-NC-SA 4.0",
-  "updated_at": "2026-12-07 13:22",
+  "updated_at": "2026-12-07 16:28",
   "stats": {
     "total_questions": 93,
-    "total_exact_citations": 1854,
-    "total_citations": 1857,
+    "total_exact_citations": 1858,
+    "total_citations": 1861,
     "cross_book_questions": 91,
     "cross_book_ratio": 0.9785,
     "form_counts": {
