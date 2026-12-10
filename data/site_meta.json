@@ -4,33 +4,34 @@
   "domain": "qiweibook.cn",
   "repo": "qiwei-book2qa",
   "license": "CC BY-NC-SA 4.0",
-  "updated_at": "2026-12-09 17:30",
+  "updated_at": "2026-12-10 19:38",
   "stats": {
-    "total_questions": 109,
-    "total_exact_citations": 2388,
-    "total_citations": 2391,
-    "cross_book_questions": 107,
-    "cross_book_ratio": 0.9817,
+    "total_questions": 112,
+    "total_exact_citations": 2475,
+    "total_citations": 2478,
+    "cross_book_questions": 110,
+    "cross_book_ratio": 0.9821,
     "form_counts": {
+      "其他": 4,
       "论述": 29,
-      "其他": 3,
-      "简答": 21,
+      "简答": 23,
       "名词解释": 7,
       "比较": 5,
       "主观题": 44
     },
     "effective_form_counts": {
-      "论述": 57,
-      "简答": 45,
+      "论述": 58,
+      "简答": 47,
       "名词解释": 7
     },
     "display_form_counts": {
-      "论述": 52,
-      "简答": 45,
+      "论述": 53,
+      "简答": 47,
       "名词解释": 7,
       "比较": 5
     },
     "prompt_version_counts": {
+      "v2.4": 3,
       "v2.3": 9,
       "v2.1": 4,
       "v2.1.1-expert-refined": 2,
@@ -40,13 +41,13 @@
     "schools_count": 16,
     "school_counts": {
       "中国人民大学": 91,
+      "北京师范大学": 3,
       "南开大学": 3,
+      "北京大学": 2,
       "安徽师范大学": 2,
       "江南大学": 2,
       "综合高频题": 2,
       "上海外国语大学": 1,
-      "北京大学": 1,
-      "北京师范大学": 1,
       "华东师范大学": 1,
       "华中师范大学": 1,
       "南京师范大学": 1,
@@ -92,7 +93,7 @@
       "authors": "洪子诚",
       "edition": "第2版，北京大学出版社 2007",
       "field": "中国当代文学",
-      "question_count": 79
+      "question_count": 82
     },
     {
       "book_id": "chensihe-dangdai-2e",
@@ -104,7 +105,7 @@
       "authors": "陈思和",
       "edition": "第2版，复旦大学出版社 2005",
       "field": "中国当代文学",
-      "question_count": 63
+      "question_count": 66
     }
   ]
 }
