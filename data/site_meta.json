@@ -4,13 +4,13 @@
   "domain": "qiweibook.cn",
   "repo": "qiwei-book2qa",
   "license": "CC BY-NC-SA 4.0",
-  "updated_at": "2026-12-10 22:39",
+  "updated_at": "2026-12-10 23:29",
   "stats": {
     "total_questions": 112,
-    "total_exact_citations": 2477,
-    "total_citations": 2480,
-    "cross_book_questions": 110,
-    "cross_book_ratio": 0.9821,
+    "total_exact_citations": 2579,
+    "total_citations": 2580,
+    "cross_book_questions": 109,
+    "cross_book_ratio": 0.9732,
     "form_counts": {
       "其他": 4,
       "论述": 29,
@@ -31,10 +31,10 @@
       "比较": 5
     },
     "prompt_version_counts": {
-      "v2.4": 7,
+      "v2.4": 22,
       "v2.1": 4,
       "v2.1.1-expert-refined": 2,
-      "v1.0": 86,
+      "v1.0": 71,
       "v2.2": 8,
       "v2.3": 5
     },
@@ -81,7 +81,7 @@
       "authors": "程光炜、刘勇、吴晓东、孔庆东、郜元宝",
       "edition": "第三版，北京大学出版社 2011",
       "field": "中国现代文学",
-      "question_count": 69
+      "question_count": 68
     },
     {
       "book_id": "hongzicheng-dangdai-revised",
@@ -93,7 +93,7 @@
       "authors": "洪子诚",
       "edition": "第2版，北京大学出版社 2007",
       "field": "中国当代文学",
-      "question_count": 82
+      "question_count": 83
     },
     {
       "book_id": "chensihe-dangdai-2e",
@@ -105,7 +105,7 @@
       "authors": "陈思和",
       "edition": "第2版，复旦大学出版社 2005",
       "field": "中国当代文学",
-      "question_count": 67
+      "question_count": 65
     }
   ]
 }
