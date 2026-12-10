@@ -4,11 +4,11 @@
   "domain": "qiweibook.cn",
   "repo": "qiwei-book2qa",
   "license": "CC BY-NC-SA 4.0",
-  "updated_at": "2026-12-10 19:38",
+  "updated_at": "2026-12-10 22:39",
   "stats": {
     "total_questions": 112,
-    "total_exact_citations": 2475,
-    "total_citations": 2478,
+    "total_exact_citations": 2477,
+    "total_citations": 2480,
     "cross_book_questions": 110,
     "cross_book_ratio": 0.9821,
     "form_counts": {
@@ -31,12 +31,12 @@
       "比较": 5
     },
     "prompt_version_counts": {
-      "v2.4": 3,
-      "v2.3": 9,
+      "v2.4": 7,
       "v2.1": 4,
       "v2.1.1-expert-refined": 2,
       "v1.0": 86,
-      "v2.2": 8
+      "v2.2": 8,
+      "v2.3": 5
     },
     "schools_count": 16,
     "school_counts": {
@@ -105,7 +105,7 @@
       "authors": "陈思和",
       "edition": "第2版，复旦大学出版社 2005",
       "field": "中国当代文学",
-      "question_count": 66
+      "question_count": 67
     }
   ]
 }
