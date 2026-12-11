@@ -4,8 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="baidu-site-verification" content="codeva-7SrJB4Vkyb" />
-  <title>启微书证 · 现当代文学跨教材页码库</title>
-  <meta name="description" content="启微书证（qiweibook.cn）：综合钱理群、程光炜、洪子诚、陈思和四部现当代文学核心教材，为高频考研真题提供跨书整合示范稿、精确印刷页码定位与跨教材视角取舍说明。" />
+  <title>启微书证 · 跨教材考研页码库</title>
+  <meta name="description" content="启微书证（qiweibook.cn）：综合多部权威核心教材，为高频考研真题提供跨书整合示范稿、精确印刷页码定位与跨教材视角取舍说明。" />
   <meta name="theme-color" content="#FAF8F4" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23B44332'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='%23FAF8F4' font-family='serif' font-size='28' font-weight='700'%3E启微%3C/text%3E%3C/svg%3E" />
   <link rel="stylesheet" href="./assets/style.css" />
@@ -18,7 +18,7 @@
         <span class="seal" aria-hidden="true">启微</span>
         <span class="brand-text">
           <span class="brand-title">启微书证</span>
-          <span class="brand-sub">现当代文学跨教材页码库</span>
+          <span class="brand-sub" id="brandSub">跨教材考研页码库</span>
         </span>
       </a>
       <nav class="header-actions" aria-label="站点导航">
@@ -46,8 +46,8 @@
           <div class="hero-copy">
             <p class="hero-kicker">持续日更 · 开源免费 · 仅含脱敏页码指针</p>
             <h1 class="hero-title">句句有本，精确到教材原页</h1>
-            <p class="hero-desc">
-              综合<strong>钱理群、程光炜、洪子诚、陈思和</strong>四部现当代文学核心教材，为高频考研真题提供跨书整合示范稿、精确印刷页码定位与跨教材视角取舍，帮你省去翻四本书找对应页码的苦力。
+            <p class="hero-desc" id="heroDesc">
+              综合多部权威核心教材，为高频考研真题提供跨书整合示范稿、精确印刷页码定位与跨教材视角取舍，帮你省去多本书来回翻页的苦力。
             </p>
           </div>
           <div class="stats-grid" id="statsGrid" aria-label="题库核验统计">
@@ -89,6 +89,10 @@
         </div>
 
         <div class="filter-rows">
+          <div class="filter-group hidden" id="subjectFilterGroup">
+            <span class="filter-label">学科</span>
+            <div class="chip-list" id="subjectFilters"></div>
+          </div>
           <div class="filter-group">
             <span class="filter-label">题型</span>
             <div class="chip-list" id="formFilters"></div>
@@ -114,7 +118,7 @@
         <div id="questionGrid" class="question-grid" aria-live="polite"></div>
         <div id="emptyState" class="empty-state hidden">
           <p class="empty-title">暂未检索到匹配的真题</p>
-          <p class="empty-sub">换个关键词试试，或点击右上角「留言点题」，优先为你翻遍四本教材加入下一批更新。</p>
+          <p class="empty-sub">换个关键词试试，或点击右上角「留言点题」，优先为你翻查核心教材加入下一批更新。</p>
           <button type="button" class="btn btn-primary" id="emptyRequestBtn">去留言点题</button>
         </div>
       </div>
@@ -122,7 +126,7 @@
       <!-- 教材版本说明卡 -->
       <div class="container books-band">
         <div class="section-head">
-          <h2>本库对齐的四部核心教材版本</h2>
+          <h2 id="booksSectionTitle">本库对齐的核心教材版本</h2>
           <p>页码严格对应以下出版版次的印刷页码；若你手头是其他版次，可按章节名快速定位。</p>
         </div>
         <div id="booksCatalogGrid" class="books-catalog-grid"></div>
@@ -156,6 +160,7 @@
       <article class="container detail-article">
         <header class="detail-header">
           <div class="detail-meta-row" id="detailMetaRow"></div>
+          <div class="school-years-drawer hidden" id="detailSchoolsDrawer"></div>
           <h1 class="detail-title" id="detailTitle"></h1>
           <div class="detail-verify-strip" id="detailVerifyStrip"></div>
           <p class="mode-tip" id="modeTip">
@@ -171,7 +176,7 @@
         <!-- 按教材汇总的页码速查表 -->
         <section class="detail-block" aria-labelledby="pageIndexHeading">
           <div class="block-header">
-            <h2 id="pageIndexHeading">本题四本教材页码速查</h2>
+            <h2 id="pageIndexHeading">本题教材页码速查</h2>
             <span class="block-hint">按教材聚合去重，方便翻书直达对应页</span>
           </div>
           <div id="detailBookGroups" class="book-groups-grid"></div>
@@ -246,7 +251,7 @@
         <button type="button" class="popover-close" data-close-modal="requestModal" aria-label="关闭弹窗">✕</button>
       </div>
       <div class="modal-body">
-        <p>目前优先覆盖<strong>中国现当代文学</strong>高频名校考研真题（钱理群 / 程光炜 / 洪子诚 / 陈思和四部核心教材体系全通用）。</p>
+        <p id="requestScopeDesc">目前优先覆盖核心考研真题，对齐本库全部权威教材体系。</p>
         <div class="step-cards">
           <div class="step-item">
             <span class="step-no">方式一</span>
@@ -280,9 +285,9 @@
       </div>
       <div class="modal-body">
         <p><strong>为什么要做「启微书证」？</strong></p>
-        <p>现当代文学考研复习中，同一个作家或思潮往往分散在钱理群、程光炜、洪子诚、陈思和四部教材的不同章节里；而直接拿通用 AI 写论述题，又经常出现套话空泛、胡编作品与页码的问题。</p>
+        <p>人文社科考研复习中，同一个核心考点往往分散在多部权威教材的不同章节里；而直接拿通用 AI 写论述题，又经常出现套话空泛、胡编作品与页码的问题。</p>
         <p><strong>跨书页码是怎么生成的？</strong></p>
-        <p>本站跨四本教材的页码检索与初稿，由作者自研的<strong>只读教材翻书核验程序（Qiwei Harness）</strong>完成——程序强制模型像查图书馆一样检索目录、阅读原文段落、逐句绑定出处并通过离线机械核验（严禁脱离教材编造），再经作者人工抽检复核后，以脱敏页码指针形式开源发布。</p>
+        <p>本站跨多部教材的页码检索与初稿，由作者自研的<strong>只读教材翻书核验程序（Qiwei Harness）</strong>完成——程序强制模型像查图书馆一样检索目录、阅读原文段落、逐句绑定出处并通过离线机械核验（严禁脱离教材编造），再经作者人工抽检复核后，以脱敏页码指针形式开源发布。</p>
         <p><strong>定位边界与版权协议</strong></p>
         <p>本站定位为开源的<strong>「教材页码定位器」与「跨书综合示范本」</strong>，旨在帮学习者省去翻找页码的苦力，不能替代系统读书与导师指导。全站不含任何教材原文，采用 <strong>CC BY-NC-SA 4.0</strong> 协议，仅供个人学习交流、严禁商业挪用。</p>
       </div>
