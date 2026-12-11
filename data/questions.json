@@ -1,5 +1,383 @@
 [
   {
+    "id": "rd-0098",
+    "qid": "eq-0599",
+    "question": "名词解释：双百方针",
+    "short_topic": "双百方针",
+    "year": 2025,
+    "years": [
+      2025,
+      2020,
+      2019,
+      2002
+    ],
+    "form": "名词解释",
+    "effective_form": "名词解释",
+    "display_form": "名词解释",
+    "prompt_version": "v2.5.1",
+    "schools": [
+      "中国人民大学",
+      "北京大学",
+      "浙江大学",
+      "上海师范大学",
+      "云南大学",
+      "安徽大学",
+      "湖南理工学院",
+      "重庆三峡学院"
+    ],
+    "subjects": [
+      "cn_modern_lit"
+    ],
+    "answer_paragraphs": [
+      "“双百方针”即“百花齐放，百家争鸣”的简称，是毛泽东于1956年5月提出的科学和文化方针。[S8][S10]国内转向经济建设与苏东“解冻”思潮，共同促成了这一探索中国式文化道路的新尝试。[S23][S60]同年5月26日，陆定一作报告阐释该方针，主张文艺创作与科学研究应有独立思考和辩论的自由。[S9][S13]但方针将实施范围限定为“人民内部的自由”，强调政治上分清敌我，为日后收紧埋下隐患。[S4][S13]",
+      "方针实施后，1956至1957年上半年文坛冲破教条束缚，催生了活跃一时的“百花文学”。[S15][S29][S32]理论上，秦兆阳发表《现实主义——广阔的道路》，钱谷融等阐发人性与人道主义，有力反思了公式化倾向。[S26][S60]创作上，青年作家践行“写真实”与“干预生活”，揭示社会主义社会内部矛盾。[S6][S60]王蒙《组织部新来的青年人》揭露官僚主义弊端，宗璞《红豆》则突破禁忌，细腻写出革命与爱情的纠葛。[S27][S70]1957年夏，“反右派运动”开展，判别“香花”与“毒草”的“六条标准”提出，这一探索随即受挫。[S2][S64][S71][S83]尽管历时短暂，“双百方针”重续了“五四”启蒙传统，推动社会主义文学走向成熟，其争论亦延续至新时期。[S3][S6][S27]"
+    ],
+    "answer_chars": 373,
+    "notes": "陈思和《中国当代文学史教程（第二版）》第五章详述了“双百方针”的酝酿提出过程（1956年5月2日毛泽东正式提出、5月26日陆定一报告）、政策表达的暧昧性与政治界线，以及老作家复出、理论反思、青年创作三方面实绩；洪子诚《中国当代文学史（修订版）》第三章、第十章与第十六章则侧重将其纳入当代文学体制冲突与“对规范的质疑”脉络，以“百花文学”概括这一时期的“解冻”探索，并强调“写真实”“干预生活”口号、“六条标准”及新时期重提该方针时的历史延续。\n\n针对名词解释 300–450 字的篇幅要求，答案综合两书共识而不作面面俱到的名单罗列：首段整合提出时间、国际国内背景、陆定一报告核心内涵与“人民内部的自由”政治界线；次段聚焦理论突破与创作实绩，择取秦兆阳、钱谷融代表理论反思，择取王蒙《组织部新来的青年人》与宗璞《红豆》分别代表“干预生活”与爱情题材突破，省去了跨时代老作家复出长名单及刘宾雁、李国文、陆文夫、流沙河等其余篇目以防堆砌，最后以1957年夏“反右派运动”受挫及对新时期的承转意义收束。除必要的语篇衔接外，全部史实、术语与文学史判断均严格据教材原文核实。",
+    "citation_order": [
+      "S8",
+      "S10",
+      "S23",
+      "S60",
+      "S9",
+      "S13",
+      "S4",
+      "S15",
+      "S29",
+      "S32",
+      "S26",
+      "S6",
+      "S27",
+      "S70",
+      "S2",
+      "S64",
+      "S71",
+      "S83",
+      "S3"
+    ],
+    "citations": {
+      "S8": {
+        "ref": "S8",
+        "book_id": "chensihe-dangdai-2e",
+        "book_short": "陈思和《当代文学史教程》",
+        "book_abbr": "陈",
+        "color": "ochre",
+        "title": "中国当代文学史教程（第二版）",
+        "authors": "陈思和",
+        "edition": "第2版，复旦大学出版社 2005",
+        "page": 7,
+        "chapter": ""
+      },
+      "S10": {
+        "ref": "S10",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 367,
+        "chapter": "第二十七章 90 年代的小说"
+      },
+      "S23": {
+        "ref": "S23",
+        "book_id": "chensihe-dangdai-2e",
+        "book_short": "陈思和《当代文学史教程》",
+        "book_abbr": "陈",
+        "color": "ochre",
+        "title": "中国当代文学史教程（第二版）",
+        "authors": "陈思和",
+        "edition": "第2版，复旦大学出版社 2005",
+        "page": 91,
+        "chapter": "第五章 新的社会矛盾的探索"
+      },
+      "S60": {
+        "ref": "S60",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 41,
+        "chapter": "第三章 矛盾和冲突"
+      },
+      "S9": {
+        "ref": "S9",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 367,
+        "chapter": "第二十七章 90 年代的小说"
+      },
+      "S13": {
+        "ref": "S13",
+        "book_id": "chensihe-dangdai-2e",
+        "book_short": "陈思和《当代文学史教程》",
+        "book_abbr": "陈",
+        "color": "ochre",
+        "title": "中国当代文学史教程（第二版）",
+        "authors": "陈思和",
+        "edition": "第2版，复旦大学出版社 2005",
+        "page": 90,
+        "chapter": "第五章 新的社会矛盾的探索"
+      },
+      "S4": {
+        "ref": "S4",
+        "book_id": "chensihe-dangdai-2e",
+        "book_short": "陈思和《当代文学史教程》",
+        "book_abbr": "陈",
+        "color": "ochre",
+        "title": "中国当代文学史教程（第二版）",
+        "authors": "陈思和",
+        "edition": "第2版，复旦大学出版社 2005",
+        "page": 92,
+        "chapter": "第五章 新的社会矛盾的探索"
+      },
+      "S15": {
+        "ref": "S15",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 125,
+        "chapter": "第十章 在主流之外"
+      },
+      "S29": {
+        "ref": "S29",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 125,
+        "chapter": "第十章 在主流之外"
+      },
+      "S32": {
+        "ref": "S32",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 126,
+        "chapter": "第十章 在主流之外"
+      },
+      "S26": {
+        "ref": "S26",
+        "book_id": "chensihe-dangdai-2e",
+        "book_short": "陈思和《当代文学史教程》",
+        "book_abbr": "陈",
+        "color": "ochre",
+        "title": "中国当代文学史教程（第二版）",
+        "authors": "陈思和",
+        "edition": "第2版，复旦大学出版社 2005",
+        "page": 93,
+        "chapter": "第五章 新的社会矛盾的探索"
+      },
+      "S6": {
+        "ref": "S6",
+        "book_id": "chensihe-dangdai-2e",
+        "book_short": "陈思和《当代文学史教程》",
+        "book_abbr": "陈",
+        "color": "ochre",
+        "title": "中国当代文学史教程（第二版）",
+        "authors": "陈思和",
+        "edition": "第2版，复旦大学出版社 2005",
+        "page": 93,
+        "chapter": "第五章 新的社会矛盾的探索"
+      },
+      "S27": {
+        "ref": "S27",
+        "book_id": "chensihe-dangdai-2e",
+        "book_short": "陈思和《当代文学史教程》",
+        "book_abbr": "陈",
+        "color": "ochre",
+        "title": "中国当代文学史教程（第二版）",
+        "authors": "陈思和",
+        "edition": "第2版，复旦大学出版社 2005",
+        "page": 94,
+        "chapter": "第五章 新的社会矛盾的探索"
+      },
+      "S70": {
+        "ref": "S70",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 128,
+        "chapter": "第十章 在主流之外"
+      },
+      "S2": {
+        "ref": "S2",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 190,
+        "chapter": "第十六章 文学“新时期”的想象"
+      },
+      "S64": {
+        "ref": "S64",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 42,
+        "chapter": "第三章 矛盾和冲突"
+      },
+      "S71": {
+        "ref": "S71",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 128,
+        "chapter": "第十章 在主流之外"
+      },
+      "S83": {
+        "ref": "S83",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 25,
+        "chapter": "第二章 文学环境与文学规范"
+      },
+      "S3": {
+        "ref": "S3",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 189,
+        "chapter": "第十六章 文学“新时期”的想象"
+      }
+    },
+    "book_groups": [
+      {
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page_ranges": [
+          "25",
+          "41–42",
+          "125–126",
+          "128",
+          "189–190",
+          "367"
+        ],
+        "page_count": 9,
+        "ref_count": 12,
+        "chapters": [
+          "第二十七章 90 年代的小说",
+          "第三章 矛盾和冲突",
+          "第十章 在主流之外",
+          "第十六章 文学“新时期”的想象",
+          "第二章 文学环境与文学规范"
+        ]
+      },
+      {
+        "book_id": "chensihe-dangdai-2e",
+        "book_short": "陈思和《当代文学史教程》",
+        "book_abbr": "陈",
+        "color": "ochre",
+        "title": "中国当代文学史教程（第二版）",
+        "authors": "陈思和",
+        "edition": "第2版，复旦大学出版社 2005",
+        "page_ranges": [
+          "7",
+          "90–94"
+        ],
+        "page_count": 6,
+        "ref_count": 7,
+        "chapters": [
+          "第五章 新的社会矛盾的探索"
+        ]
+      }
+    ],
+    "stats": {
+      "verified": true,
+      "exact_citations": 19,
+      "total_citations": 19,
+      "books_count": 2,
+      "read_calls": 9
+    },
+    "updated_date": "2026-12-11",
+    "school_count": 8,
+    "school_years": [
+      {
+        "school": "北京大学",
+        "year": 2025
+      },
+      {
+        "school": "湖南理工学院",
+        "year": 2025
+      },
+      {
+        "school": "重庆三峡学院",
+        "year": 2025
+      },
+      {
+        "school": "上海师范大学",
+        "year": 2020
+      },
+      {
+        "school": "浙江大学",
+        "year": 2020
+      },
+      {
+        "school": "安徽大学",
+        "year": 2019
+      },
+      {
+        "school": "中国人民大学",
+        "year": 2002
+      },
+      {
+        "school": "云南大学",
+        "year": null
+      }
+    ],
+    "domain": "literature",
+    "subject_label": "中国现当代文学"
+  },
+  {
     "id": "xd-0284",
     "qid": "lnnu-2025-0001",
     "question": "论述赵树理小说的艺术特色。",
@@ -3848,6 +4226,299 @@
     "subject_label": "中国现当代文学"
   },
   {
+    "id": "rd-0022",
+    "qid": "eq-0526",
+    "question": "名词解释：文学研究会",
+    "short_topic": "文学研究会",
+    "year": 2023,
+    "years": [
+      2023,
+      2020,
+      2019,
+      2018,
+      2017,
+      2016,
+      2000
+    ],
+    "form": "名词解释",
+    "effective_form": "名词解释",
+    "display_form": "名词解释",
+    "prompt_version": "v2.5.1",
+    "schools": [
+      "中国人民大学",
+      "北京师范大学",
+      "华东师范大学",
+      "四川大学",
+      "上海师范大学",
+      "南昌大学",
+      "广西民族大学",
+      "河北大学",
+      "河南大学",
+      "西北师范大学",
+      "辽宁师范大学"
+    ],
+    "subjects": [
+      "cn_modern_lit"
+    ],
+    "answer_paragraphs": [
+      "文学研究会，是“五四”时期成立最早的现实主义新文学社团之一。[S1][S10]它于1921年1月在北京成立，由周作人、郑振铎、沈雁冰等12人发起，后发展为170多人。[S1]社团以革新后的《小说月报》为代用会刊，编印《文学旬刊》等，出版“文学研究会丛书”200多种。[S1]其宗旨是“研究介绍世界文学，整理中国旧文学，创造新文学”。[S1][S33]针对“礼拜六派”等游戏文学，它宣称文学是“于人生很切要的一种工作”，倡导“为人生而艺术”。[S1][S34]",
+      "在创作与批评上，社团受俄国和欧洲现实主义与自然主义影响，强调实地观察和如实描写。[S1]成员以人生和社会问题为题材，将“问题小说”推向高潮，并转向人生派写实小说。[S1][S17][S18]如叶圣陶《潘先生在难中》，以平实叙述揭示小市民的精神病态。[S45][S46]沈雁冰《自然主义与中国现代小说》等文，则构建了现代文学批评的最初形态。[S35]不过，社团初期创作还不成熟，对现实主义与自然主义的界限也一度含混。[S1]文学研究会与创造社在“五四”文坛双峰并峙，建立了现代市镇和乡土文学的基本叙述模式。[S12][S17]其成员后来或成左翼作家台柱，或为京派作家基础，影响久远。[S12][S40]"
+    ],
+    "answer_chars": 379,
+    "notes": "本题主要整合钱理群等《中国现代文学三十年（第三版）》与程光炜等《中国现代文学史（第三版）》两本教材的共识叙述。两书在文学研究会的成立时间、地点、宗旨、《小说月报》等刊物阵地、“为人生而艺术”立场以及受欧洲现实主义与自然主义影响等核心事实上高度一致；差异在于：钱本更突出社团与创造社“双峰并峙”、建立现代市镇和乡土文学基本叙述模式以及 1930 年代成员向京派与左翼分流的文学史脉络，程本则更侧重沈雁冰等人的理论批评建设与“构建了中国现代文学批评和现实主义文学理论的最初形态”的评价。取舍上，鉴于名词解释篇幅有限，舍弃了 12 位发起人的完整名单、全部刊物清单及《雪朝》等次要作品罗列，仅精选叶圣陶《潘先生在难中》与沈雁冰《自然主义与中国现代小说》作为创作与批评的双代表，并吸收两书关于“双峰并峙”、现代市镇和乡土文学叙述模式及后期成员分流的史论评价。作答全部事实均源自教材原文，未引入教材外的额外史实。",
+    "citation_order": [
+      "S1",
+      "S10",
+      "S33",
+      "S34",
+      "S17",
+      "S18",
+      "S45",
+      "S46",
+      "S35",
+      "S12",
+      "S40"
+    ],
+    "citations": {
+      "S1": {
+        "ref": "S1",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 17,
+        "chapter": "第一章 文学思潮与运动(一)"
+      },
+      "S10": {
+        "ref": "S10",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 17,
+        "chapter": "第一章 文学思潮与运动(一)"
+      },
+      "S33": {
+        "ref": "S33",
+        "book_id": "chengguangwei-xiandai-3e",
+        "book_short": "程光炜《现代文学史》",
+        "book_abbr": "程",
+        "color": "teal",
+        "title": "中国现代文学史（第三版）",
+        "authors": "程光炜、刘勇、吴晓东、孔庆东、郜元宝",
+        "edition": "第三版，北京大学出版社 2011",
+        "page": 45,
+        "chapter": "第二章 文学革命与白话文学"
+      },
+      "S34": {
+        "ref": "S34",
+        "book_id": "chengguangwei-xiandai-3e",
+        "book_short": "程光炜《现代文学史》",
+        "book_abbr": "程",
+        "color": "teal",
+        "title": "中国现代文学史（第三版）",
+        "authors": "程光炜、刘勇、吴晓东、孔庆东、郜元宝",
+        "edition": "第三版，北京大学出版社 2011",
+        "page": 46,
+        "chapter": "第二章 文学革命与白话文学"
+      },
+      "S17": {
+        "ref": "S17",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 57,
+        "chapter": "第三章 小说(一)"
+      },
+      "S18": {
+        "ref": "S18",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 57,
+        "chapter": "第三章 小说(一)"
+      },
+      "S45": {
+        "ref": "S45",
+        "book_id": "chengguangwei-xiandai-3e",
+        "book_short": "程光炜《现代文学史》",
+        "book_abbr": "程",
+        "color": "teal",
+        "title": "中国现代文学史（第三版）",
+        "authors": "程光炜、刘勇、吴晓东、孔庆东、郜元宝",
+        "edition": "第三版，北京大学出版社 2011",
+        "page": 92,
+        "chapter": "第四章 多种小说形式的探索"
+      },
+      "S46": {
+        "ref": "S46",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 61,
+        "chapter": "第三章 小说(一)"
+      },
+      "S35": {
+        "ref": "S35",
+        "book_id": "chengguangwei-xiandai-3e",
+        "book_short": "程光炜《现代文学史》",
+        "book_abbr": "程",
+        "color": "teal",
+        "title": "中国现代文学史（第三版）",
+        "authors": "程光炜、刘勇、吴晓东、孔庆东、郜元宝",
+        "edition": "第三版，北京大学出版社 2011",
+        "page": 46,
+        "chapter": "第二章 文学革命与白话文学"
+      },
+      "S12": {
+        "ref": "S12",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 18,
+        "chapter": "第一章 文学思潮与运动(一)"
+      },
+      "S40": {
+        "ref": "S40",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 276,
+        "chapter": "第十四章 小说(二)"
+      }
+    },
+    "book_groups": [
+      {
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page_ranges": [
+          "17–18",
+          "57",
+          "61",
+          "276"
+        ],
+        "page_count": 5,
+        "ref_count": 7,
+        "chapters": [
+          "第一章 文学思潮与运动(一)",
+          "第三章 小说(一)",
+          "第十四章 小说(二)"
+        ]
+      },
+      {
+        "book_id": "chengguangwei-xiandai-3e",
+        "book_short": "程光炜《现代文学史》",
+        "book_abbr": "程",
+        "color": "teal",
+        "title": "中国现代文学史（第三版）",
+        "authors": "程光炜、刘勇、吴晓东、孔庆东、郜元宝",
+        "edition": "第三版，北京大学出版社 2011",
+        "page_ranges": [
+          "45–46",
+          "92"
+        ],
+        "page_count": 3,
+        "ref_count": 4,
+        "chapters": [
+          "第二章 文学革命与白话文学",
+          "第四章 多种小说形式的探索"
+        ]
+      }
+    ],
+    "stats": {
+      "verified": true,
+      "exact_citations": 11,
+      "total_citations": 11,
+      "books_count": 2,
+      "read_calls": 4
+    },
+    "updated_date": "2026-12-11",
+    "school_count": 11,
+    "school_years": [
+      {
+        "school": "北京师范大学",
+        "year": 2023
+      },
+      {
+        "school": "上海师范大学",
+        "year": 2020
+      },
+      {
+        "school": "南昌大学",
+        "year": 2020
+      },
+      {
+        "school": "四川大学",
+        "year": 2019
+      },
+      {
+        "school": "广西民族大学",
+        "year": 2019
+      },
+      {
+        "school": "河南大学",
+        "year": 2019
+      },
+      {
+        "school": "辽宁师范大学",
+        "year": 2019
+      },
+      {
+        "school": "西北师范大学",
+        "year": 2018
+      },
+      {
+        "school": "河北大学",
+        "year": 2017
+      },
+      {
+        "school": "华东师范大学",
+        "year": 2016
+      },
+      {
+        "school": "西北师范大学",
+        "year": 2016
+      },
+      {
+        "school": "中国人民大学",
+        "year": 2000
+      }
+    ],
+    "domain": "literature",
+    "subject_label": "中国现当代文学"
+  },
+  {
     "id": "rd-0378",
     "qid": "eq-0855",
     "question": "结合具体作家作品，论述现当代文学中的北京书写。",
@@ -4552,6 +5223,606 @@
       {
         "school": "中国人民大学",
         "year": 2023
+      }
+    ],
+    "domain": "literature",
+    "subject_label": "中国现当代文学"
+  },
+  {
+    "id": "rd-0364",
+    "qid": "ruc-2012-0378",
+    "question": "名词解释：创造社",
+    "short_topic": "创造社",
+    "year": 2022,
+    "years": [
+      2022,
+      2021,
+      2020,
+      2019,
+      2018,
+      2017,
+      2016,
+      2015,
+      2012,
+      2001
+    ],
+    "form": "名词解释",
+    "effective_form": "名词解释",
+    "display_form": "名词解释",
+    "prompt_version": "v2.5.1",
+    "schools": [
+      "中国人民大学",
+      "上海大学",
+      "中山大学",
+      "华东师范大学",
+      "南京师范大学",
+      "陕西师范大学",
+      "上海师范大学",
+      "云南大学",
+      "广西师范大学",
+      "广西民族大学",
+      "河北大学",
+      "浙江师范大学",
+      "福建师范大学",
+      "西北师范大学"
+    ],
+    "subjects": [
+      "cn_modern_lit"
+    ],
+    "answer_paragraphs": [
+      "创造社是“五四”时期最具代表性的浪漫主义新文学社团，1921年6月在日本东京正式成立[S9][S7]。社团由郭沫若、郁达夫、成仿吾等留日学生发起，办有《创造》季刊、《创造月刊》等刊物[S7]。前期倾向欧洲浪漫主义及现代主义思潮，主张“为艺术而艺术”，推崇创作的“直觉”与“灵感”[S7][S10][S39]。成员强调忠实表达“内心的要求”，讲求文学的“全”与“美”，同时注重承担“时代的使命”[S10][S39]。创作上侧重自我表现与抒情色彩，善用直抒胸臆和病态的心理描写剖白内心矛盾[S10]。郭沫若《女神》和郁达夫“自叙传”抒情小说为其代表，体现了“五四”反抗、革新的时代精神[S10][S12][S17]。",
+      "“五卅”运动后，创造社进入后期，转向提倡“革命文学”[S10][S8]。1928年随着冯乃超、李初梨等留日新成员加入，社团创办《文化批判》，大力倡导“无产阶级文学”[S6][S8]。但在倡导初期，成员激烈告别浪漫主义，将创作方法等同于政治立场，独尊现实主义[S23]。1929年2月，创造社及其出版部被当局查封[S22]。创造社与文学研究会双峰并峙，创造了浪漫主义文学高峰，对新文学流派发展和左翼文学勃兴影响深远[S10][S8]。"
+    ],
+    "answer_chars": 362,
+    "notes": "1. 成立时间与分歧处理：《中国现代文学三十年（第三版）》正文第17页与第32页年表均载创造社于1921年6月在日本东京正式成立，唯该书第104页“郭沫若”章年表误系于1920年6月；综合学界共识与教材正文表述，取1921年6月。\n2. 前后期分界取舍：《中国现代文学三十年（第三版）》明确以1925年“五卅”运动为界划分前后两期，《中国现代文学史（第三版）》第47页亦强调“五卅”运动后的思想转折与1928年新成员加入后完成向“革命文学”的转向（该书第158页另提1926年《创造月刊》创刊后进入后期）；答案主线采“五卅”运动后进入后期、1928年新成员加入后进一步大力倡导无产阶级文学的叙事，兼顾两书脉络。\n3. 篇幅取舍：因题型为名词解释（目标300–450字），未铺陈全部发起人、十余种刊物明细、外国作家译介清单及与文学研究会的论争细节，也未展开田汉戏剧等次要代表，而聚焦于定性、前后两期思潮演变、最具标志性的诗与小说代表作、转向局限及文学史地位。全篇事实均严格依据所读两部现代文学史教材，未引入额外未核实内容。",
+    "citation_order": [
+      "S9",
+      "S7",
+      "S10",
+      "S39",
+      "S12",
+      "S17",
+      "S8",
+      "S6",
+      "S23",
+      "S22"
+    ],
+    "citations": {
+      "S9": {
+        "ref": "S9",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 17,
+        "chapter": "第一章 文学思潮与运动(一)"
+      },
+      "S7": {
+        "ref": "S7",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 17,
+        "chapter": "第一章 文学思潮与运动(一)"
+      },
+      "S10": {
+        "ref": "S10",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 18,
+        "chapter": "第一章 文学思潮与运动(一)"
+      },
+      "S39": {
+        "ref": "S39",
+        "book_id": "chengguangwei-xiandai-3e",
+        "book_short": "程光炜《现代文学史》",
+        "book_abbr": "程",
+        "color": "teal",
+        "title": "中国现代文学史（第三版）",
+        "authors": "程光炜、刘勇、吴晓东、孔庆东、郜元宝",
+        "edition": "第三版，北京大学出版社 2011",
+        "page": 46,
+        "chapter": "第二章 文学革命与白话文学"
+      },
+      "S12": {
+        "ref": "S12",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 27,
+        "chapter": "第一章 文学思潮与运动(一)"
+      },
+      "S17": {
+        "ref": "S17",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 67,
+        "chapter": "第三章 小说(一)"
+      },
+      "S8": {
+        "ref": "S8",
+        "book_id": "chengguangwei-xiandai-3e",
+        "book_short": "程光炜《现代文学史》",
+        "book_abbr": "程",
+        "color": "teal",
+        "title": "中国现代文学史（第三版）",
+        "authors": "程光炜、刘勇、吴晓东、孔庆东、郜元宝",
+        "edition": "第三版，北京大学出版社 2011",
+        "page": 47,
+        "chapter": "第二章 文学革命与白话文学"
+      },
+      "S6": {
+        "ref": "S6",
+        "book_id": "chengguangwei-xiandai-3e",
+        "book_short": "程光炜《现代文学史》",
+        "book_abbr": "程",
+        "color": "teal",
+        "title": "中国现代文学史（第三版）",
+        "authors": "程光炜、刘勇、吴晓东、孔庆东、郜元宝",
+        "edition": "第三版，北京大学出版社 2011",
+        "page": 158,
+        "chapter": "第九章 时代激流中的左翼文学"
+      },
+      "S23": {
+        "ref": "S23",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 178,
+        "chapter": "第九章 文学思潮与运动(二)"
+      },
+      "S22": {
+        "ref": "S22",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 193,
+        "chapter": "第九章 文学思潮与运动(二)"
+      }
+    },
+    "book_groups": [
+      {
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page_ranges": [
+          "17–18",
+          "27",
+          "67",
+          "178",
+          "193"
+        ],
+        "page_count": 6,
+        "ref_count": 7,
+        "chapters": [
+          "第一章 文学思潮与运动(一)",
+          "第三章 小说(一)",
+          "第九章 文学思潮与运动(二)"
+        ]
+      },
+      {
+        "book_id": "chengguangwei-xiandai-3e",
+        "book_short": "程光炜《现代文学史》",
+        "book_abbr": "程",
+        "color": "teal",
+        "title": "中国现代文学史（第三版）",
+        "authors": "程光炜、刘勇、吴晓东、孔庆东、郜元宝",
+        "edition": "第三版，北京大学出版社 2011",
+        "page_ranges": [
+          "46–47",
+          "158"
+        ],
+        "page_count": 3,
+        "ref_count": 3,
+        "chapters": [
+          "第二章 文学革命与白话文学",
+          "第九章 时代激流中的左翼文学"
+        ]
+      }
+    ],
+    "stats": {
+      "verified": true,
+      "exact_citations": 11,
+      "total_citations": 11,
+      "books_count": 2,
+      "read_calls": 6
+    },
+    "updated_date": "2026-12-11",
+    "school_count": 14,
+    "school_years": [
+      {
+        "school": "浙江师范大学",
+        "year": 2022
+      },
+      {
+        "school": "陕西师范大学",
+        "year": 2021
+      },
+      {
+        "school": "华东师范大学",
+        "year": 2020
+      },
+      {
+        "school": "中山大学",
+        "year": 2019
+      },
+      {
+        "school": "福建师范大学",
+        "year": 2019
+      },
+      {
+        "school": "西北师范大学",
+        "year": 2019
+      },
+      {
+        "school": "上海师范大学",
+        "year": 2018
+      },
+      {
+        "school": "河北大学",
+        "year": 2017
+      },
+      {
+        "school": "广西师范大学",
+        "year": 2016
+      },
+      {
+        "school": "广西民族大学",
+        "year": 2016
+      },
+      {
+        "school": "河北大学",
+        "year": 2016
+      },
+      {
+        "school": "南京师范大学",
+        "year": 2015
+      },
+      {
+        "school": "中国人民大学",
+        "year": 2012
+      },
+      {
+        "school": "中国人民大学",
+        "year": 2001
+      },
+      {
+        "school": "上海大学",
+        "year": null
+      },
+      {
+        "school": "云南大学",
+        "year": null
+      }
+    ],
+    "domain": "literature",
+    "subject_label": "中国现当代文学"
+  },
+  {
+    "id": "rd-0100",
+    "qid": "eq-0600",
+    "question": "名词解释：新感觉派小说",
+    "short_topic": "新感觉派小说",
+    "year": 2022,
+    "years": [
+      2022,
+      2002
+    ],
+    "form": "名词解释",
+    "effective_form": "名词解释",
+    "display_form": "名词解释",
+    "prompt_version": "v2.5.1",
+    "schools": [
+      "中国人民大学",
+      "北京师范大学"
+    ],
+    "subjects": [
+      "cn_modern_lit"
+    ],
+    "answer_paragraphs": [
+      "新感觉派小说是20世纪30年代兴起于上海的第二代海派流派，也是中国最完整的一支现代派小说[S15]。它直接受日本新感觉派影响，活跃于《无轨列车》《现代》等刊物，其名源于1931年楼适夷对施蛰存的批评[S29][S16]。刘呐鸥最早译介该派，以《都市风景线》审美地发现上海的“现代性”[S29][S6][S23]。穆时英以《上海的狐步舞》《公墓》将新感觉派文体发挥到极致，表现大都会的繁华喧哗[S7][S18]。施蛰存虽不自认属此派，但运用弗洛伊德学说创作《梅雨之夕》等心理分析小说，挖掘市民深层心理，与之合流[S1][S4][S5]。",
+      "题材与艺术上，该派首次用现代眼光打量上海，使都市成为独立的审美对象[S17][S18]。作品捕捉舞厅、霓虹灯等都市意象，表现商业消费文化中的感官体验与孤独疏离[S33][S35][S4]。形式上，作家调动多种感官与通感，借鉴电影“蒙太奇的语法”和内心独白，打乱叙事时空[S35][S18][S23][S36]。他们以场景组接取代传统线性叙事，激活了小说的感性与想象力[S36][S38]。不过，该派多沉溺于都市感官刺激，缺乏自反观照与真正的批判能力[S36][S26]。它推动海派冲出旧小说藩篱，上接叶灵凤等的性爱小说，下联以张爱玲为代表的沪港市民传奇，承上启下[S15][S17]。"
+    ],
+    "answer_chars": 387,
+    "notes": "1. 教材侧重与综合取舍：《中国现代文学三十年（第三版）》将新感觉派置于“海派小说”脉络，着重说明其“第二代海派”定位、楼适夷命名渊源、施蛰存不自认属该派而以心理分析小说与之合流的实情，以及上接叶灵凤等、下联张爱玲的文学史承转；《中国现代文学史（第三版）》将其置于“现代派文学思潮”专节，着重从都市意象（如舞厅、霓虹灯）、复合感官与通感、非传统线性场景叙事及缺乏自反观照等方面作诗学剖析。答案综合两书共识，兼顾流派史脉络与现代派文体特征。\n2. 细节分歧与篇幅压缩：两书对刘呐鸥生卒年记载有分歧（前者作1905—1940，后者作1900—1939），因名词解释字数紧凑，正文不涉及生卒年；同时删去黑婴、禾金等后续次要作家及过多刊物篇目，仅保留刘呐鸥、穆时英、施蛰存三位核心作家及其最具标志性的代表作。\n3. 自身知识使用情况：全部事实判断、代表作、艺术特征与局限均严格依据两本现代文学史教材原文，未引入教材外事实，仅在行文整合上做精炼衔接。",
+    "citation_order": [
+      "S15",
+      "S29",
+      "S16",
+      "S6",
+      "S23",
+      "S7",
+      "S18",
+      "S1",
+      "S4",
+      "S5",
+      "S17",
+      "S33",
+      "S35",
+      "S36",
+      "S38",
+      "S26"
+    ],
+    "citations": {
+      "S15": {
+        "ref": "S15",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 287,
+        "chapter": "第十四章 小说(二)"
+      },
+      "S29": {
+        "ref": "S29",
+        "book_id": "chengguangwei-xiandai-3e",
+        "book_short": "程光炜《现代文学史》",
+        "book_abbr": "程",
+        "color": "teal",
+        "title": "中国现代文学史（第三版）",
+        "authors": "程光炜、刘勇、吴晓东、孔庆东、郜元宝",
+        "edition": "第三版，北京大学出版社 2011",
+        "page": 186,
+        "chapter": "第十章 现代派文学思潮"
+      },
+      "S16": {
+        "ref": "S16",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 287,
+        "chapter": "第十四章 小说(二)"
+      },
+      "S6": {
+        "ref": "S6",
+        "book_id": "chengguangwei-xiandai-3e",
+        "book_short": "程光炜《现代文学史》",
+        "book_abbr": "程",
+        "color": "teal",
+        "title": "中国现代文学史（第三版）",
+        "authors": "程光炜、刘勇、吴晓东、孔庆东、郜元宝",
+        "edition": "第三版，北京大学出版社 2011",
+        "page": 187,
+        "chapter": "第十章 现代派文学思潮"
+      },
+      "S23": {
+        "ref": "S23",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 288,
+        "chapter": "第十四章 小说(二)"
+      },
+      "S7": {
+        "ref": "S7",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 289,
+        "chapter": "第十四章 小说(二)"
+      },
+      "S18": {
+        "ref": "S18",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 289,
+        "chapter": "第十四章 小说(二)"
+      },
+      "S1": {
+        "ref": "S1",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 288,
+        "chapter": "第十四章 小说(二)"
+      },
+      "S4": {
+        "ref": "S4",
+        "book_id": "chengguangwei-xiandai-3e",
+        "book_short": "程光炜《现代文学史》",
+        "book_abbr": "程",
+        "color": "teal",
+        "title": "中国现代文学史（第三版）",
+        "authors": "程光炜、刘勇、吴晓东、孔庆东、郜元宝",
+        "edition": "第三版，北京大学出版社 2011",
+        "page": 188,
+        "chapter": "第十章 现代派文学思潮"
+      },
+      "S5": {
+        "ref": "S5",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 290,
+        "chapter": "第十四章 小说(二)"
+      },
+      "S17": {
+        "ref": "S17",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 288,
+        "chapter": "第十四章 小说(二)"
+      },
+      "S33": {
+        "ref": "S33",
+        "book_id": "chengguangwei-xiandai-3e",
+        "book_short": "程光炜《现代文学史》",
+        "book_abbr": "程",
+        "color": "teal",
+        "title": "中国现代文学史（第三版）",
+        "authors": "程光炜、刘勇、吴晓东、孔庆东、郜元宝",
+        "edition": "第三版，北京大学出版社 2011",
+        "page": 187,
+        "chapter": "第十章 现代派文学思潮"
+      },
+      "S35": {
+        "ref": "S35",
+        "book_id": "chengguangwei-xiandai-3e",
+        "book_short": "程光炜《现代文学史》",
+        "book_abbr": "程",
+        "color": "teal",
+        "title": "中国现代文学史（第三版）",
+        "authors": "程光炜、刘勇、吴晓东、孔庆东、郜元宝",
+        "edition": "第三版，北京大学出版社 2011",
+        "page": 187,
+        "chapter": "第十章 现代派文学思潮"
+      },
+      "S36": {
+        "ref": "S36",
+        "book_id": "chengguangwei-xiandai-3e",
+        "book_short": "程光炜《现代文学史》",
+        "book_abbr": "程",
+        "color": "teal",
+        "title": "中国现代文学史（第三版）",
+        "authors": "程光炜、刘勇、吴晓东、孔庆东、郜元宝",
+        "edition": "第三版，北京大学出版社 2011",
+        "page": 188,
+        "chapter": "第十章 现代派文学思潮"
+      },
+      "S38": {
+        "ref": "S38",
+        "book_id": "chengguangwei-xiandai-3e",
+        "book_short": "程光炜《现代文学史》",
+        "book_abbr": "程",
+        "color": "teal",
+        "title": "中国现代文学史（第三版）",
+        "authors": "程光炜、刘勇、吴晓东、孔庆东、郜元宝",
+        "edition": "第三版，北京大学出版社 2011",
+        "page": 188,
+        "chapter": "第十章 现代派文学思潮"
+      },
+      "S26": {
+        "ref": "S26",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 289,
+        "chapter": "第十四章 小说(二)"
+      }
+    },
+    "book_groups": [
+      {
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page_ranges": [
+          "287–290"
+        ],
+        "page_count": 4,
+        "ref_count": 9,
+        "chapters": [
+          "第十四章 小说(二)"
+        ]
+      },
+      {
+        "book_id": "chengguangwei-xiandai-3e",
+        "book_short": "程光炜《现代文学史》",
+        "book_abbr": "程",
+        "color": "teal",
+        "title": "中国现代文学史（第三版）",
+        "authors": "程光炜、刘勇、吴晓东、孔庆东、郜元宝",
+        "edition": "第三版，北京大学出版社 2011",
+        "page_ranges": [
+          "186–188"
+        ],
+        "page_count": 3,
+        "ref_count": 7,
+        "chapters": [
+          "第十章 现代派文学思潮"
+        ]
+      }
+    ],
+    "stats": {
+      "verified": true,
+      "exact_citations": 16,
+      "total_citations": 16,
+      "books_count": 2,
+      "read_calls": 4
+    },
+    "updated_date": "2026-12-11",
+    "school_count": 2,
+    "school_years": [
+      {
+        "school": "北京师范大学",
+        "year": 2022
+      },
+      {
+        "school": "中国人民大学",
+        "year": 2002
       }
     ],
     "domain": "literature",
@@ -6705,6 +7976,1977 @@
     "subject_label": "中国现当代文学"
   },
   {
+    "id": "rd-0153",
+    "qid": "eq-0651",
+    "question": "名词解释：人的文学",
+    "short_topic": "人的文学",
+    "year": 2021,
+    "years": [
+      2021,
+      2020,
+      2018,
+      2017,
+      2016,
+      2003
+    ],
+    "form": "名词解释",
+    "effective_form": "名词解释",
+    "display_form": "名词解释",
+    "prompt_version": "v2.5.1",
+    "schools": [
+      "中国人民大学",
+      "华中师范大学",
+      "四川大学",
+      "暨南大学",
+      "西南大学",
+      "上海师范大学",
+      "安徽师范大学",
+      "河北大学",
+      "河南大学"
+    ],
+    "subjects": [
+      "cn_modern_lit"
+    ],
+    "answer_paragraphs": [
+      "“人的文学”是周作人1918年12月在《新青年》发表同名论文提出的新文学中心概念。[S3][S13][S15]它以欧洲人道主义文学为参照，借鉴日本“白桦派”的理论资源，倡导“灵肉一致”的人生。[S11]周作人要求新文学以人道主义为本，即作家先自我觉悟、立足个体的“人间本位主义”。[S3]它旨在“从新要发见‘人’”，反对“古代的礼法”等违反人性的习惯制度，助成人性健全发展。[S3][S37]作家须以严肃态度研究社会“人生诸问题”，既直面底层民众的“非人的生活”以寄寓改造社会的愿望，也展示“理想生活”。[S3][S37][S44]",
+      "作为延伸，周作人于1919年初发表《平民文学》，主张以通俗白话反映普通男女的悲欢成败。[S7][S27]这一“为人生的文学”主张虽略显抽象，周作人随后也因反思新文学的急功近利，转向尊重创作个性的“自己的园地”。[S6][S14]但“人的文学”契合“五四”个性解放热潮，从内容上标示出新文学区别于旧文学的本质特征。[S3][S6]它对文学革命起到扛鼎作用，奠定了新文学的主体精神与基本格局，并深刻影响沈从文等后世作家。[S6][S19][S44]"
+    ],
+    "answer_chars": 346,
+    "notes": "本次作答综合参考钱理群等《中国现代文学三十年（第三版）》与程光炜等《中国现代文学史（第三版）》两部核心教材，二者对“人的文学”的基本界定高度一致，并形成良好互补。钱理群教材详述了该观念的域外来源（欧洲人道主义文学与日本“白桦派”）、“人间本位主义”内涵、“平民文学”延伸、周作人随后的反思转向（《自己的园地》）以及沈从文对其人性传统的承续；程光炜教材则补充了其反对“古代的礼法”等不自然习惯制度的具体批判维度，并精炼总结其为新文学“主体精神”与“基本格局”奠基的地位。因名词解释篇幅须严控在300–450字，故略去《思想革命》及“贵族的文学”的展开辨析，也未涉及周作人1930年代《中国新文学的源流》中的后期论述，集中保留最核心的定性、内涵、延伸反思与文学史地位。全篇判断均严格依托教材原证，未引入教材外的臆断或自身发挥。",
+    "citation_order": [
+      "S3",
+      "S13",
+      "S15",
+      "S11",
+      "S37",
+      "S44",
+      "S7",
+      "S27",
+      "S6",
+      "S14",
+      "S19"
+    ],
+    "citations": {
+      "S3": {
+        "ref": "S3",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 22,
+        "chapter": "第一章 文学思潮与运动(一)"
+      },
+      "S13": {
+        "ref": "S13",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 22,
+        "chapter": "第一章 文学思潮与运动(一)"
+      },
+      "S15": {
+        "ref": "S15",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 30,
+        "chapter": "第一章 文学思潮与运动(一)"
+      },
+      "S11": {
+        "ref": "S11",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 14,
+        "chapter": "第一章 文学思潮与运动(一)"
+      },
+      "S37": {
+        "ref": "S37",
+        "book_id": "chengguangwei-xiandai-3e",
+        "book_short": "程光炜《现代文学史》",
+        "book_abbr": "程",
+        "color": "teal",
+        "title": "中国现代文学史（第三版）",
+        "authors": "程光炜、刘勇、吴晓东、孔庆东、郜元宝",
+        "edition": "第三版，北京大学出版社 2011",
+        "page": 44,
+        "chapter": "第二章 文学革命与白话文学"
+      },
+      "S44": {
+        "ref": "S44",
+        "book_id": "chengguangwei-xiandai-3e",
+        "book_short": "程光炜《现代文学史》",
+        "book_abbr": "程",
+        "color": "teal",
+        "title": "中国现代文学史（第三版）",
+        "authors": "程光炜、刘勇、吴晓东、孔庆东、郜元宝",
+        "edition": "第三版，北京大学出版社 2011",
+        "page": 45,
+        "chapter": "第二章 文学革命与白话文学"
+      },
+      "S7": {
+        "ref": "S7",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 22,
+        "chapter": "第一章 文学思潮与运动(一)"
+      },
+      "S27": {
+        "ref": "S27",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 22,
+        "chapter": "第一章 文学思潮与运动(一)"
+      },
+      "S6": {
+        "ref": "S6",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 23,
+        "chapter": "第一章 文学思潮与运动(一)"
+      },
+      "S14": {
+        "ref": "S14",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 23,
+        "chapter": "第一章 文学思潮与运动(一)"
+      },
+      "S19": {
+        "ref": "S19",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 256,
+        "chapter": "第十三章 沈从文"
+      }
+    },
+    "book_groups": [
+      {
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page_ranges": [
+          "14",
+          "22–23",
+          "30",
+          "256"
+        ],
+        "page_count": 5,
+        "ref_count": 9,
+        "chapters": [
+          "第一章 文学思潮与运动(一)",
+          "第十三章 沈从文"
+        ]
+      },
+      {
+        "book_id": "chengguangwei-xiandai-3e",
+        "book_short": "程光炜《现代文学史》",
+        "book_abbr": "程",
+        "color": "teal",
+        "title": "中国现代文学史（第三版）",
+        "authors": "程光炜、刘勇、吴晓东、孔庆东、郜元宝",
+        "edition": "第三版，北京大学出版社 2011",
+        "page_ranges": [
+          "44–45"
+        ],
+        "page_count": 2,
+        "ref_count": 2,
+        "chapters": [
+          "第二章 文学革命与白话文学"
+        ]
+      }
+    ],
+    "stats": {
+      "verified": true,
+      "exact_citations": 11,
+      "total_citations": 11,
+      "books_count": 2,
+      "read_calls": 5
+    },
+    "updated_date": "2026-12-11",
+    "school_count": 9,
+    "school_years": [
+      {
+        "school": "西南大学",
+        "year": 2021
+      },
+      {
+        "school": "上海师范大学",
+        "year": 2020
+      },
+      {
+        "school": "安徽师范大学",
+        "year": 2020
+      },
+      {
+        "school": "暨南大学",
+        "year": 2018
+      },
+      {
+        "school": "四川大学",
+        "year": 2017
+      },
+      {
+        "school": "华中师范大学",
+        "year": 2016
+      },
+      {
+        "school": "河北大学",
+        "year": 2016
+      },
+      {
+        "school": "河南大学",
+        "year": 2016
+      },
+      {
+        "school": "中国人民大学",
+        "year": 2003
+      }
+    ],
+    "domain": "literature",
+    "subject_label": "中国现当代文学"
+  },
+  {
+    "id": "rd-0160",
+    "qid": "eq-0658",
+    "question": "名词解释：朦胧诗",
+    "short_topic": "朦胧诗",
+    "year": 2021,
+    "years": [
+      2021,
+      2020,
+      2019,
+      2017,
+      2016,
+      2015,
+      2014,
+      2013,
+      2012,
+      2003
+    ],
+    "form": "名词解释",
+    "effective_form": "名词解释",
+    "display_form": "名词解释",
+    "prompt_version": "v2.5.1",
+    "schools": [
+      "中国人民大学",
+      "北京师范大学",
+      "南京师范大学",
+      "四川大学",
+      "上海师范大学",
+      "中央民族大学",
+      "广西民族大学",
+      "河北大学",
+      "郑州大学"
+    ],
+    "subjects": [
+      "cn_modern_lit"
+    ],
+    "answer_paragraphs": [
+      "“朦胧诗”是70年代末至80年代初兴起的新诗潮代表诗群，以1978年民刊《今天》创刊为标志[S9][S29]。其成员多起步于“文革”地下写作，虽非传统诗歌流派，但在探索意向上具有共同点[S5][S10]。1980年8月，章明在《诗刊》发表《令人气闷的“朦胧”》，批其晦涩难懂，“朦胧诗”由此得名[S22][S38]。随后引发论争，谢冕、孙绍振、徐敬亚以“三个崛起”声援，指出“新的美学原则在崛起”[S11][S22][S37]。",
+      "思想与艺术上，朦胧诗强调“个体”精神价值，主张由客体真实转向主体真实[S5][S22]。诗人怀抱“启蒙主义”激情与历史承担意识，突破陈旧语言模式[S5]。他们善用象征、隐喻、通感等现代技巧，以语言的“异质性”拒绝单一符号系统，形成“语言的反叛”[S5][S9]。代表诗人有北岛、舒婷、顾城等[S3]。北岛《回答》发出青年一代毫不妥协的声音，舒婷《致橡树》借木棉意象确认自我独立人格[S10][S41][S45]。作为当代诗歌复兴与转折的标志，朦胧诗开辟了多元探索格局[S2][S16][S36]。它虽略带自恋，且1983年后因大量模仿与社会世俗化而退潮，却为80年代“后朦胧诗”等后继者提供了前行动力[S1][S5][S8]。"
+    ],
+    "answer_chars": 352,
+    "notes": "1. **流派界定分歧与取舍**：陈思和《中国当代文学史教程（第二版）》习惯称之为“朦胧诗”派，而洪子诚《中国当代文学史（修订版）》明确指出“《今天》或‘朦胧诗’不是传统意义上的诗歌流派”，仅在诗歌精神和探索意向上具有共同点。答案采纳洪子诚更为审慎的界定，将其定位为新诗潮代表诗群，避免误作组织严密的传统流派。\n2. **代表诗人名单取舍**：两本教材均提到学界对朦胧诗成员范围存在差异，1986 年《五人诗选》及多数文学史以北岛、舒婷、顾城、江河、杨炼为主要评述对象，陈思和另列芒克、多多、梁小斌等。为契合名词解释精炼篇幅与避免堆砌人名的要求，正文仅举最具辨识度的北岛、舒婷、顾城等，并精选《回答》《致橡树》作点睛例证。\n3. **自身知识使用说明**：答案全部史实、诗学判断与例证阐释均严格依据上述两本教材正文及脚注，未引入教材之外的额外史实或推演。",
+    "citation_order": [
+      "S9",
+      "S29",
+      "S5",
+      "S10",
+      "S22",
+      "S38",
+      "S11",
+      "S37",
+      "S3",
+      "S41",
+      "S45",
+      "S2",
+      "S16",
+      "S36",
+      "S1",
+      "S8"
+    ],
+    "citations": {
+      "S9": {
+        "ref": "S9",
+        "book_id": "chensihe-dangdai-2e",
+        "book_short": "陈思和《当代文学史教程》",
+        "book_abbr": "陈",
+        "color": "ochre",
+        "title": "中国当代文学史教程（第二版）",
+        "authors": "陈思和",
+        "edition": "第2版，复旦大学出版社 2005",
+        "page": 263,
+        "chapter": "第十五章 新的美学原则的崛起"
+      },
+      "S29": {
+        "ref": "S29",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 236,
+        "chapter": "第十九章 新诗潮"
+      },
+      "S5": {
+        "ref": "S5",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 238,
+        "chapter": "第十九章 新诗潮"
+      },
+      "S10": {
+        "ref": "S10",
+        "book_id": "chensihe-dangdai-2e",
+        "book_short": "陈思和《当代文学史教程》",
+        "book_abbr": "陈",
+        "color": "ochre",
+        "title": "中国当代文学史教程（第二版）",
+        "authors": "陈思和",
+        "edition": "第2版，复旦大学出版社 2005",
+        "page": 174,
+        "chapter": "第九章 “文化大革命”时期的文学"
+      },
+      "S22": {
+        "ref": "S22",
+        "book_id": "chensihe-dangdai-2e",
+        "book_short": "陈思和《当代文学史教程》",
+        "book_abbr": "陈",
+        "color": "ochre",
+        "title": "中国当代文学史教程（第二版）",
+        "authors": "陈思和",
+        "edition": "第2版，复旦大学出版社 2005",
+        "page": 264,
+        "chapter": "第十五章 新的美学原则的崛起"
+      },
+      "S38": {
+        "ref": "S38",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 237,
+        "chapter": "第十九章 新诗潮"
+      },
+      "S11": {
+        "ref": "S11",
+        "book_id": "chensihe-dangdai-2e",
+        "book_short": "陈思和《当代文学史教程》",
+        "book_abbr": "陈",
+        "color": "ochre",
+        "title": "中国当代文学史教程（第二版）",
+        "authors": "陈思和",
+        "edition": "第2版，复旦大学出版社 2005",
+        "page": 203,
+        "chapter": "第十章 “五四”精神的重新凝聚"
+      },
+      "S37": {
+        "ref": "S37",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 237,
+        "chapter": "第十九章 新诗潮"
+      },
+      "S3": {
+        "ref": "S3",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 238,
+        "chapter": "第十九章 新诗潮"
+      },
+      "S41": {
+        "ref": "S41",
+        "book_id": "chensihe-dangdai-2e",
+        "book_short": "陈思和《当代文学史教程》",
+        "book_abbr": "陈",
+        "color": "ochre",
+        "title": "中国当代文学史教程（第二版）",
+        "authors": "陈思和",
+        "edition": "第2版，复旦大学出版社 2005",
+        "page": 202,
+        "chapter": "第十章 “五四”精神的重新凝聚"
+      },
+      "S45": {
+        "ref": "S45",
+        "book_id": "chensihe-dangdai-2e",
+        "book_short": "陈思和《当代文学史教程》",
+        "book_abbr": "陈",
+        "color": "ochre",
+        "title": "中国当代文学史教程（第二版）",
+        "authors": "陈思和",
+        "edition": "第2版，复旦大学出版社 2005",
+        "page": 268,
+        "chapter": "第十五章 新的美学原则的崛起"
+      },
+      "S2": {
+        "ref": "S2",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 238,
+        "chapter": "第十九章 新诗潮"
+      },
+      "S16": {
+        "ref": "S16",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 238,
+        "chapter": "第十九章 新诗潮"
+      },
+      "S36": {
+        "ref": "S36",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 237,
+        "chapter": "第十九章 新诗潮"
+      },
+      "S1": {
+        "ref": "S1",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 345,
+        "chapter": "第二十六章 90 年代的诗"
+      },
+      "S8": {
+        "ref": "S8",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 239,
+        "chapter": "第十九章 新诗潮"
+      }
+    },
+    "book_groups": [
+      {
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page_ranges": [
+          "236–239",
+          "345"
+        ],
+        "page_count": 5,
+        "ref_count": 10,
+        "chapters": [
+          "第十九章 新诗潮",
+          "第二十六章 90 年代的诗"
+        ]
+      },
+      {
+        "book_id": "chensihe-dangdai-2e",
+        "book_short": "陈思和《当代文学史教程》",
+        "book_abbr": "陈",
+        "color": "ochre",
+        "title": "中国当代文学史教程（第二版）",
+        "authors": "陈思和",
+        "edition": "第2版，复旦大学出版社 2005",
+        "page_ranges": [
+          "174",
+          "202–203",
+          "263–264",
+          "268"
+        ],
+        "page_count": 6,
+        "ref_count": 6,
+        "chapters": [
+          "第十五章 新的美学原则的崛起",
+          "第九章 “文化大革命”时期的文学",
+          "第十章 “五四”精神的重新凝聚"
+        ]
+      }
+    ],
+    "stats": {
+      "verified": true,
+      "exact_citations": 16,
+      "total_citations": 16,
+      "books_count": 2,
+      "read_calls": 6
+    },
+    "updated_date": "2026-12-11",
+    "school_count": 9,
+    "school_years": [
+      {
+        "school": "中央民族大学",
+        "year": 2021
+      },
+      {
+        "school": "上海师范大学",
+        "year": 2020
+      },
+      {
+        "school": "广西民族大学",
+        "year": 2020
+      },
+      {
+        "school": "四川大学",
+        "year": 2019
+      },
+      {
+        "school": "北京师范大学",
+        "year": 2017
+      },
+      {
+        "school": "河北大学",
+        "year": 2016
+      },
+      {
+        "school": "郑州大学",
+        "year": 2016
+      },
+      {
+        "school": "南京师范大学",
+        "year": 2015
+      },
+      {
+        "school": "北京师范大学",
+        "year": 2014
+      },
+      {
+        "school": "北京师范大学",
+        "year": 2013
+      },
+      {
+        "school": "北京师范大学",
+        "year": 2012
+      },
+      {
+        "school": "中国人民大学",
+        "year": 2003
+      }
+    ],
+    "domain": "literature",
+    "subject_label": "中国现当代文学"
+  },
+  {
+    "id": "rd-0173",
+    "qid": "ruc-2004-0247",
+    "question": "名词解释：政治抒情诗",
+    "short_topic": "政治抒情诗",
+    "year": 2021,
+    "years": [
+      2021,
+      2019,
+      2018,
+      2016,
+      2004,
+      2003
+    ],
+    "form": "名词解释",
+    "effective_form": "名词解释",
+    "display_form": "名词解释",
+    "prompt_version": "v2.5.1",
+    "schools": [
+      "中国人民大学",
+      "北京师范大学",
+      "吉林大学",
+      "福建师范大学",
+      "郑州大学"
+    ],
+    "subjects": [
+      "cn_modern_lit"
+    ],
+    "answer_paragraphs": [
+      "政治抒情诗是50至70年代最主要的诗歌样式，也是当代政治与文学特殊关系的产物[S1][S17]。这一概念约出现于五六十年代之交，典型样态在50年代初已形成[S13]。它承继中国新诗崇尚力与宏伟的浪漫诗风及“左联”、抗战鼓动诗，又吸收西方浪漫派与马雅可夫斯基的遗产[S13][S29]。诗人以“阶级”或“人民”的代言人身份介入现实，常以政治观点为纲展开观念演绎，形象多化为抽象的象征性符号[S1][S33]。体式以长诗为主，将“楼梯体”诗行融入古典对偶与排比，讲求节奏分明、声韵铿锵[S1][S29]。这种诉诸公众朗诵与集体参与的“广场诗歌”，旨在增强政治动员力量[S1]。",
+      "贺敬之与郭小川是该诗体的代表诗人[S8]。贺敬之的《放声歌唱》《雷锋之歌》等长诗，对政治抒情诗体制的建立起到重要作用[S8]。郭小川的《致青年公民》与之齐名，《望星空》则试图离开流行政治语言，敏锐触及个体生命与历史洪流的矛盾[S2][S14][S81]。不过，该诗体若局限于特定政治观念与口号，易走向公式化，部分作品甚至随政治变动而不断删改[S8][S33]。它在“文革”及新时期初期仍有延续，其英雄激情与铺陈排比的抒情方式也影响了后来部分新诗潮写作[S15][S17][S18]。"
+    ],
+    "answer_chars": 387,
+    "notes": "本题跨检洪子诚《中国当代文学史（修订版）》、陈思和《中国当代文学史教程（第二版）》及两部现代文学史教材。钱理群与程光炜教材中虽提及解放战争时期绿原等七月派诗人的政治抒情诗，但考研文学史语境中的“政治抒情诗”核心指向当代50至70年代定型的诗体模式，故以洪子诚教材第五章第四节的系统界定为主干，统筹界定、渊源、艺术特征、代表作家、局限与文学史承转；同时吸纳陈思和教材关于郭小川《致青年公民》与《放声歌唱》齐名及《望星空》体现个体生命与历史洪流矛盾的精当评析，使贺、郭二人的代表性与差异性更加立体。因名词解释篇幅有限，未展开列举石方禹、邵燕祥、胡风《时间开始了》及李瑛、闻捷等次要名单，以保证核心采分点紧凑集中。答案完全依托上述教材书证，未引入教材外未经核实的信息。",
+    "citation_order": [
+      "S1",
+      "S17",
+      "S13",
+      "S29",
+      "S33",
+      "S8",
+      "S2",
+      "S14",
+      "S81",
+      "S15",
+      "S18"
+    ],
+    "citations": {
+      "S1": {
+        "ref": "S1",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 68,
+        "chapter": "第五章 诗歌体式和诗歌事件"
+      },
+      "S17": {
+        "ref": "S17",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 216,
+        "chapter": "第十八章"
+      },
+      "S13": {
+        "ref": "S13",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 67,
+        "chapter": "第五章 诗歌体式和诗歌事件"
+      },
+      "S29": {
+        "ref": "S29",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 68,
+        "chapter": "第五章 诗歌体式和诗歌事件"
+      },
+      "S33": {
+        "ref": "S33",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 68,
+        "chapter": "第五章 诗歌体式和诗歌事件"
+      },
+      "S8": {
+        "ref": "S8",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 69,
+        "chapter": "第五章 诗歌体式和诗歌事件"
+      },
+      "S2": {
+        "ref": "S2",
+        "book_id": "chensihe-dangdai-2e",
+        "book_short": "陈思和《当代文学史教程》",
+        "book_abbr": "陈",
+        "color": "ochre",
+        "title": "中国当代文学史教程（第二版）",
+        "authors": "陈思和",
+        "edition": "第2版，复旦大学出版社 2005",
+        "page": 101,
+        "chapter": "第五章 新的社会矛盾的探索"
+      },
+      "S14": {
+        "ref": "S14",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 70,
+        "chapter": "第五章 诗歌体式和诗歌事件"
+      },
+      "S81": {
+        "ref": "S81",
+        "book_id": "chensihe-dangdai-2e",
+        "book_short": "陈思和《当代文学史教程》",
+        "book_abbr": "陈",
+        "color": "ochre",
+        "title": "中国当代文学史教程（第二版）",
+        "authors": "陈思和",
+        "edition": "第2版，复旦大学出版社 2005",
+        "page": 97,
+        "chapter": "第五章 新的社会矛盾的探索"
+      },
+      "S15": {
+        "ref": "S15",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 178,
+        "chapter": "第十五章"
+      },
+      "S18": {
+        "ref": "S18",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 250,
+        "chapter": "第十九章 新诗潮"
+      }
+    },
+    "book_groups": [
+      {
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page_ranges": [
+          "67–70",
+          "178",
+          "216",
+          "250"
+        ],
+        "page_count": 7,
+        "ref_count": 9,
+        "chapters": [
+          "第五章 诗歌体式和诗歌事件",
+          "第十八章",
+          "第十五章",
+          "第十九章 新诗潮"
+        ]
+      },
+      {
+        "book_id": "chensihe-dangdai-2e",
+        "book_short": "陈思和《当代文学史教程》",
+        "book_abbr": "陈",
+        "color": "ochre",
+        "title": "中国当代文学史教程（第二版）",
+        "authors": "陈思和",
+        "edition": "第2版，复旦大学出版社 2005",
+        "page_ranges": [
+          "97",
+          "101"
+        ],
+        "page_count": 2,
+        "ref_count": 2,
+        "chapters": [
+          "第五章 新的社会矛盾的探索"
+        ]
+      }
+    ],
+    "stats": {
+      "verified": true,
+      "exact_citations": 15,
+      "total_citations": 15,
+      "books_count": 2,
+      "read_calls": 7
+    },
+    "updated_date": "2026-12-11",
+    "school_count": 5,
+    "school_years": [
+      {
+        "school": "郑州大学",
+        "year": 2021
+      },
+      {
+        "school": "吉林大学",
+        "year": 2019
+      },
+      {
+        "school": "福建师范大学",
+        "year": 2018
+      },
+      {
+        "school": "北京师范大学",
+        "year": 2016
+      },
+      {
+        "school": "中国人民大学",
+        "year": 2004
+      },
+      {
+        "school": "中国人民大学",
+        "year": 2003
+      }
+    ],
+    "domain": "literature",
+    "subject_label": "中国现当代文学"
+  },
+  {
+    "id": "rd-0365",
+    "qid": "eq-0843",
+    "question": "名词解释：茶馆",
+    "short_topic": "茶馆",
+    "year": 2021,
+    "years": [
+      2021,
+      2017,
+      2015,
+      2012,
+      2011
+    ],
+    "form": "名词解释",
+    "effective_form": "名词解释",
+    "display_form": "名词解释",
+    "prompt_version": "v2.5.1",
+    "schools": [
+      "中国人民大学",
+      "北京师范大学",
+      "南开大学",
+      "四川大学",
+      "福建师范大学"
+    ],
+    "subjects": [
+      "cn_modern_lit"
+    ],
+    "answer_paragraphs": [
+      "《茶馆》是老舍1957年发表于《收获》创刊号的三幕话剧，也是他戏剧创作的最高峰[S5][S17][S18]。剧作以北京裕泰茶馆为舞台，三幕分别截取清末戊戌变法后、民初军阀混战与抗战后三个历史场景[S17][S75]。它借小人物在茶馆这个“小社会”中的浮沉，从民间侧面折射出近半个世纪的中国历史变迁[S17][S74]。茶馆掌柜王利发、资本家秦仲义与旗人常四爷贯穿全剧，三人道路迥异，最终却都走投无路[S33][S75]。结尾三人撒纸钱“祭奠自己”，王利发悬梁自尽，为三个旧时代唱出一曲凄凉的“葬歌”[S33][S76]。",
+      "在艺术上，《茶馆》摒弃中心情节，采用“图卷戏”式的三个横断面连缀结构[S17][S79]。老舍以“人物带动故事”，令主要人物由壮到老、次要人物父子相承，将三教九流织成旧北京民间“浮世绘”[S17][S74][S79]。剧作善用北京口语，三言两语便勾勒出鲜活肖像，于温婉幽默与“含泪的笑”中接续了深厚的人性传统[S19][S77]。虽后半部人物刻画与情节设计和第一幕略显不协调，仍无损其艺术高度[S19]。经北京人艺焦菊隐、于是之等搬演，该剧确立了当代话剧的经典地位[S19]。它以民间日常承载宏大历史变迁，堪称中国当代戏剧舞台首屈一指的杰作[S17][S74]。"
+    ],
+    "answer_chars": 381,
+    "notes": "1. **发表月份分歧处理**：关于《茶馆》在《收获》创刊号的发表月份，洪子诚《中国当代文学史（修订版）》第148页脚注记为“1957年6月”，钱理群等《中国现代文学三十年（第三版）》第227页年表记为“7月”。作为名词解释，正文仅保留共识性的“1957年发表于《收获》创刊号”，避免在次要月份细节上纠缠。\n2. **多教材视角融合**：洪子诚《中国当代文学史（修订版）》侧重“图卷戏”形式、“含泪的笑”的人性传统、后半部结构略显不协调的客观审视以及北京人艺演出的经典化意义；陈思和《中国当代文学史教程（第二版）》侧重民间“浮世绘”、“三个横断面连缀式结构”与“人物带动故事”技法，以及结尾“葬歌”的象征意味；程光炜等《中国现代文学史（第三版）》给出“戏剧高峰”的简明定位。答案综合三书共识，紧扣名词解释 300–450 字篇幅要求，舍弃对单场细部冲突（如常四爷与二德子、马五爷纠葛）及全部次要人物清单的展开。\n3. **自身知识说明**：未引入超出教材的额外史料，仅将“旧北平”统一表述为“旧北京”以与洪子诚教材表述协调。",
+    "citation_order": [
+      "S5",
+      "S17",
+      "S18",
+      "S75",
+      "S74",
+      "S33",
+      "S76",
+      "S79",
+      "S19",
+      "S77"
+    ],
+    "citations": {
+      "S5": {
+        "ref": "S5",
+        "book_id": "chengguangwei-xiandai-3e",
+        "book_short": "程光炜《现代文学史》",
+        "book_abbr": "程",
+        "color": "teal",
+        "title": "中国现代文学史（第三版）",
+        "authors": "程光炜、刘勇、吴晓东、孔庆东、郜元宝",
+        "edition": "第三版，北京大学出版社 2011",
+        "page": 217,
+        "chapter": "第十二章 老舍与现代市民小说"
+      },
+      "S17": {
+        "ref": "S17",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 148,
+        "chapter": "第十二章 话剧"
+      },
+      "S18": {
+        "ref": "S18",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 148,
+        "chapter": "第十二章 话剧"
+      },
+      "S75": {
+        "ref": "S75",
+        "book_id": "chensihe-dangdai-2e",
+        "book_short": "陈思和《当代文学史教程》",
+        "book_abbr": "陈",
+        "color": "ochre",
+        "title": "中国当代文学史教程（第二版）",
+        "authors": "陈思和",
+        "edition": "第2版，复旦大学出版社 2005",
+        "page": 83,
+        "chapter": "第四章 重建现代历史的叙事"
+      },
+      "S74": {
+        "ref": "S74",
+        "book_id": "chensihe-dangdai-2e",
+        "book_short": "陈思和《当代文学史教程》",
+        "book_abbr": "陈",
+        "color": "ochre",
+        "title": "中国当代文学史教程（第二版）",
+        "authors": "陈思和",
+        "edition": "第2版，复旦大学出版社 2005",
+        "page": 83,
+        "chapter": "第四章 重建现代历史的叙事"
+      },
+      "S33": {
+        "ref": "S33",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 149,
+        "chapter": "第十二章 话剧"
+      },
+      "S76": {
+        "ref": "S76",
+        "book_id": "chensihe-dangdai-2e",
+        "book_short": "陈思和《当代文学史教程》",
+        "book_abbr": "陈",
+        "color": "ochre",
+        "title": "中国当代文学史教程（第二版）",
+        "authors": "陈思和",
+        "edition": "第2版，复旦大学出版社 2005",
+        "page": 84,
+        "chapter": "第四章 重建现代历史的叙事"
+      },
+      "S79": {
+        "ref": "S79",
+        "book_id": "chensihe-dangdai-2e",
+        "book_short": "陈思和《当代文学史教程》",
+        "book_abbr": "陈",
+        "color": "ochre",
+        "title": "中国当代文学史教程（第二版）",
+        "authors": "陈思和",
+        "edition": "第2版，复旦大学出版社 2005",
+        "page": 85,
+        "chapter": "第四章 重建现代历史的叙事"
+      },
+      "S19": {
+        "ref": "S19",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 149,
+        "chapter": "第十二章 话剧"
+      },
+      "S77": {
+        "ref": "S77",
+        "book_id": "chensihe-dangdai-2e",
+        "book_short": "陈思和《当代文学史教程》",
+        "book_abbr": "陈",
+        "color": "ochre",
+        "title": "中国当代文学史教程（第二版）",
+        "authors": "陈思和",
+        "edition": "第2版，复旦大学出版社 2005",
+        "page": 84,
+        "chapter": "第四章 重建现代历史的叙事"
+      }
+    },
+    "book_groups": [
+      {
+        "book_id": "chengguangwei-xiandai-3e",
+        "book_short": "程光炜《现代文学史》",
+        "book_abbr": "程",
+        "color": "teal",
+        "title": "中国现代文学史（第三版）",
+        "authors": "程光炜、刘勇、吴晓东、孔庆东、郜元宝",
+        "edition": "第三版，北京大学出版社 2011",
+        "page_ranges": [
+          "217"
+        ],
+        "page_count": 1,
+        "ref_count": 1,
+        "chapters": [
+          "第十二章 老舍与现代市民小说"
+        ]
+      },
+      {
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page_ranges": [
+          "148–149"
+        ],
+        "page_count": 2,
+        "ref_count": 4,
+        "chapters": [
+          "第十二章 话剧"
+        ]
+      },
+      {
+        "book_id": "chensihe-dangdai-2e",
+        "book_short": "陈思和《当代文学史教程》",
+        "book_abbr": "陈",
+        "color": "ochre",
+        "title": "中国当代文学史教程（第二版）",
+        "authors": "陈思和",
+        "edition": "第2版，复旦大学出版社 2005",
+        "page_ranges": [
+          "83–85"
+        ],
+        "page_count": 3,
+        "ref_count": 5,
+        "chapters": [
+          "第四章 重建现代历史的叙事"
+        ]
+      }
+    ],
+    "stats": {
+      "verified": true,
+      "exact_citations": 10,
+      "total_citations": 10,
+      "books_count": 3,
+      "read_calls": 8
+    },
+    "updated_date": "2026-12-11",
+    "school_count": 5,
+    "school_years": [
+      {
+        "school": "南开大学",
+        "year": 2021
+      },
+      {
+        "school": "福建师范大学",
+        "year": 2017
+      },
+      {
+        "school": "四川大学",
+        "year": 2015
+      },
+      {
+        "school": "中国人民大学",
+        "year": 2012
+      },
+      {
+        "school": "北京师范大学",
+        "year": 2011
+      }
+    ],
+    "domain": "literature",
+    "subject_label": "中国现当代文学"
+  },
+  {
+    "id": "rd-0065",
+    "qid": "eq-0566",
+    "question": "名词解释：样板戏",
+    "short_topic": "样板戏",
+    "year": 2021,
+    "years": [
+      2021,
+      2019,
+      2016,
+      2001
+    ],
+    "form": "名词解释",
+    "effective_form": "名词解释",
+    "display_form": "名词解释",
+    "prompt_version": "v2.5.1",
+    "schools": [
+      "中国人民大学",
+      "湖南师范大学",
+      "中央民族大学",
+      "河北大学"
+    ],
+    "subjects": [
+      "cn_modern_lit"
+    ],
+    "answer_paragraphs": [
+      "样板戏全称“革命样板戏”，是“文革”时期官方力推的公开文艺典范[S3][S38]。它源于1964年全国京剧现代戏观摩大会，经江青等人直接干预完成样板化改造[S3]。1966年底至1967年，官方确立首批八个作品，涵盖京剧、芭蕾舞剧与交响音乐，后增至十余部[S5][S13][S34]。京剧《红灯记》《智取威虎山》与芭蕾舞剧《红色娘子军》最具代表性[S13][S34]。政治权力严密控制其生产，借移植改编与电影复制强行普及，垄断了文艺经典的阐释权[S1][S2][S6][S12]。",
+      "创作上，样板戏奉行“根本任务论”，将塑造工农兵英雄作为文艺根本任务[S38][S43]。它以突出主要英雄的“三突出”原则塑造“高、大、全”式人物，并借“三结合”使作家沦为工具化劳动者[S11][S38]。不过，多数剧目移植自既有文本，融合传统京剧程式与西方芭蕾、交响乐技法，还暗含民间“隐形结构”[S15][S38][S48]。如《红灯记》“赴宴斗鸠山”依托“道魔斗法”模式，凭唇枪舌战保留了一定艺术魅力[S48]。它虽呈现政治乌托邦想象与大众艺术形式结合的复杂面貌，但其强推的模式化法则窒息了创作活力[S6][S36]。作为“文革”时代精神生活的官方象征，样板戏最终造成公开文学的荒芜与畸形发展[S33][S36]。"
+    ],
+    "answer_chars": 377,
+    "notes": "1. 教材分歧与处理：关于“样板戏”的正式命名与后期总数，洪子诚《中国当代文学史（修订版）》指出1967年《红旗》第6期社论首次正式使用“样板戏”说法、同年5月31日《人民日报》首次开列“八个革命样板戏”名单，并援引1974年说法称总数“已有十六、七个”；陈思和《中国当代文学史教程（第二版）》则认为1966年12月26日《人民日报》文章首次并称八个“革命现代样板作品”，至1975年增至18个。答案正文采用“1966年底至1967年确立首批八个作品，后增至十余部”的兼容表述，兼顾两书史实。\n2. 视域整合与篇幅取舍：综合洪子诚关于政治权力垄断、移植改编与“政治乌托邦想象与大众艺术形式的结合”的体制分析，以及陈思和关于“根本任务论”“三突出”“三结合”和民间“隐形结构”（如《红灯记》“道魔斗法”）的审美辨析；鉴于名词解释篇幅要求，未完整罗列全部十八个剧目与演职人员名单，仅精选最具代表性的三部作品点明特征。\n3. 本题全部史实与学术判断均直接依据上述两本教材，未引入额外未核验信息。",
+    "citation_order": [
+      "S3",
+      "S38",
+      "S5",
+      "S13",
+      "S34",
+      "S1",
+      "S2",
+      "S6",
+      "S12",
+      "S43",
+      "S11",
+      "S15",
+      "S48",
+      "S36",
+      "S33"
+    ],
+    "citations": {
+      "S3": {
+        "ref": "S3",
+        "book_id": "chensihe-dangdai-2e",
+        "book_short": "陈思和《当代文学史教程》",
+        "book_abbr": "陈",
+        "color": "ochre",
+        "title": "中国当代文学史教程（第二版）",
+        "authors": "陈思和",
+        "edition": "第2版，复旦大学出版社 2005",
+        "page": 164,
+        "chapter": "第九章 “文化大革命”时期的文学"
+      },
+      "S38": {
+        "ref": "S38",
+        "book_id": "chensihe-dangdai-2e",
+        "book_short": "陈思和《当代文学史教程》",
+        "book_abbr": "陈",
+        "color": "ochre",
+        "title": "中国当代文学史教程（第二版）",
+        "authors": "陈思和",
+        "edition": "第2版，复旦大学出版社 2005",
+        "page": 167,
+        "chapter": "第九章 “文化大革命”时期的文学"
+      },
+      "S5": {
+        "ref": "S5",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 170,
+        "chapter": "第十四章"
+      },
+      "S13": {
+        "ref": "S13",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 170,
+        "chapter": "第十四章"
+      },
+      "S34": {
+        "ref": "S34",
+        "book_id": "chensihe-dangdai-2e",
+        "book_short": "陈思和《当代文学史教程》",
+        "book_abbr": "陈",
+        "color": "ochre",
+        "title": "中国当代文学史教程（第二版）",
+        "authors": "陈思和",
+        "edition": "第2版，复旦大学出版社 2005",
+        "page": 165,
+        "chapter": "第九章 “文化大革命”时期的文学"
+      },
+      "S1": {
+        "ref": "S1",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 171,
+        "chapter": "第十四章 重新构造“经典”"
+      },
+      "S2": {
+        "ref": "S2",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 171,
+        "chapter": "第十四章 重新构造“经典”"
+      },
+      "S6": {
+        "ref": "S6",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 173,
+        "chapter": "第十四章 重新构造“经典”"
+      },
+      "S12": {
+        "ref": "S12",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 169,
+        "chapter": "第十四章"
+      },
+      "S43": {
+        "ref": "S43",
+        "book_id": "chensihe-dangdai-2e",
+        "book_short": "陈思和《当代文学史教程》",
+        "book_abbr": "陈",
+        "color": "ochre",
+        "title": "中国当代文学史教程（第二版）",
+        "authors": "陈思和",
+        "edition": "第2版，复旦大学出版社 2005",
+        "page": 187,
+        "chapter": "第九章 “文化大革命”时期的文学"
+      },
+      "S11": {
+        "ref": "S11",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 167,
+        "chapter": "第十三章 走向“文革文学”"
+      },
+      "S15": {
+        "ref": "S15",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 172,
+        "chapter": "第十四章 重新构造“经典”"
+      },
+      "S48": {
+        "ref": "S48",
+        "book_id": "chensihe-dangdai-2e",
+        "book_short": "陈思和《当代文学史教程》",
+        "book_abbr": "陈",
+        "color": "ochre",
+        "title": "中国当代文学史教程（第二版）",
+        "authors": "陈思和",
+        "edition": "第2版，复旦大学出版社 2005",
+        "page": 168,
+        "chapter": "第九章 “文化大革命”时期的文学"
+      },
+      "S36": {
+        "ref": "S36",
+        "book_id": "chensihe-dangdai-2e",
+        "book_short": "陈思和《当代文学史教程》",
+        "book_abbr": "陈",
+        "color": "ochre",
+        "title": "中国当代文学史教程（第二版）",
+        "authors": "陈思和",
+        "edition": "第2版，复旦大学出版社 2005",
+        "page": 165,
+        "chapter": "第九章 “文化大革命”时期的文学"
+      },
+      "S33": {
+        "ref": "S33",
+        "book_id": "chensihe-dangdai-2e",
+        "book_short": "陈思和《当代文学史教程》",
+        "book_abbr": "陈",
+        "color": "ochre",
+        "title": "中国当代文学史教程（第二版）",
+        "authors": "陈思和",
+        "edition": "第2版，复旦大学出版社 2005",
+        "page": 164,
+        "chapter": "第九章 “文化大革命”时期的文学"
+      }
+    },
+    "book_groups": [
+      {
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page_ranges": [
+          "167",
+          "169–173"
+        ],
+        "page_count": 6,
+        "ref_count": 8,
+        "chapters": [
+          "第十四章",
+          "第十四章 重新构造“经典”",
+          "第十三章 走向“文革文学”"
+        ]
+      },
+      {
+        "book_id": "chensihe-dangdai-2e",
+        "book_short": "陈思和《当代文学史教程》",
+        "book_abbr": "陈",
+        "color": "ochre",
+        "title": "中国当代文学史教程（第二版）",
+        "authors": "陈思和",
+        "edition": "第2版，复旦大学出版社 2005",
+        "page_ranges": [
+          "164–165",
+          "167–168",
+          "187"
+        ],
+        "page_count": 5,
+        "ref_count": 7,
+        "chapters": [
+          "第九章 “文化大革命”时期的文学"
+        ]
+      }
+    ],
+    "stats": {
+      "verified": true,
+      "exact_citations": 15,
+      "total_citations": 15,
+      "books_count": 2,
+      "read_calls": 7
+    },
+    "updated_date": "2026-12-11",
+    "school_count": 4,
+    "school_years": [
+      {
+        "school": "河北大学",
+        "year": 2021
+      },
+      {
+        "school": "湖南师范大学",
+        "year": 2019
+      },
+      {
+        "school": "中央民族大学",
+        "year": 2016
+      },
+      {
+        "school": "中国人民大学",
+        "year": 2001
+      }
+    ],
+    "domain": "literature",
+    "subject_label": "中国现当代文学"
+  },
+  {
+    "id": "rd-0102",
+    "qid": "eq-0601",
+    "question": "名词解释：爱美剧",
+    "short_topic": "爱美剧",
+    "year": 2021,
+    "years": [
+      2021,
+      2019,
+      2017,
+      2002
+    ],
+    "form": "名词解释",
+    "effective_form": "名词解释",
+    "display_form": "名词解释",
+    "prompt_version": "v2.5.1",
+    "schools": [
+      "中国人民大学",
+      "东北师范大学",
+      "华东师范大学",
+      "湖南师范大学"
+    ],
+    "subjects": [
+      "cn_modern_lit"
+    ],
+    "answer_paragraphs": [
+      "爱美剧是1921年前后兴起于中国剧坛的非营业性戏剧运动[S1][S7]。“爱美”是英文Amateur的音译，意为业余的、非职业的[S1]。它针对文明新戏商业化堕落的弊端，并受欧洲“小剧场运动”启发而兴起[S1][S7][S13]。1921年，陈大悲在《晨报》连载《爱美的戏剧》，率先系统倡导开展该运动[S1]。随后，民众戏剧社与上海戏剧协社相继成立，校园学生演剧形成高潮，以非营业性质提倡艺术新剧[S7][S21][S23]。",
+      "在艺术实践上，爱美剧重视剧本创作并推行“导演制”[S6][S24]。创作上，它坚持“五四”启蒙传统，提倡反映时代人生的“写实的社会剧”[S15]。陈大悲《幽兰女士》、欧阳予倩《泼妇》等剧作直面社会问题，起到了思想启蒙作用[S26][S29]。演出上，它以“导演制”取代“明星制”，追求逼真、生活化的舞台效果，创造出“剧场戏剧”模式[S24]。1924年，洪深为上海戏剧协社改编执导《少奶奶的扇子》，成为创建新排演制度的经典示范[S23][S24]。1927年前后，爱美剧因业余剧团难以持久而趋于沉寂[S4][S10]。但它摆脱了文明戏的商业积弊，确立了戏剧的文学地位，为中国现代话剧发展及走向职业化奠定了基础[S6][S12][S23]。"
+    ],
+    "answer_chars": 367,
+    "notes": "1. **教材融合与侧重**：综合钱理群等《中国现代文学三十年（第三版）》与程光炜等《中国现代文学史（第三版）》的相关论述。程版清晰梳理了“爱美剧”的词源、陈大悲《爱美的戏剧》的首倡时间、民众戏剧社与上海戏剧协社的实践及1927年前后沉寂的脉络；钱版则深入剖析了“爱美剧”与“小剧场运动”在“写实的社会剧”、以“导演制”取代“明星制”、“剧场戏剧”模式、剧本的文学地位确立以及业余剧团难以持久等方面的理论与历史意义。两书互补，构成本答案的完整框架。\n2. **细节勘误与取舍**：钱版第163页年表（S8）将陈大悲《爱美的戏剧》连载于北京《晨报》列于“1918年”项下，疑系年表编排错置；程版第130页正文（S1）明确记载为1921年4月20日至8月4日，与学界共识一致，故采信1921年。此外，程版第130页末将“上海戏剧协社”略印作“上海戏剧社”，次页（S23）及钱版均作“上海戏剧协社”，正文统一采用规范全称“上海戏剧协社”。\n3. **篇幅与精简**：针对名词解释 300–450 字的篇幅要求，舍去了民众戏剧社13位发起人名单、十余所高校剧社列表以及人艺戏剧专门学校等次要细节，聚焦定性、代表社团、创作与体制双维度特征、经典剧作及局限与历史地位。答案全部事实均来自教材查证，未使用额外未证实的自身知识。",
+    "citation_order": [
+      "S1",
+      "S7",
+      "S13",
+      "S21",
+      "S23",
+      "S6",
+      "S24",
+      "S15",
+      "S26",
+      "S29",
+      "S4",
+      "S10",
+      "S12"
+    ],
+    "citations": {
+      "S1": {
+        "ref": "S1",
+        "book_id": "chengguangwei-xiandai-3e",
+        "book_short": "程光炜《现代文学史》",
+        "book_abbr": "程",
+        "color": "teal",
+        "title": "中国现代文学史（第三版）",
+        "authors": "程光炜、刘勇、吴晓东、孔庆东、郜元宝",
+        "edition": "第三版，北京大学出版社 2011",
+        "page": 130,
+        "chapter": "第七章 现代话剧的孕育与进展"
+      },
+      "S7": {
+        "ref": "S7",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 154,
+        "chapter": "第八章 戏剧(一)"
+      },
+      "S13": {
+        "ref": "S13",
+        "book_id": "chengguangwei-xiandai-3e",
+        "book_short": "程光炜《现代文学史》",
+        "book_abbr": "程",
+        "color": "teal",
+        "title": "中国现代文学史（第三版）",
+        "authors": "程光炜、刘勇、吴晓东、孔庆东、郜元宝",
+        "edition": "第三版，北京大学出版社 2011",
+        "page": 130,
+        "chapter": "第七章 现代话剧的孕育与进展"
+      },
+      "S21": {
+        "ref": "S21",
+        "book_id": "chengguangwei-xiandai-3e",
+        "book_short": "程光炜《现代文学史》",
+        "book_abbr": "程",
+        "color": "teal",
+        "title": "中国现代文学史（第三版）",
+        "authors": "程光炜、刘勇、吴晓东、孔庆东、郜元宝",
+        "edition": "第三版，北京大学出版社 2011",
+        "page": 130,
+        "chapter": "第七章 现代话剧的孕育与进展"
+      },
+      "S23": {
+        "ref": "S23",
+        "book_id": "chengguangwei-xiandai-3e",
+        "book_short": "程光炜《现代文学史》",
+        "book_abbr": "程",
+        "color": "teal",
+        "title": "中国现代文学史（第三版）",
+        "authors": "程光炜、刘勇、吴晓东、孔庆东、郜元宝",
+        "edition": "第三版，北京大学出版社 2011",
+        "page": 131,
+        "chapter": "第七章 现代话剧的孕育与进展"
+      },
+      "S6": {
+        "ref": "S6",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 155,
+        "chapter": "第八章 戏剧(一)"
+      },
+      "S24": {
+        "ref": "S24",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 155,
+        "chapter": "第八章 戏剧(一)"
+      },
+      "S15": {
+        "ref": "S15",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 154,
+        "chapter": "第八章 戏剧(一)"
+      },
+      "S26": {
+        "ref": "S26",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 155,
+        "chapter": "第八章 戏剧(一)"
+      },
+      "S29": {
+        "ref": "S29",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 156,
+        "chapter": "第八章 戏剧(一)"
+      },
+      "S4": {
+        "ref": "S4",
+        "book_id": "chengguangwei-xiandai-3e",
+        "book_short": "程光炜《现代文学史》",
+        "book_abbr": "程",
+        "color": "teal",
+        "title": "中国现代文学史（第三版）",
+        "authors": "程光炜、刘勇、吴晓东、孔庆东、郜元宝",
+        "edition": "第三版，北京大学出版社 2011",
+        "page": 131,
+        "chapter": "第七章 现代话剧的孕育与进展"
+      },
+      "S10": {
+        "ref": "S10",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 382,
+        "chapter": "第二十章 戏剧(二)"
+      },
+      "S12": {
+        "ref": "S12",
+        "book_id": "chengguangwei-xiandai-3e",
+        "book_short": "程光炜《现代文学史》",
+        "book_abbr": "程",
+        "color": "teal",
+        "title": "中国现代文学史（第三版）",
+        "authors": "程光炜、刘勇、吴晓东、孔庆东、郜元宝",
+        "edition": "第三版，北京大学出版社 2011",
+        "page": 128,
+        "chapter": "第七章 现代话剧的孕育与进展"
+      }
+    },
+    "book_groups": [
+      {
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page_ranges": [
+          "154–156",
+          "382"
+        ],
+        "page_count": 4,
+        "ref_count": 7,
+        "chapters": [
+          "第八章 戏剧(一)",
+          "第二十章 戏剧(二)"
+        ]
+      },
+      {
+        "book_id": "chengguangwei-xiandai-3e",
+        "book_short": "程光炜《现代文学史》",
+        "book_abbr": "程",
+        "color": "teal",
+        "title": "中国现代文学史（第三版）",
+        "authors": "程光炜、刘勇、吴晓东、孔庆东、郜元宝",
+        "edition": "第三版，北京大学出版社 2011",
+        "page_ranges": [
+          "128",
+          "130–131"
+        ],
+        "page_count": 3,
+        "ref_count": 6,
+        "chapters": [
+          "第七章 现代话剧的孕育与进展"
+        ]
+      }
+    ],
+    "stats": {
+      "verified": true,
+      "exact_citations": 16,
+      "total_citations": 16,
+      "books_count": 2,
+      "read_calls": 6
+    },
+    "updated_date": "2026-12-11",
+    "school_count": 4,
+    "school_years": [
+      {
+        "school": "华东师范大学",
+        "year": 2021
+      },
+      {
+        "school": "东北师范大学",
+        "year": 2019
+      },
+      {
+        "school": "湖南师范大学",
+        "year": 2017
+      },
+      {
+        "school": "中国人民大学",
+        "year": 2002
+      }
+    ],
+    "domain": "literature",
+    "subject_label": "中国现当代文学"
+  },
+  {
+    "id": "rd-0328",
+    "qid": "ruc-2008-0353",
+    "question": "名词解释：“重写文学史”",
+    "short_topic": "重写文学史",
+    "year": 2021,
+    "years": [
+      2021,
+      2019,
+      2018,
+      2008,
+      2007
+    ],
+    "form": "名词解释",
+    "effective_form": "名词解释",
+    "display_form": "名词解释",
+    "prompt_version": "v2.5.1",
+    "schools": [
+      "中国人民大学",
+      "湖南师范大学",
+      "安徽大学",
+      "福建师范大学"
+    ],
+    "subjects": [
+      "cn_modern_lit"
+    ],
+    "answer_paragraphs": [
+      "“重写文学史”是20世纪80年代兴起的现当代文学史重估思潮与学术实践[S24][S2]。1988至1989年，陈思和、王晓明在《上海文论》主持同名专栏，使这一活动具备了明确规划意识[S3][S2]。它呼应“新文学整体观”与“20世纪中国文学”等命题，也受夏志清《中国现代小说史》推动[S24][S1]。在“还历史本来面目”口号下，学界打破阶级论主导的文学史偏见[S23][S40]。启蒙主义、“文学现代化”、“走向世界文学”与“回到文学自身”（“纯文学”）成为新尺度[S40][S2]。实践中，左翼文学与当代50—70年代文学失去主导地位，《子夜》等经典被重新评价[S40][S3]。沈从文、张爱玲及“新感觉派”等长期被湮没的作家流派获得发掘提升[S40]。鲁迅、曹禺等作家也发生阐释转移，《野草》《原野》等作品地位上升[S40][S42]。",
+      "这一思潮打破单一文学史叙事，为“新时期文学”提供了历史依据与思想艺术资源[S36]。它激发了学科活力，推动了文学史观的变化，并催生了《中国现代文学史》等多种新版著作[S6]。不过，其以“现代派”为参照“离弃”左翼传统的做法也带来偏颇，在90年代引发反思[S48][S53]。"
+    ],
+    "answer_chars": 353,
+    "notes": "1. 教材取舍与视角整合：本题核心框架以洪子诚《中国当代文学史（修订版）》第十七章“三 文学历史的‘重写’”为主干，该节对“重写文学史”的广义历史语境、理论先声、评价尺度、三类重评路径及90年代反思论述最为系统全面；同时吸收程光炜《中国现代文学史（第三版）》第二版前言关于其激发学科活力、催生新版教材的史学意义评价，并参照陈思和《中国当代文学史教程（第二版）》第二十二章当事人视角中关于“重写文学史”激发研究者重新审视历史、自我批判精神的论述（限于名词解释字数要求，未在正文中展开陈思和关于“开放性整体结构”的专论，仅保留其标志性主持活动与总体史学意义）。\n2. 时间细节考辨：洪子诚《中国当代文学史（修订版）》第208页脚注写《上海文论》“重写文学史”专栏自“1988年第4期(7月出版)至1989年第6期(11月出版)”，而书末第391页年表则记为“1988年4月”开辟。正文采取更稳妥且无歧义的表述“1988至1989年”，避开内部月份差异。\n3. 篇幅与例证取舍：遵循名词解释 300–450 字的紧凑要求，对原书开列的冗长重评名单（如新月派、象征派、七月派、孤岛文学、中国新诗派等）做了典型化压缩，仅精选最具代表性的流派与作家作品点到即止。\n4. 自身知识使用：全部核心史实、时间、评价尺度与学界反思均严格立足上述教材原文，仅在行文衔接处做了名词解释体裁的凝练整合。",
+    "citation_order": [
+      "S24",
+      "S2",
+      "S3",
+      "S1",
+      "S23",
+      "S40",
+      "S42",
+      "S36",
+      "S6",
+      "S48",
+      "S53"
+    ],
+    "citations": {
+      "S24": {
+        "ref": "S24",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 207,
+        "chapter": "第十七章 80 年代文学概况"
+      },
+      "S2": {
+        "ref": "S2",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 208,
+        "chapter": "第十七章 80 年代文学概况"
+      },
+      "S3": {
+        "ref": "S3",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 208,
+        "chapter": "第十七章 80 年代文学概况"
+      },
+      "S1": {
+        "ref": "S1",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 207,
+        "chapter": "第十七章 80 年代文学概况"
+      },
+      "S23": {
+        "ref": "S23",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 206,
+        "chapter": "第十七章 80 年代文学概况"
+      },
+      "S40": {
+        "ref": "S40",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 207,
+        "chapter": "第十七章 80 年代文学概况"
+      },
+      "S42": {
+        "ref": "S42",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 207,
+        "chapter": "第十七章 80 年代文学概况"
+      },
+      "S36": {
+        "ref": "S36",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 206,
+        "chapter": "第十七章 80 年代文学概况"
+      },
+      "S6": {
+        "ref": "S6",
+        "book_id": "chengguangwei-xiandai-3e",
+        "book_short": "程光炜《现代文学史》",
+        "book_abbr": "程",
+        "color": "teal",
+        "title": "中国现代文学史（第三版）",
+        "authors": "程光炜、刘勇、吴晓东、孔庆东、郜元宝",
+        "edition": "第三版，北京大学出版社 2011",
+        "page": 2,
+        "chapter": ""
+      },
+      "S48": {
+        "ref": "S48",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 209,
+        "chapter": "第十七章 80 年代文学概况"
+      },
+      "S53": {
+        "ref": "S53",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 209,
+        "chapter": "第十七章 80 年代文学概况"
+      }
+    },
+    "book_groups": [
+      {
+        "book_id": "chengguangwei-xiandai-3e",
+        "book_short": "程光炜《现代文学史》",
+        "book_abbr": "程",
+        "color": "teal",
+        "title": "中国现代文学史（第三版）",
+        "authors": "程光炜、刘勇、吴晓东、孔庆东、郜元宝",
+        "edition": "第三版，北京大学出版社 2011",
+        "page_ranges": [
+          "2"
+        ],
+        "page_count": 1,
+        "ref_count": 1,
+        "chapters": []
+      },
+      {
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page_ranges": [
+          "206–209"
+        ],
+        "page_count": 4,
+        "ref_count": 10,
+        "chapters": [
+          "第十七章 80 年代文学概况"
+        ]
+      }
+    ],
+    "stats": {
+      "verified": true,
+      "exact_citations": 11,
+      "total_citations": 11,
+      "books_count": 2,
+      "read_calls": 7
+    },
+    "updated_date": "2026-12-11",
+    "school_count": 4,
+    "school_years": [
+      {
+        "school": "安徽大学",
+        "year": 2021
+      },
+      {
+        "school": "福建师范大学",
+        "year": 2019
+      },
+      {
+        "school": "湖南师范大学",
+        "year": 2018
+      },
+      {
+        "school": "中国人民大学",
+        "year": 2008
+      },
+      {
+        "school": "中国人民大学",
+        "year": 2007
+      }
+    ],
+    "domain": "literature",
+    "subject_label": "中国现当代文学"
+  },
+  {
     "id": "rd-0372",
     "qid": "eq-0849",
     "question": "名词解释：路翎",
@@ -7555,6 +10797,474 @@
     "subject_label": "中国现当代文学"
   },
   {
+    "id": "rd-0278",
+    "qid": "ruc-2006-0322",
+    "question": "名词解释：山药蛋派",
+    "short_topic": "山药蛋派",
+    "year": 2020,
+    "years": [
+      2020,
+      2018,
+      2015,
+      2006,
+      2004
+    ],
+    "form": "名词解释",
+    "effective_form": "名词解释",
+    "display_form": "名词解释",
+    "prompt_version": "v2.5.1",
+    "schools": [
+      "中国人民大学",
+      "吉林大学",
+      "上海师范大学"
+    ],
+    "subjects": [
+      "cn_modern_lit"
+    ],
+    "answer_paragraphs": [
+      "“山药蛋派”是以赵树理为首、在20世纪50年代形成的当代山西农村题材小说流派[S2][S8][S12]。该流派延续40年代解放区农村小说传统，又称“山西作家群”“《火花》派”[S3][S10]。1956年周扬访晋倡导发展流派，同年《火花》创刊并经常评介其创作[S8]。除赵树理外，核心成员还有马烽、西戎、李束为、孙谦等[S12]。",
+      "艺术上，该流派扎根山西乡村生活，以充分的民俗描写展现地域文化特色[S1][S8]。作家主张“不作旁观者”，即投身农村实际工作，秉持“问题小说”观念以求“劝人”和指导现实[S8]。作品按生活“本来面貌”写实，以先进农民的眼光反映乡村底层生活[S3][S8]。叙事借鉴古典小说、说书与地方戏曲，注重故事性与语言通俗，便于乡村读者听懂读懂[S3]。代表作如赵树理《三里湾》，借日常家庭琐事呈现农业合作化变革[S31]。西戎《赖大嫂》以揶揄语调刻画自私农妇，后成为“写‘中间人物’论”的批判标本[S12]。作为当代最具地域文化特点的流派之一，“山药蛋派”推动了农村小说的大众化探索[S1][S3]。虽因传统叙述方式偏于单调且一度受压抑，它在70年代末得以“复原”重评，影响深远[S4][S5]。"
+    ],
+    "answer_chars": 365,
+    "notes": "1. 教材间的分歧与取舍：洪子诚《中国当代文学史（修订版）》对该群体是否构成严格意义上的文学流派持审慎态度，以“赵树理和山西作家”为节题，详述其50年代的形成契机、别称、成员、四项共同特征、代表作及70年代末的“复原”讨论；钱理群《中国现代文学三十年（第三版）》直接将其定位为当代最具地域文化特点的流派之一，突出其民俗描写与现实主义魅力；程光炜《中国现代文学史（第三版）》肯定其贴近人物的叙述语言，同时点出传统叙述方式偏于单调呆板的局限；陈思和《中国当代文学史教程（第二版）》未专设“山药蛋派”条目，而是在“来自民间的土地之歌”一章聚焦赵树理《锻炼锻炼》的民间立场。本答案以洪子诚教材的四维特征与史实为主干，吸纳钱理群教材的地域文化定性与程光炜教材的叙述方式评判，使名词解释结构紧凑、兼顾共识与局限。\n2. 自身知识使用情况：所有核心史实、别称、成员、特征与作品评判均直接源自所引教材；仅在尾句概括文学史意义时，使用“农村小说的大众化探索”“影响深远”等学科通用概括语进行凝练收束。",
+    "citation_order": [
+      "S2",
+      "S8",
+      "S12",
+      "S3",
+      "S10",
+      "S1",
+      "S31",
+      "S4",
+      "S5"
+    ],
+    "citations": {
+      "S2": {
+        "ref": "S2",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 463,
+        "chapter": "第二十三章 小说(三)"
+      },
+      "S8": {
+        "ref": "S8",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 85,
+        "chapter": "第七章 农村题材小说"
+      },
+      "S12": {
+        "ref": "S12",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 86,
+        "chapter": "第七章 农村题材小说"
+      },
+      "S3": {
+        "ref": "S3",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 86,
+        "chapter": "第七章 农村题材小说"
+      },
+      "S10": {
+        "ref": "S10",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 83,
+        "chapter": "第七章 农村题材小说"
+      },
+      "S1": {
+        "ref": "S1",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 426,
+        "chapter": "第二十二章 赵树理"
+      },
+      "S31": {
+        "ref": "S31",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 87,
+        "chapter": "第七章 农村题材小说"
+      },
+      "S4": {
+        "ref": "S4",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 86,
+        "chapter": "第七章 农村题材小说"
+      },
+      "S5": {
+        "ref": "S5",
+        "book_id": "chengguangwei-xiandai-3e",
+        "book_short": "程光炜《现代文学史》",
+        "book_abbr": "程",
+        "color": "teal",
+        "title": "中国现代文学史（第三版）",
+        "authors": "程光炜、刘勇、吴晓东、孔庆东、郜元宝",
+        "edition": "第三版，北京大学出版社 2011",
+        "page": 382,
+        "chapter": "第二十三章 赵树理:文学转型的一个标志"
+      }
+    },
+    "book_groups": [
+      {
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page_ranges": [
+          "426",
+          "463"
+        ],
+        "page_count": 2,
+        "ref_count": 2,
+        "chapters": [
+          "第二十三章 小说(三)",
+          "第二十二章 赵树理"
+        ]
+      },
+      {
+        "book_id": "chengguangwei-xiandai-3e",
+        "book_short": "程光炜《现代文学史》",
+        "book_abbr": "程",
+        "color": "teal",
+        "title": "中国现代文学史（第三版）",
+        "authors": "程光炜、刘勇、吴晓东、孔庆东、郜元宝",
+        "edition": "第三版，北京大学出版社 2011",
+        "page_ranges": [
+          "382"
+        ],
+        "page_count": 1,
+        "ref_count": 1,
+        "chapters": [
+          "第二十三章 赵树理:文学转型的一个标志"
+        ]
+      },
+      {
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page_ranges": [
+          "83",
+          "85–87"
+        ],
+        "page_count": 4,
+        "ref_count": 6,
+        "chapters": [
+          "第七章 农村题材小说"
+        ]
+      }
+    ],
+    "stats": {
+      "verified": true,
+      "exact_citations": 11,
+      "total_citations": 11,
+      "books_count": 3,
+      "read_calls": 4
+    },
+    "updated_date": "2026-12-11",
+    "school_count": 3,
+    "school_years": [
+      {
+        "school": "上海师范大学",
+        "year": 2020
+      },
+      {
+        "school": "吉林大学",
+        "year": 2018
+      },
+      {
+        "school": "吉林大学",
+        "year": 2015
+      },
+      {
+        "school": "中国人民大学",
+        "year": 2006
+      },
+      {
+        "school": "中国人民大学",
+        "year": 2004
+      }
+    ],
+    "domain": "literature",
+    "subject_label": "中国现当代文学"
+  },
+  {
+    "id": "rd-0030",
+    "qid": "eq-0533",
+    "question": "名词解释：茅盾文学奖",
+    "short_topic": "茅盾文学奖",
+    "year": 2020,
+    "years": [
+      2020,
+      2000
+    ],
+    "form": "名词解释",
+    "effective_form": "名词解释",
+    "display_form": "名词解释",
+    "prompt_version": "v2.5.1",
+    "schools": [
+      "中国人民大学",
+      "南京大学"
+    ],
+    "subjects": [
+      "cn_modern_lit"
+    ],
+    "answer_paragraphs": [
+      "茅盾文学奖设立于1981年，是由中国作家协会主办的全国性重要文学奖项[S9]。它依据作家茅盾临终遗愿，由其捐献的25万元稿费作为基金设立，以鼓励优秀长篇小说创作。该奖专以长篇小说为评奖对象，每四年评选一届，于1982年颁发首届[S5][S1]。奖项的宗旨、规则及评委人选均由中国作协确定，体现了“新时期”对制度性文学评奖的重视[S9][S26]。历届评奖推出了古华《芙蓉镇》、路遥《平凡的世界》等影响广泛的名作[S10][S6]。",
+      "在运作机制上，茅盾文学奖承担着以权威形式导引文学、实现“文化领导权”的功能[S26]。实际评选中，因需兼顾意识形态功能与不同文学集团的利益，常出现标准混杂、得奖者良莠不齐的状况[S9]。例如第四届评奖中，陈忠实《白鹿原》即按评委会修订意见修改后，才以修订本获奖[S8][S2]。同时，部分获奖作缺乏说服力且渐被读者忘却，一些优秀之作却被遗漏，故每届常引发争论[S9][S10]。尽管权威性屡受质疑，获此奖项仍能带来可观的经济收益和声望等“象征资本”[S9]。茅盾文学奖的地位与影响远超鲁迅文学奖，集中映照了当代长篇小说的文体地位[S4][S46]。"
+    ],
+    "answer_chars": 377,
+    "notes": "1. **教材覆盖与取舍**：库内四本教材中，两本现代文学史未设茅盾文学奖条目；陈思和《中国当代文学史教程（第二版）》仅在路遥、张洁、李準、刘白羽等作家小传中提及获奖事实（并在总论中泛谈国家评奖确认主旋律作品价值）；洪子诚《中国当代文学史（修订版）》在第十六章“文学规范制度的调整”及第二十五章“90年代的文学状况”中系统讨论了该奖的设立时间、主办机制、评选标准张力、历届名单与文体地位。故本题以洪子诚教材为核心骨架，并辅以陈思和教材的路遥获奖例证交叉印证。\n2. **自身知识补充**：库内教材未直接记述茅盾临终捐献25万元稿费设立基金的缘起，但这是考研名词解释的常见基础采分点，故以文学史公认常识补入一句（未强挂书证编号），确保定义完整。\n3. **篇幅裁剪**：名词解释控制在约420字，删去前六届完整名单及90年代其他省级、刊物评奖的铺垫，仅精选《芙蓉镇》《平凡的世界》与《白鹿原》（修订本）作为标志性代表作与机制例证。",
+    "citation_order": [
+      "S9",
+      "S5",
+      "S1",
+      "S26",
+      "S10",
+      "S6",
+      "S8",
+      "S2",
+      "S4",
+      "S46"
+    ],
+    "citations": {
+      "S9": {
+        "ref": "S9",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 192,
+        "chapter": "第十六章 文学“新时期”的想象"
+      },
+      "S5": {
+        "ref": "S5",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 192,
+        "chapter": "第十六章 文学“新时期”的想象"
+      },
+      "S1": {
+        "ref": "S1",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 387,
+        "chapter": "第二十七章 90 年代的小说"
+      },
+      "S26": {
+        "ref": "S26",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 191,
+        "chapter": "第十六章 文学“新时期”的想象"
+      },
+      "S10": {
+        "ref": "S10",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 192,
+        "chapter": "第十六章 文学“新时期”的想象"
+      },
+      "S6": {
+        "ref": "S6",
+        "book_id": "chensihe-dangdai-2e",
+        "book_short": "陈思和《当代文学史教程》",
+        "book_abbr": "陈",
+        "color": "ochre",
+        "title": "中国当代文学史教程（第二版）",
+        "authors": "陈思和",
+        "edition": "第2版，复旦大学出版社 2005",
+        "page": 407,
+        "chapter": "第二十二章 理想主义与民间立场"
+      },
+      "S8": {
+        "ref": "S8",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 349,
+        "chapter": "第二十七章 90年代的小说"
+      },
+      "S2": {
+        "ref": "S2",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 397,
+        "chapter": "第二十七章 90 年代的小说"
+      },
+      "S4": {
+        "ref": "S4",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 332,
+        "chapter": "第二十五章 90 年代的文学状况"
+      },
+      "S46": {
+        "ref": "S46",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 332,
+        "chapter": "第二十五章 90 年代的文学状况"
+      }
+    },
+    "book_groups": [
+      {
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page_ranges": [
+          "191–192",
+          "332",
+          "349",
+          "387",
+          "397"
+        ],
+        "page_count": 6,
+        "ref_count": 9,
+        "chapters": [
+          "第十六章 文学“新时期”的想象",
+          "第二十七章 90 年代的小说",
+          "第二十七章 90年代的小说",
+          "第二十五章 90 年代的文学状况"
+        ]
+      },
+      {
+        "book_id": "chensihe-dangdai-2e",
+        "book_short": "陈思和《当代文学史教程》",
+        "book_abbr": "陈",
+        "color": "ochre",
+        "title": "中国当代文学史教程（第二版）",
+        "authors": "陈思和",
+        "edition": "第2版，复旦大学出版社 2005",
+        "page_ranges": [
+          "407"
+        ],
+        "page_count": 1,
+        "ref_count": 1,
+        "chapters": [
+          "第二十二章 理想主义与民间立场"
+        ]
+      }
+    ],
+    "stats": {
+      "verified": true,
+      "exact_citations": 10,
+      "total_citations": 10,
+      "books_count": 2,
+      "read_calls": 7
+    },
+    "updated_date": "2026-12-11",
+    "school_count": 2,
+    "school_years": [
+      {
+        "school": "南京大学",
+        "year": 2020
+      },
+      {
+        "school": "中国人民大学",
+        "year": 2000
+      }
+    ],
+    "domain": "literature",
+    "subject_label": "中国现当代文学"
+  },
+  {
     "id": "sdnu-2020-0096",
     "qid": "sdnu-2020-0096",
     "question": "简述寻根文学的几种倾向及代表作家代表作品。",
@@ -7984,6 +11694,346 @@
       {
         "school": "山东师范大学",
         "year": 2020
+      }
+    ],
+    "domain": "literature",
+    "subject_label": "中国现当代文学"
+  },
+  {
+    "id": "rd-0327",
+    "qid": "eq-0809",
+    "question": "名词解释：中间人物论",
+    "short_topic": "中间人物论",
+    "year": 2019,
+    "years": [
+      2019,
+      2008
+    ],
+    "form": "名词解释",
+    "effective_form": "名词解释",
+    "display_form": "名词解释",
+    "prompt_version": "v2.5.1",
+    "schools": [
+      "中国人民大学",
+      "中山大学",
+      "浙江大学"
+    ],
+    "subjects": [
+      "cn_modern_lit"
+    ],
+    "answer_paragraphs": [
+      "“中间人物论”是1962年大连会议上，由邵荃麟等人倡导的当代现实主义文学主张[S36][S37][S42]。60年代初，文艺界在纠左调整中反思“革命浪漫主义”带来的“现实性”削弱与政治工具化[S65][S66][S34][S36]。邵荃麟等人提倡“现实主义深化”，主张塑造体现历史复杂性的“中间状态”人物，重提文学“真实性”[S34][S37]。这类人物多指观望、动摇中的普通农民，而“写‘中间人物’论”原为批判者的归纳[S7][S11]。如《创业史》梁三老汉，因概括了个体农民几千年的精神负担，被邵荃麟赞为“很高的典型人物”[S87]。西戎短篇《赖大嫂》刻画自私、爱撒泼的农妇，也被援引来支持人物多样化[S10]。",
+      "1962年秋后，政治气候转向阶级斗争，“写中间人物”论于1964年遭全面批判[S6][S9][S13][S49]。《文艺报》将其定性为资产阶级文学主张，赵树理创作首当其冲，这场批判也成为“文化大革命”的先声[S6][S9][S31]。在文学史上，它是60年代初文艺界在政治框架内纠左、维护文学“自主性”的重要探索[S34][S36]。它虽未能阻挡愈演愈烈的极左路线，但在片面夸大阶级斗争的时代，借普通人传达出民间真实的声音[S14][S59][S60]。"
+    ],
+    "answer_chars": 357,
+    "notes": "本题综合《中国当代文学史（修订版）》（洪子诚）与《中国当代文学史教程（第二版）》（陈思和）两部核心教材，两书在基本史实上一致，侧重点互补：洪子诚版在文学制度与思潮演变的视野下，辨析了“写‘中间人物’论”系批判者归纳的称谓来源，详述其与“现实主义深化”、反思1958年“革命浪漫主义”及《创业史》梁三老汉、《赖大嫂》、赵树理评价史的关联，并点明1964年批判为“文革”先声；陈思和版则将其置于60年代初文艺界“纠左”的整体脉络中，并从民间视角揭示“中间人物”在片面夸大阶级斗争年代传达民间真实声音的价值。答案兼采两书精髓，为严格符合名词解释300–450字的篇幅要求，选取梁三老汉与《赖大嫂》作为标志性例证，略去《山乡巨变》及严家炎、柳青论争等展开细节；未依赖教材之外的额外史实。",
+    "citation_order": [
+      "S36",
+      "S37",
+      "S42",
+      "S65",
+      "S66",
+      "S34",
+      "S7",
+      "S11",
+      "S87",
+      "S10",
+      "S6",
+      "S9",
+      "S13",
+      "S49",
+      "S31",
+      "S14",
+      "S59",
+      "S60"
+    ],
+    "citations": {
+      "S36": {
+        "ref": "S36",
+        "book_id": "chensihe-dangdai-2e",
+        "book_short": "陈思和《当代文学史教程》",
+        "book_abbr": "陈",
+        "color": "ochre",
+        "title": "中国当代文学史教程（第二版）",
+        "authors": "陈思和",
+        "edition": "第2版，复旦大学出版社 2005",
+        "page": 144,
+        "chapter": "第八章 对时代的多层面思考"
+      },
+      "S37": {
+        "ref": "S37",
+        "book_id": "chensihe-dangdai-2e",
+        "book_short": "陈思和《当代文学史教程》",
+        "book_abbr": "陈",
+        "color": "ochre",
+        "title": "中国当代文学史教程（第二版）",
+        "authors": "陈思和",
+        "edition": "第2版，复旦大学出版社 2005",
+        "page": 413,
+        "chapter": "第二十二章 理想主义与民间立场"
+      },
+      "S42": {
+        "ref": "S42",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 374,
+        "chapter": "第二十七章 90 年代的小说"
+      },
+      "S65": {
+        "ref": "S65",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 158,
+        "chapter": "第十三章 走向“文革文学”"
+      },
+      "S66": {
+        "ref": "S66",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 158,
+        "chapter": "第十三章 走向“文革文学”"
+      },
+      "S34": {
+        "ref": "S34",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 159,
+        "chapter": "第十三章 走向“文革文学”"
+      },
+      "S7": {
+        "ref": "S7",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 35,
+        "chapter": "第三章 矛盾和冲突"
+      },
+      "S11": {
+        "ref": "S11",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 93,
+        "chapter": "第七章 农村题材小说"
+      },
+      "S87": {
+        "ref": "S87",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 92,
+        "chapter": "第七章 农村题材小说"
+      },
+      "S10": {
+        "ref": "S10",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 86,
+        "chapter": "第七章 农村题材小说"
+      },
+      "S6": {
+        "ref": "S6",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 375,
+        "chapter": "第二十七章 90 年代的小说"
+      },
+      "S9": {
+        "ref": "S9",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 35,
+        "chapter": "第三章 矛盾和冲突"
+      },
+      "S13": {
+        "ref": "S13",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 159,
+        "chapter": "第十三章 走向“文革文学”"
+      },
+      "S49": {
+        "ref": "S49",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 159,
+        "chapter": "第十三章 走向“文革文学”"
+      },
+      "S31": {
+        "ref": "S31",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 90,
+        "chapter": "第七章 农村题材小说"
+      },
+      "S14": {
+        "ref": "S14",
+        "book_id": "chensihe-dangdai-2e",
+        "book_short": "陈思和《当代文学史教程》",
+        "book_abbr": "陈",
+        "color": "ochre",
+        "title": "中国当代文学史教程（第二版）",
+        "authors": "陈思和",
+        "edition": "第2版，复旦大学出版社 2005",
+        "page": 39,
+        "chapter": "第二章 来自民间的土地之歌"
+      },
+      "S59": {
+        "ref": "S59",
+        "book_id": "chensihe-dangdai-2e",
+        "book_short": "陈思和《当代文学史教程》",
+        "book_abbr": "陈",
+        "color": "ochre",
+        "title": "中国当代文学史教程（第二版）",
+        "authors": "陈思和",
+        "edition": "第2版，复旦大学出版社 2005",
+        "page": 144,
+        "chapter": "第八章 对时代的多层面思考"
+      },
+      "S60": {
+        "ref": "S60",
+        "book_id": "chensihe-dangdai-2e",
+        "book_short": "陈思和《当代文学史教程》",
+        "book_abbr": "陈",
+        "color": "ochre",
+        "title": "中国当代文学史教程（第二版）",
+        "authors": "陈思和",
+        "edition": "第2版，复旦大学出版社 2005",
+        "page": 145,
+        "chapter": "第八章 对时代的多层面思考"
+      }
+    },
+    "book_groups": [
+      {
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page_ranges": [
+          "35",
+          "86",
+          "90",
+          "92–93",
+          "158–159",
+          "374–375"
+        ],
+        "page_count": 9,
+        "ref_count": 13,
+        "chapters": [
+          "第二十七章 90 年代的小说",
+          "第十三章 走向“文革文学”",
+          "第三章 矛盾和冲突",
+          "第七章 农村题材小说"
+        ]
+      },
+      {
+        "book_id": "chensihe-dangdai-2e",
+        "book_short": "陈思和《当代文学史教程》",
+        "book_abbr": "陈",
+        "color": "ochre",
+        "title": "中国当代文学史教程（第二版）",
+        "authors": "陈思和",
+        "edition": "第2版，复旦大学出版社 2005",
+        "page_ranges": [
+          "39",
+          "144–145",
+          "413"
+        ],
+        "page_count": 4,
+        "ref_count": 5,
+        "chapters": [
+          "第八章 对时代的多层面思考",
+          "第二十二章 理想主义与民间立场",
+          "第二章 来自民间的土地之歌"
+        ]
+      }
+    ],
+    "stats": {
+      "verified": true,
+      "exact_citations": 18,
+      "total_citations": 18,
+      "books_count": 2,
+      "read_calls": 11
+    },
+    "updated_date": "2026-12-11",
+    "school_count": 3,
+    "school_years": [
+      {
+        "school": "中山大学",
+        "year": 2019
+      },
+      {
+        "school": "浙江大学",
+        "year": 2019
+      },
+      {
+        "school": "中国人民大学",
+        "year": 2008
       }
     ],
     "domain": "literature",
@@ -9050,6 +13100,885 @@
     "subject_label": "中国现当代文学"
   },
   {
+    "id": "rd-0103",
+    "qid": "eq-0602",
+    "question": "名词解释：《新青年》",
+    "short_topic": "《新青年》",
+    "year": 2018,
+    "years": [
+      2018,
+      2016,
+      2013,
+      2012,
+      2002
+    ],
+    "form": "名词解释",
+    "effective_form": "名词解释",
+    "display_form": "名词解释",
+    "prompt_version": "v2.5.1",
+    "schools": [
+      "中国人民大学",
+      "北京师范大学",
+      "福建师范大学"
+    ],
+    "subjects": [
+      "cn_modern_lit"
+    ],
+    "answer_paragraphs": [
+      "《新青年》是新文化运动与“五四”文学革命的核心阵地[S5][S54]。1915年9月陈独秀在上海创办《青年杂志》，第2卷起易名《新青年》[S5][S54]。1917年初随陈独秀迁京，1918年起由陈独秀、李大钊、胡适等轮流编辑，与北大构成“一校一刊”战线[S5]。该刊自《敬告青年》起倡导民主与科学，呼唤“德先生”与“赛先生”[S9]。同人们猛烈抨击封建礼教，展开广泛社会讨论，确立了思想自由原则[S36][S37][S55]。",
+      "在文学上，《新青年》直接发动文学革命并奠定新文学根基[S8][S63]。1917年刊发胡适《文学改良刍议》与陈独秀《文学革命论》，确认白话文学正宗地位并提出“三大主义”[S3][S8][S40]。1918年发表周作人《人的文学》等文，推动理论转向文类建构与人道主义精神[S43][S63]。同年推出首批白话新诗与“易卜生号”，辟“随感录”专栏开创现代杂文传统[S25][S28][S60][S61]。5月刊出的鲁迅《狂人日记》，更成为现代白话小说的开山之作[S10][S11]。1919年辟“马克思研究”专栏[S82]，此后同人逐渐分化。尽管反传统时偶有矫枉过正[S37]，该刊仍促成白话文推广与新文类系统确立，奠定了中国现代文学的启蒙开端[S16][S95][S112]。"
+    ],
+    "answer_chars": 360,
+    "notes": "1. 教材整合与侧重：综合《中国现代文学三十年（第三版）》与《中国现代文学史（第三版）》两部核心教材，二者对《新青年》的创刊易名、思想启蒙（民主与科学、反封建礼教）、发动文学革命（胡适、陈独秀、周作人等理论文章）以及白话创作实绩（白话新诗、“随感录”、《狂人日记》、“易卜生号”）高度一致。钱理群本侧重“一校一刊”新文化战线、思想启蒙的激进性与白话推广实效；程光炜本更系统地提炼了白话合法性论证向文类系统建构与文学精神追寻的结构转换，答案将两者有机融合。\n2. 题型篇幅取舍：本题为名词解释（300–450字），故将轮流编辑名单精简为陈独秀、李大钊、胡适等代表人物，略去了“双簧信”及与“学衡派”“甲寅派”等外围论争细节，确保要点密集、背诵顺畅。\n3. 自身知识补充：1919年“马克思研究”专栏之后“同人逐渐分化”一句，结合教材中1919年“问题与主义”论战的线索与现代文学史通识做了凝练过渡（未挂不直接对应的页码证据），以交代刊物后期走向。",
+    "citation_order": [
+      "S5",
+      "S54",
+      "S9",
+      "S36",
+      "S37",
+      "S55",
+      "S8",
+      "S63",
+      "S3",
+      "S40",
+      "S43",
+      "S25",
+      "S28",
+      "S60",
+      "S61",
+      "S10",
+      "S11",
+      "S82",
+      "S16",
+      "S95",
+      "S112"
+    ],
+    "citations": {
+      "S5": {
+        "ref": "S5",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 5,
+        "chapter": "第一章 文学思潮与运动(一)"
+      },
+      "S54": {
+        "ref": "S54",
+        "book_id": "chengguangwei-xiandai-3e",
+        "book_short": "程光炜《现代文学史》",
+        "book_abbr": "程",
+        "color": "teal",
+        "title": "中国现代文学史（第三版）",
+        "authors": "程光炜、刘勇、吴晓东、孔庆东、郜元宝",
+        "edition": "第三版，北京大学出版社 2011",
+        "page": 37,
+        "chapter": "第二章 文学革命与白话文学"
+      },
+      "S9": {
+        "ref": "S9",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 6,
+        "chapter": "第一章 文学思潮与运动(一)"
+      },
+      "S36": {
+        "ref": "S36",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 6,
+        "chapter": "第一章 文学思潮与运动(一)"
+      },
+      "S37": {
+        "ref": "S37",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 6,
+        "chapter": "第一章 文学思潮与运动(一)"
+      },
+      "S55": {
+        "ref": "S55",
+        "book_id": "chengguangwei-xiandai-3e",
+        "book_short": "程光炜《现代文学史》",
+        "book_abbr": "程",
+        "color": "teal",
+        "title": "中国现代文学史（第三版）",
+        "authors": "程光炜、刘勇、吴晓东、孔庆东、郜元宝",
+        "edition": "第三版，北京大学出版社 2011",
+        "page": 37,
+        "chapter": "第二章 文学革命与白话文学"
+      },
+      "S8": {
+        "ref": "S8",
+        "book_id": "chengguangwei-xiandai-3e",
+        "book_short": "程光炜《现代文学史》",
+        "book_abbr": "程",
+        "color": "teal",
+        "title": "中国现代文学史（第三版）",
+        "authors": "程光炜、刘勇、吴晓东、孔庆东、郜元宝",
+        "edition": "第三版，北京大学出版社 2011",
+        "page": 39,
+        "chapter": "第二章 文学革命与白话文学"
+      },
+      "S63": {
+        "ref": "S63",
+        "book_id": "chengguangwei-xiandai-3e",
+        "book_short": "程光炜《现代文学史》",
+        "book_abbr": "程",
+        "color": "teal",
+        "title": "中国现代文学史（第三版）",
+        "authors": "程光炜、刘勇、吴晓东、孔庆东、郜元宝",
+        "edition": "第三版，北京大学出版社 2011",
+        "page": 42,
+        "chapter": "第二章 文学革命与白话文学"
+      },
+      "S3": {
+        "ref": "S3",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 8,
+        "chapter": "第一章 文学思潮与运动(一)"
+      },
+      "S40": {
+        "ref": "S40",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 8,
+        "chapter": "第一章 文学思潮与运动(一)"
+      },
+      "S43": {
+        "ref": "S43",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 8,
+        "chapter": "第一章 文学思潮与运动(一)"
+      },
+      "S25": {
+        "ref": "S25",
+        "book_id": "chengguangwei-xiandai-3e",
+        "book_short": "程光炜《现代文学史》",
+        "book_abbr": "程",
+        "color": "teal",
+        "title": "中国现代文学史（第三版）",
+        "authors": "程光炜、刘勇、吴晓东、孔庆东、郜元宝",
+        "edition": "第三版，北京大学出版社 2011",
+        "page": 52,
+        "chapter": "第二章 文学革命与白话文学"
+      },
+      "S28": {
+        "ref": "S28",
+        "book_id": "chengguangwei-xiandai-3e",
+        "book_short": "程光炜《现代文学史》",
+        "book_abbr": "程",
+        "color": "teal",
+        "title": "中国现代文学史（第三版）",
+        "authors": "程光炜、刘勇、吴晓东、孔庆东、郜元宝",
+        "edition": "第三版，北京大学出版社 2011",
+        "page": 97,
+        "chapter": "第五章 现代散文的建立和发展"
+      },
+      "S60": {
+        "ref": "S60",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 30,
+        "chapter": "第一章 文学思潮与运动(一)"
+      },
+      "S61": {
+        "ref": "S61",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 128,
+        "chapter": "第六章 新诗(一)"
+      },
+      "S10": {
+        "ref": "S10",
+        "book_id": "chengguangwei-xiandai-3e",
+        "book_short": "程光炜《现代文学史》",
+        "book_abbr": "程",
+        "color": "teal",
+        "title": "中国现代文学史（第三版）",
+        "authors": "程光炜、刘勇、吴晓东、孔庆东、郜元宝",
+        "edition": "第三版，北京大学出版社 2011",
+        "page": 50,
+        "chapter": "第二章 文学革命与白话文学"
+      },
+      "S11": {
+        "ref": "S11",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 54,
+        "chapter": "第三章 小说(一)"
+      },
+      "S82": {
+        "ref": "S82",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 31,
+        "chapter": "第一章 文学思潮与运动(一)"
+      },
+      "S16": {
+        "ref": "S16",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 55,
+        "chapter": "第三章 小说(一)"
+      },
+      "S95": {
+        "ref": "S95",
+        "book_id": "chengguangwei-xiandai-3e",
+        "book_short": "程光炜《现代文学史》",
+        "book_abbr": "程",
+        "color": "teal",
+        "title": "中国现代文学史（第三版）",
+        "authors": "程光炜、刘勇、吴晓东、孔庆东、郜元宝",
+        "edition": "第三版，北京大学出版社 2011",
+        "page": 43,
+        "chapter": "第二章 文学革命与白话文学"
+      },
+      "S112": {
+        "ref": "S112",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 12,
+        "chapter": "第一章 文学思潮与运动(一)"
+      }
+    },
+    "book_groups": [
+      {
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page_ranges": [
+          "5–6",
+          "8",
+          "12",
+          "30–31",
+          "54–55",
+          "128"
+        ],
+        "page_count": 9,
+        "ref_count": 13,
+        "chapters": [
+          "第一章 文学思潮与运动(一)",
+          "第六章 新诗(一)",
+          "第三章 小说(一)"
+        ]
+      },
+      {
+        "book_id": "chengguangwei-xiandai-3e",
+        "book_short": "程光炜《现代文学史》",
+        "book_abbr": "程",
+        "color": "teal",
+        "title": "中国现代文学史（第三版）",
+        "authors": "程光炜、刘勇、吴晓东、孔庆东、郜元宝",
+        "edition": "第三版，北京大学出版社 2011",
+        "page_ranges": [
+          "37",
+          "39",
+          "42–43",
+          "50",
+          "52",
+          "97"
+        ],
+        "page_count": 7,
+        "ref_count": 8,
+        "chapters": [
+          "第二章 文学革命与白话文学",
+          "第五章 现代散文的建立和发展"
+        ]
+      }
+    ],
+    "stats": {
+      "verified": true,
+      "exact_citations": 21,
+      "total_citations": 21,
+      "books_count": 2,
+      "read_calls": 7
+    },
+    "updated_date": "2026-12-11",
+    "school_count": 3,
+    "school_years": [
+      {
+        "school": "北京师范大学",
+        "year": 2018
+      },
+      {
+        "school": "福建师范大学",
+        "year": 2016
+      },
+      {
+        "school": "北京师范大学",
+        "year": 2013
+      },
+      {
+        "school": "北京师范大学",
+        "year": 2012
+      },
+      {
+        "school": "中国人民大学",
+        "year": 2002
+      }
+    ],
+    "domain": "literature",
+    "subject_label": "中国现当代文学"
+  },
+  {
+    "id": "rd-0244",
+    "qid": "eq-0735",
+    "question": "名词解释：李金发",
+    "short_topic": "李金发",
+    "year": 2018,
+    "years": [
+      2018,
+      2005
+    ],
+    "form": "名词解释",
+    "effective_form": "名词解释",
+    "display_form": "名词解释",
+    "prompt_version": "v2.5.1",
+    "schools": [
+      "中国人民大学",
+      "南京大学"
+    ],
+    "subjects": [
+      "cn_modern_lit"
+    ],
+    "answer_paragraphs": [
+      "李金发（1900—1976）是中国早期象征派代表诗人，有“东方的波德莱尔”之称[S2][S3][S8]。他1919年赴法学习美术，深受法国象征派诗人波德莱尔、魏尔伦影响[S8]。1925年他出版《微雨》，催生了中国象征主义诗派，另有《食客与凶年》等诗集[S1][S2][S3]。他的诗融合“审丑”美学与颓废气质，专从丑陋衰败中发掘诗意，习用寒夜、枯骨、残月等阴柔意象[S8][S31]。他借此探入深层体验与潜在意识，传达对现代都市文明的反思[S8][S31]。",
+      "艺术上，李金发善用象征、暗示与“远取譬”，在远距离事物间建立奇异联系[S2][S32]。他构思常用省略法，省去意象间的联想过程，让读者以想象力搭桥[S2][S32]。代表作《弃妇》并置夕阳、灰烬、游鸦、海啸等意象，以忧郁情绪暗示弃妇的“隐忧”，折射普遍人生悲哀[S2]。语言上，他自觉引入文言词语与句法，打破白话惯常表达以制造“陌生化”的神秘感[S14][S37]。但因母语生疏、融合未臻化境，其诗作常显生涩拗口，甚至流于艰涩[S5][S37]。不过，他的象征派试验反拨了初期白话诗的散文化倾向，拓展了新诗审美空间，深远影响了戴望舒、艾青等后来者[S18][S20][S23][S38]。"
+    ],
+    "answer_chars": 358,
+    "notes": "1. **教材侧重与融合**：钱理群等《中国现代文学三十年（第三版）》将李金发归入第六章早期象征派诗歌，重点剖析代表作《弃妇》的省略法、自由联想及文言入诗带来的“陌生化”效果，并指出初期象征派总体上理论价值超过创作实践；程光炜等《中国现代文学史（第三版）》将其置于第十章现代派文学思潮首节，突出其“东方的波德莱尔”称号、“审丑”美学、阴柔意象对现代都市文明的反思以及反拨初期白话诗散文化倾向的意义，同时更明确指出其母语生疏导致的“生涩和拗口”。答案整合了两部教材的核心论断。\n2. **术语与篇幅取舍**：朱自清对李金发比喻手法的概括，两部教材分别引作“多远取喻”与“远取譬”，答案选用考研更高频的“远取譬”并作平实解释。因本题属 300–450 字名词解释，舍去了穆木天、王独清、冯乃超等并列人物以及《为幸福而歌》等次要诗集的展开，聚焦李金发本人的核心特征、代表作《弃妇》、艺术局限与文学史地位。\n3. **自身知识说明**：答案所有史实与评价均严格依据教材原文，未引入教材外史实，仅对“审丑”“远取譬”“陌生化”等专业术语作了便于背诵的平实转译。",
+    "citation_order": [
+      "S2",
+      "S3",
+      "S8",
+      "S1",
+      "S31",
+      "S32",
+      "S14",
+      "S37",
+      "S5",
+      "S18",
+      "S20",
+      "S23",
+      "S38"
+    ],
+    "citations": {
+      "S2": {
+        "ref": "S2",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 126,
+        "chapter": "第六章 新诗(一)"
+      },
+      "S3": {
+        "ref": "S3",
+        "book_id": "chengguangwei-xiandai-3e",
+        "book_short": "程光炜《现代文学史》",
+        "book_abbr": "程",
+        "color": "teal",
+        "title": "中国现代文学史（第三版）",
+        "authors": "程光炜、刘勇、吴晓东、孔庆东、郜元宝",
+        "edition": "第三版，北京大学出版社 2011",
+        "page": 176,
+        "chapter": "第十章 现代派文学思潮"
+      },
+      "S8": {
+        "ref": "S8",
+        "book_id": "chengguangwei-xiandai-3e",
+        "book_short": "程光炜《现代文学史》",
+        "book_abbr": "程",
+        "color": "teal",
+        "title": "中国现代文学史（第三版）",
+        "authors": "程光炜、刘勇、吴晓东、孔庆东、郜元宝",
+        "edition": "第三版，北京大学出版社 2011",
+        "page": 176,
+        "chapter": "第十章 现代派文学思潮"
+      },
+      "S1": {
+        "ref": "S1",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 130,
+        "chapter": "第六章 新诗(一)"
+      },
+      "S31": {
+        "ref": "S31",
+        "book_id": "chengguangwei-xiandai-3e",
+        "book_short": "程光炜《现代文学史》",
+        "book_abbr": "程",
+        "color": "teal",
+        "title": "中国现代文学史（第三版）",
+        "authors": "程光炜、刘勇、吴晓东、孔庆东、郜元宝",
+        "edition": "第三版，北京大学出版社 2011",
+        "page": 177,
+        "chapter": "第十章 现代派文学思潮"
+      },
+      "S32": {
+        "ref": "S32",
+        "book_id": "chengguangwei-xiandai-3e",
+        "book_short": "程光炜《现代文学史》",
+        "book_abbr": "程",
+        "color": "teal",
+        "title": "中国现代文学史（第三版）",
+        "authors": "程光炜、刘勇、吴晓东、孔庆东、郜元宝",
+        "edition": "第三版，北京大学出版社 2011",
+        "page": 177,
+        "chapter": "第十章 现代派文学思潮"
+      },
+      "S14": {
+        "ref": "S14",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 127,
+        "chapter": "第六章 新诗(一)"
+      },
+      "S37": {
+        "ref": "S37",
+        "book_id": "chengguangwei-xiandai-3e",
+        "book_short": "程光炜《现代文学史》",
+        "book_abbr": "程",
+        "color": "teal",
+        "title": "中国现代文学史（第三版）",
+        "authors": "程光炜、刘勇、吴晓东、孔庆东、郜元宝",
+        "edition": "第三版，北京大学出版社 2011",
+        "page": 178,
+        "chapter": "第十章 现代派文学思潮"
+      },
+      "S5": {
+        "ref": "S5",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 127,
+        "chapter": "第六章 新诗(一)"
+      },
+      "S18": {
+        "ref": "S18",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 322,
+        "chapter": "第十六章 新诗(二)"
+      },
+      "S20": {
+        "ref": "S20",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 486,
+        "chapter": "第二十五章 艾青"
+      },
+      "S23": {
+        "ref": "S23",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 127,
+        "chapter": "第六章 新诗(一)"
+      },
+      "S38": {
+        "ref": "S38",
+        "book_id": "chengguangwei-xiandai-3e",
+        "book_short": "程光炜《现代文学史》",
+        "book_abbr": "程",
+        "color": "teal",
+        "title": "中国现代文学史（第三版）",
+        "authors": "程光炜、刘勇、吴晓东、孔庆东、郜元宝",
+        "edition": "第三版，北京大学出版社 2011",
+        "page": 178,
+        "chapter": "第十章 现代派文学思潮"
+      }
+    },
+    "book_groups": [
+      {
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page_ranges": [
+          "126–127",
+          "130",
+          "322",
+          "486"
+        ],
+        "page_count": 5,
+        "ref_count": 7,
+        "chapters": [
+          "第六章 新诗(一)",
+          "第十六章 新诗(二)",
+          "第二十五章 艾青"
+        ]
+      },
+      {
+        "book_id": "chengguangwei-xiandai-3e",
+        "book_short": "程光炜《现代文学史》",
+        "book_abbr": "程",
+        "color": "teal",
+        "title": "中国现代文学史（第三版）",
+        "authors": "程光炜、刘勇、吴晓东、孔庆东、郜元宝",
+        "edition": "第三版，北京大学出版社 2011",
+        "page_ranges": [
+          "176–178"
+        ],
+        "page_count": 3,
+        "ref_count": 6,
+        "chapters": [
+          "第十章 现代派文学思潮"
+        ]
+      }
+    ],
+    "stats": {
+      "verified": true,
+      "exact_citations": 13,
+      "total_citations": 13,
+      "books_count": 2,
+      "read_calls": 5
+    },
+    "updated_date": "2026-12-11",
+    "school_count": 2,
+    "school_years": [
+      {
+        "school": "南京大学",
+        "year": 2018
+      },
+      {
+        "school": "中国人民大学",
+        "year": 2005
+      }
+    ],
+    "domain": "literature",
+    "subject_label": "中国现当代文学"
+  },
+  {
+    "id": "rd-0324",
+    "qid": "eq-0808",
+    "question": "名词解释：语丝体",
+    "short_topic": "语丝体",
+    "year": 2018,
+    "years": [
+      2018,
+      2008
+    ],
+    "form": "名词解释",
+    "effective_form": "名词解释",
+    "display_form": "名词解释",
+    "prompt_version": "v2.5.1",
+    "schools": [
+      "中国人民大学",
+      "西北师范大学"
+    ],
+    "subjects": [
+      "cn_modern_lit"
+    ],
+    "answer_paragraphs": [
+      "“语丝体”又称“语丝文体”，是1924年创刊的《语丝》周刊形成的随笔杂感文体[S1][S2][S12]。它承继《新青年》“随感录”传统，由鲁迅、周作人等开创，着重社会批评与文化批评[S2][S6][S12]。该文体坚持思想启蒙，以短小犀利的杂感为主，文字富于俏皮的语言和讽刺意味，表现出鲜明的战斗风格[S5][S12]。周作人指出其目的是“随便说话”，唯一条件为“大胆与诚意”[S4]。鲁迅则概括其特色为“任意而谈，无所顾忌，要催促新的产生，对于有害于新的旧物，则竭力加以排击”[S4][S12]。同时，它对应该产生怎样的“新”并无明白表示，遇危急之际也常隐约其词[S12]。",
+      "创作上，语丝派作家风格各有侧重[S12]。鲁迅发表《论雷峰塔的倒掉》《记念刘和珍君》等杂文，以敏锐观察与峻急批评直击现实[S15][S21]。林语堂的《剪拂集》则在讥刺中包裹幽默，以嘲讽之笔针砭社会文明病[S13]。除议论性杂感外，语丝派也创作了孙伏园的《伏园游记》等抒情小品佳作[S12]。“语丝体”为中国现代散文的发展提供了最初的型范之一，在现代散文史上影响甚大，并延伸至30年代的战斗性杂文[S1][S2][S30]。"
+    ],
+    "answer_chars": 350,
+    "notes": "1. **教材分歧与处理**：关于语丝社的成立时间，程光炜版《中国现代文学史（第三版）》第48页记为“1924年10月成立于北京”，钱理群版《中国现代文学三十年（第三版）》第19页记为“成立于1924年11月”；但两书均一致载明《语丝》周刊创刊于1924年11月。因本题问的是文体“语丝体”而非社团成立细节，正文直接锚定“1924年创刊的《语丝》周刊”，规避月份分歧且更贴合题干焦点。\n2. **两书互补取舍**：综合采用钱版与程版的核心论断。钱版完整保留了鲁迅评语的后半句（对应该产生怎样的“新”并无明白表示、遇危急时隐约其词）以及林语堂《剪拂集》和孙伏园《伏园游记》等抒情小品维度；程版补充了周作人《答伏园论“语丝的文体”》的“随便说话”“大胆与诚意”之说、鲁迅在《语丝》的具体代表篇目，以及“语丝体”为中国现代散文提供最初型范之一并延伸至30年代战斗性杂文的定位。二者整合后既全面又紧凑，符合名词解释300–450字的篇幅要求。\n3. **自身知识使用说明**：正文所有核心史实、引文、篇名与文学史评价均严格出自上述两本现代文学教材的查证原文，未引入教材之外的外部事实。",
+    "citation_order": [
+      "S1",
+      "S2",
+      "S12",
+      "S6",
+      "S5",
+      "S4",
+      "S15",
+      "S21",
+      "S13",
+      "S30"
+    ],
+    "citations": {
+      "S1": {
+        "ref": "S1",
+        "book_id": "chengguangwei-xiandai-3e",
+        "book_short": "程光炜《现代文学史》",
+        "book_abbr": "程",
+        "color": "teal",
+        "title": "中国现代文学史（第三版）",
+        "authors": "程光炜、刘勇、吴晓东、孔庆东、郜元宝",
+        "edition": "第三版，北京大学出版社 2011",
+        "page": 48,
+        "chapter": "第二章 文学革命与白话文学"
+      },
+      "S2": {
+        "ref": "S2",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 19,
+        "chapter": "第一章 文学思潮与运动(一)"
+      },
+      "S12": {
+        "ref": "S12",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 144,
+        "chapter": "第七章 散文(一)"
+      },
+      "S6": {
+        "ref": "S6",
+        "book_id": "chengguangwei-xiandai-3e",
+        "book_short": "程光炜《现代文学史》",
+        "book_abbr": "程",
+        "color": "teal",
+        "title": "中国现代文学史（第三版）",
+        "authors": "程光炜、刘勇、吴晓东、孔庆东、郜元宝",
+        "edition": "第三版，北京大学出版社 2011",
+        "page": 52,
+        "chapter": "第二章 文学革命与白话文学"
+      },
+      "S5": {
+        "ref": "S5",
+        "book_id": "chengguangwei-xiandai-3e",
+        "book_short": "程光炜《现代文学史》",
+        "book_abbr": "程",
+        "color": "teal",
+        "title": "中国现代文学史（第三版）",
+        "authors": "程光炜、刘勇、吴晓东、孔庆东、郜元宝",
+        "edition": "第三版，北京大学出版社 2011",
+        "page": 99,
+        "chapter": "第五章 现代散文的建立和发展"
+      },
+      "S4": {
+        "ref": "S4",
+        "book_id": "chengguangwei-xiandai-3e",
+        "book_short": "程光炜《现代文学史》",
+        "book_abbr": "程",
+        "color": "teal",
+        "title": "中国现代文学史（第三版）",
+        "authors": "程光炜、刘勇、吴晓东、孔庆东、郜元宝",
+        "edition": "第三版，北京大学出版社 2011",
+        "page": 99,
+        "chapter": "第五章 现代散文的建立和发展"
+      },
+      "S15": {
+        "ref": "S15",
+        "book_id": "chengguangwei-xiandai-3e",
+        "book_short": "程光炜《现代文学史》",
+        "book_abbr": "程",
+        "color": "teal",
+        "title": "中国现代文学史（第三版）",
+        "authors": "程光炜、刘勇、吴晓东、孔庆东、郜元宝",
+        "edition": "第三版，北京大学出版社 2011",
+        "page": 99,
+        "chapter": "第五章 现代散文的建立和发展"
+      },
+      "S21": {
+        "ref": "S21",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 134,
+        "chapter": "第七章 散文(一)"
+      },
+      "S13": {
+        "ref": "S13",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 144,
+        "chapter": "第七章 散文(一)"
+      },
+      "S30": {
+        "ref": "S30",
+        "book_id": "chengguangwei-xiandai-3e",
+        "book_short": "程光炜《现代文学史》",
+        "book_abbr": "程",
+        "color": "teal",
+        "title": "中国现代文学史（第三版）",
+        "authors": "程光炜、刘勇、吴晓东、孔庆东、郜元宝",
+        "edition": "第三版，北京大学出版社 2011",
+        "page": 98,
+        "chapter": "第五章 现代散文的建立和发展"
+      }
+    },
+    "book_groups": [
+      {
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page_ranges": [
+          "19",
+          "134",
+          "144"
+        ],
+        "page_count": 3,
+        "ref_count": 4,
+        "chapters": [
+          "第一章 文学思潮与运动(一)",
+          "第七章 散文(一)"
+        ]
+      },
+      {
+        "book_id": "chengguangwei-xiandai-3e",
+        "book_short": "程光炜《现代文学史》",
+        "book_abbr": "程",
+        "color": "teal",
+        "title": "中国现代文学史（第三版）",
+        "authors": "程光炜、刘勇、吴晓东、孔庆东、郜元宝",
+        "edition": "第三版，北京大学出版社 2011",
+        "page_ranges": [
+          "48",
+          "52",
+          "98–99"
+        ],
+        "page_count": 4,
+        "ref_count": 6,
+        "chapters": [
+          "第二章 文学革命与白话文学",
+          "第五章 现代散文的建立和发展"
+        ]
+      }
+    ],
+    "stats": {
+      "verified": true,
+      "exact_citations": 10,
+      "total_citations": 10,
+      "books_count": 2,
+      "read_calls": 6
+    },
+    "updated_date": "2026-12-11",
+    "school_count": 2,
+    "school_years": [
+      {
+        "school": "西北师范大学",
+        "year": 2018
+      },
+      {
+        "school": "中国人民大学",
+        "year": 2008
+      }
+    ],
+    "domain": "literature",
+    "subject_label": "中国现当代文学"
+  },
+  {
     "id": "pku-2018-0001",
     "qid": "pku-2018-0001",
     "question": "比较丁玲和张爱玲的小说特色。",
@@ -9663,6 +14592,557 @@
       {
         "school": "北京大学",
         "year": 2018
+      }
+    ],
+    "domain": "literature",
+    "subject_label": "中国现当代文学"
+  },
+  {
+    "id": "rd-0159",
+    "qid": "eq-0657",
+    "question": "名词解释：《故事新编》",
+    "short_topic": "《故事新编》",
+    "year": 2017,
+    "years": [
+      2017,
+      2015,
+      2003
+    ],
+    "form": "名词解释",
+    "effective_form": "名词解释",
+    "display_form": "名词解释",
+    "prompt_version": "v2.5.1",
+    "schools": [
+      "中国人民大学",
+      "湖南师范大学",
+      "四川师范大学"
+    ],
+    "subjects": [
+      "cn_modern_lit"
+    ],
+    "answer_paragraphs": [
+      "《故事新编》是鲁迅创作的现代历史小说集，于1936年1月出版，共收八篇短篇小说。[S3][S41]全书作于1922至1935年间，取材上古神话传说，并涉及先秦儒、道、墨等思想派别。[S16][S41][S43]鲁迅将高居圣殿的神话英雄与古代圣贤拉回日常情景，抹去神圣光环，还原其凡人本相。[S18]他将古人今人打成一片，既赞颂大禹的埋头实干与墨子的“一味行义”，也讽刺空谈与迂腐。[S42][S43]全书借此审视传统思想的现代命运，堪称“关于中国的一则大寓言”。[S43][S52]",
+      "艺术上，《故事新编》打破时空与文体界限，独创古今杂糅的“油滑”手法。[S25][S19]鲁迅借鉴传统戏剧丑角插科打诨，在历史叙事中穿插现代语言与喜剧人物，尝试以杂文入小说。[S25][S19]如《理水》中“文化山”上的学者开口“OK”、闭口“莎士比亚”，以古今错位辛辣揭露其不学无术。[S25][S42]许多篇什还将庄严与荒诞交织消解，如《补天》以荒诞结局消释创世崇高，在诙谐游戏笔墨中透出历史悲凉。[S20][S27][S28]作为鲁迅晚年冲击既有小说规范的实验性作品，全书虽带有某种艺术上的不成熟，却极具超前性。[S17][S28]《故事新编》是中国现代历史小说的开山之作，也是这一小说门类中的杰作。[S52]"
+    ],
+    "answer_chars": 384,
+    "notes": "1. 教材整合与取舍：钱理群等《中国现代文学三十年（第三版）》侧重从“实验性作品”、古今杂糅的“油滑”手法、“以杂文入小说”以及“庄严与荒诞”的交织消解切入，并指出其艺术上的某种不成熟性；程光炜等《中国现代文学史（第三版）》侧重从思想脉络（上古神话与先秦儒、道、墨等派别）、“关于中国的一则大寓言”以及“中国现代历史小说的开山之作”进行定位。答案将两部教材的核心评价互补融合，形成定性、主旨、艺术特征、地位与局限并备的完整结构。\n2. 细节辨析与克制：程光炜教材第64页记《奔月》作于“1926年2月”（实为1926年12月），为避免在名词解释中陷入次要篇目月份细节分歧及“糖葫芦式”篇名堆砌，正文仅概述全书“作于1922至1935年间，共收八篇”，并精选《理水》《补天》两篇代表作展开精要说明。\n3. 自身知识说明：本题全部核心判断、事实与评价均严格依据上述两部现代文学史教材，未使用教材之外的独立论断。",
+    "citation_order": [
+      "S3",
+      "S41",
+      "S16",
+      "S43",
+      "S18",
+      "S42",
+      "S52",
+      "S25",
+      "S19",
+      "S20",
+      "S27",
+      "S28",
+      "S17"
+    ],
+    "citations": {
+      "S3": {
+        "ref": "S3",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 196,
+        "chapter": "第九章 文学思潮与运动(二)"
+      },
+      "S41": {
+        "ref": "S41",
+        "book_id": "chengguangwei-xiandai-3e",
+        "book_short": "程光炜《现代文学史》",
+        "book_abbr": "程",
+        "color": "teal",
+        "title": "中国现代文学史（第三版）",
+        "authors": "程光炜、刘勇、吴晓东、孔庆东、郜元宝",
+        "edition": "第三版，北京大学出版社 2011",
+        "page": 64,
+        "chapter": "第三章 中国现代文学的先驱者——鲁迅"
+      },
+      "S16": {
+        "ref": "S16",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 340,
+        "chapter": "第十七章 鲁迅(二)"
+      },
+      "S43": {
+        "ref": "S43",
+        "book_id": "chengguangwei-xiandai-3e",
+        "book_short": "程光炜《现代文学史》",
+        "book_abbr": "程",
+        "color": "teal",
+        "title": "中国现代文学史（第三版）",
+        "authors": "程光炜、刘勇、吴晓东、孔庆东、郜元宝",
+        "edition": "第三版，北京大学出版社 2011",
+        "page": 64,
+        "chapter": "第三章 中国现代文学的先驱者——鲁迅"
+      },
+      "S18": {
+        "ref": "S18",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 341,
+        "chapter": "第十七章 鲁迅(二)"
+      },
+      "S42": {
+        "ref": "S42",
+        "book_id": "chengguangwei-xiandai-3e",
+        "book_short": "程光炜《现代文学史》",
+        "book_abbr": "程",
+        "color": "teal",
+        "title": "中国现代文学史（第三版）",
+        "authors": "程光炜、刘勇、吴晓东、孔庆东、郜元宝",
+        "edition": "第三版，北京大学出版社 2011",
+        "page": 64,
+        "chapter": "第三章 中国现代文学的先驱者——鲁迅"
+      },
+      "S52": {
+        "ref": "S52",
+        "book_id": "chengguangwei-xiandai-3e",
+        "book_short": "程光炜《现代文学史》",
+        "book_abbr": "程",
+        "color": "teal",
+        "title": "中国现代文学史（第三版）",
+        "authors": "程光炜、刘勇、吴晓东、孔庆东、郜元宝",
+        "edition": "第三版，北京大学出版社 2011",
+        "page": 65,
+        "chapter": "第三章 中国现代文学的先驱者——鲁迅"
+      },
+      "S25": {
+        "ref": "S25",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 341,
+        "chapter": "第十七章 鲁迅(二)"
+      },
+      "S19": {
+        "ref": "S19",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 342,
+        "chapter": "第十七章 鲁迅(二)"
+      },
+      "S20": {
+        "ref": "S20",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 342,
+        "chapter": "第十七章 鲁迅(二)"
+      },
+      "S27": {
+        "ref": "S27",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 343,
+        "chapter": "第十七章 鲁迅(二)"
+      },
+      "S28": {
+        "ref": "S28",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 343,
+        "chapter": "第十七章 鲁迅(二)"
+      },
+      "S17": {
+        "ref": "S17",
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page": 341,
+        "chapter": "第十七章 鲁迅(二)"
+      }
+    },
+    "book_groups": [
+      {
+        "book_id": "qianliqu-sanshinian-3e2024",
+        "book_short": "钱理群《现代文学三十年》",
+        "book_abbr": "钱",
+        "color": "indigo",
+        "title": "中国现代文学三十年（第三版）",
+        "authors": "钱理群、温儒敏、吴福辉",
+        "edition": "第3版，北京大学出版社 2024",
+        "page_ranges": [
+          "196",
+          "340–343"
+        ],
+        "page_count": 5,
+        "ref_count": 9,
+        "chapters": [
+          "第九章 文学思潮与运动(二)",
+          "第十七章 鲁迅(二)"
+        ]
+      },
+      {
+        "book_id": "chengguangwei-xiandai-3e",
+        "book_short": "程光炜《现代文学史》",
+        "book_abbr": "程",
+        "color": "teal",
+        "title": "中国现代文学史（第三版）",
+        "authors": "程光炜、刘勇、吴晓东、孔庆东、郜元宝",
+        "edition": "第三版，北京大学出版社 2011",
+        "page_ranges": [
+          "64–65"
+        ],
+        "page_count": 2,
+        "ref_count": 4,
+        "chapters": [
+          "第三章 中国现代文学的先驱者——鲁迅"
+        ]
+      }
+    ],
+    "stats": {
+      "verified": true,
+      "exact_citations": 15,
+      "total_citations": 15,
+      "books_count": 2,
+      "read_calls": 6
+    },
+    "updated_date": "2026-12-11",
+    "school_count": 3,
+    "school_years": [
+      {
+        "school": "四川师范大学",
+        "year": 2017
+      },
+      {
+        "school": "湖南师范大学",
+        "year": 2015
+      },
+      {
+        "school": "中国人民大学",
+        "year": 2003
+      }
+    ],
+    "domain": "literature",
+    "subject_label": "中国现当代文学"
+  },
+  {
+    "id": "rd-0349",
+    "qid": "eq-0830",
+    "question": "名词解释：革命样板戏",
+    "short_topic": "革命样板戏",
+    "year": 2017,
+    "years": [
+      2017,
+      2015,
+      2010
+    ],
+    "form": "名词解释",
+    "effective_form": "名词解释",
+    "display_form": "名词解释",
+    "prompt_version": "v2.5.1",
+    "schools": [
+      "中国人民大学",
+      "浙江大学",
+      "陕西师范大学"
+    ],
+    "subjects": [
+      "cn_modern_lit"
+    ],
+    "answer_paragraphs": [
+      "“革命样板戏”是“文革”时期国家政治权力推行的官方示范剧目，为公开文学中最显赫的作品[S1][S4][S15]。它多以1964年全国京剧现代戏观摩大会剧目为改编原本，经江青等人直接干预逐步样板化[S4][S6]。1967年5月，《人民日报》开列首批八个“革命样板戏”名单，涵盖京剧、芭蕾舞剧和交响音乐[S6][S66]。代表作有京剧《红灯记》与芭蕾舞剧《红色娘子军》，此后增至十余部，并借舞台、电影和广播普及全国[S6][S8][S24][S26]。",
+      "观念上，“革命样板戏”奉行“根本任务论”，把文艺服务政治极端化，令工农兵“占领”舞台[S15]。表现上，它遵循“三突出”原则，层层凸显主要英雄，以塑造“高、大、全”式人物[S15][S58]。同时推行“三结合”创作方法，使文艺生产纳入政治运作，作家个性表达被全面颠覆[S15][S35]。不过，这些剧目多移植改编自既有作品，汇聚了优秀艺术家对传统程式与现代艺术的利用和改革[S15][S18][S35]。如《红灯记》暗含民间“道魔斗法”隐形结构，使部分剧目在构成上“含混暧昧”，仍具某种审美魅力[S11][S31]。作为极左政治重构文艺“经典”的产物，其规则强行推广至各文体，造成了“文革”公开文学的模式化与荒芜[S1][S8][S15][S23]。"
+    ],
+    "answer_chars": 366,
+    "notes": "1. **教材异同与取舍**：关于“革命样板戏”的首次命名时间，陈思和《中国当代文学史教程（第二版）》认定为1966年12月26日《人民日报》文章《贯彻毛主席文艺路线的光辉样板》（称八个“革命现代样板作品”）[S4][S24]；洪子诚《中国当代文学史（修订版）》则指出1967年《红旗》第6期社论首先正式使用“样板戏”说法，1967年5月31日《人民日报》社论《革命文艺的优秀样板》首次开列“八个革命样板戏”名单[S6][S66]。正文取学界最通用且明确的1967年5月《人民日报》开列首批八个“革命样板戏”名单作为节点。关于后期剧目总数，洪子诚引1974年说法为“十六、七个”[S8]，陈思和记1975年增至“18个”[S24]，正文统合表述为“此后增至十余部”以兼顾两书史实。\n2. **视角整合**：洪子诚教材侧重从“重新构造‘经典’”、国家政治权力与文艺生产关系及文化构成的“含混暧昧”切入[S1][S11][S35]；陈思和教材则突出“根本任务论”“三突出”“三结合”及民间隐形结构（如《红灯记》的“道魔斗法”）[S15][S31]。正文将两书核心考点有机融合，在300–450字篇幅内兼顾源流、特征、双面审美价值与文学史后果。\n3. **自身知识使用**：未引入教材之外的额外事实，所有史实、术语与判断均严格立足洪子诚与陈思和两本教材原文。",
+    "citation_order": [
+      "S1",
+      "S4",
+      "S15",
+      "S6",
+      "S66",
+      "S8",
+      "S24",
+      "S26",
+      "S58",
+      "S35",
+      "S18",
+      "S11",
+      "S31",
+      "S23"
+    ],
+    "citations": {
+      "S1": {
+        "ref": "S1",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 171,
+        "chapter": "第十四章 重新构造“经典”"
+      },
+      "S4": {
+        "ref": "S4",
+        "book_id": "chensihe-dangdai-2e",
+        "book_short": "陈思和《当代文学史教程》",
+        "book_abbr": "陈",
+        "color": "ochre",
+        "title": "中国当代文学史教程（第二版）",
+        "authors": "陈思和",
+        "edition": "第2版，复旦大学出版社 2005",
+        "page": 164,
+        "chapter": "第九章 “文化大革命”时期的文学"
+      },
+      "S15": {
+        "ref": "S15",
+        "book_id": "chensihe-dangdai-2e",
+        "book_short": "陈思和《当代文学史教程》",
+        "book_abbr": "陈",
+        "color": "ochre",
+        "title": "中国当代文学史教程（第二版）",
+        "authors": "陈思和",
+        "edition": "第2版，复旦大学出版社 2005",
+        "page": 167,
+        "chapter": "第九章 “文化大革命”时期的文学"
+      },
+      "S6": {
+        "ref": "S6",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 170,
+        "chapter": "第十四章"
+      },
+      "S66": {
+        "ref": "S66",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 170,
+        "chapter": "第十四章"
+      },
+      "S8": {
+        "ref": "S8",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 170,
+        "chapter": "第十四章"
+      },
+      "S24": {
+        "ref": "S24",
+        "book_id": "chensihe-dangdai-2e",
+        "book_short": "陈思和《当代文学史教程》",
+        "book_abbr": "陈",
+        "color": "ochre",
+        "title": "中国当代文学史教程（第二版）",
+        "authors": "陈思和",
+        "edition": "第2版，复旦大学出版社 2005",
+        "page": 165,
+        "chapter": "第九章 “文化大革命”时期的文学"
+      },
+      "S26": {
+        "ref": "S26",
+        "book_id": "chensihe-dangdai-2e",
+        "book_short": "陈思和《当代文学史教程》",
+        "book_abbr": "陈",
+        "color": "ochre",
+        "title": "中国当代文学史教程（第二版）",
+        "authors": "陈思和",
+        "edition": "第2版，复旦大学出版社 2005",
+        "page": 165,
+        "chapter": "第九章 “文化大革命”时期的文学"
+      },
+      "S58": {
+        "ref": "S58",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 167,
+        "chapter": "第十三章 走向“文革文学”"
+      },
+      "S35": {
+        "ref": "S35",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 173,
+        "chapter": "第十四章 重新构造“经典”"
+      },
+      "S18": {
+        "ref": "S18",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 172,
+        "chapter": "第十四章 重新构造“经典”"
+      },
+      "S11": {
+        "ref": "S11",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 174,
+        "chapter": "第十四章 重新构造“经典”"
+      },
+      "S31": {
+        "ref": "S31",
+        "book_id": "chensihe-dangdai-2e",
+        "book_short": "陈思和《当代文学史教程》",
+        "book_abbr": "陈",
+        "color": "ochre",
+        "title": "中国当代文学史教程（第二版）",
+        "authors": "陈思和",
+        "edition": "第2版，复旦大学出版社 2005",
+        "page": 168,
+        "chapter": "第九章 “文化大革命”时期的文学"
+      },
+      "S23": {
+        "ref": "S23",
+        "book_id": "chensihe-dangdai-2e",
+        "book_short": "陈思和《当代文学史教程》",
+        "book_abbr": "陈",
+        "color": "ochre",
+        "title": "中国当代文学史教程（第二版）",
+        "authors": "陈思和",
+        "edition": "第2版，复旦大学出版社 2005",
+        "page": 164,
+        "chapter": "第九章 “文化大革命”时期的文学"
+      }
+    },
+    "book_groups": [
+      {
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page_ranges": [
+          "167",
+          "170–174"
+        ],
+        "page_count": 6,
+        "ref_count": 8,
+        "chapters": [
+          "第十四章 重新构造“经典”",
+          "第十四章",
+          "第十三章 走向“文革文学”"
+        ]
+      },
+      {
+        "book_id": "chensihe-dangdai-2e",
+        "book_short": "陈思和《当代文学史教程》",
+        "book_abbr": "陈",
+        "color": "ochre",
+        "title": "中国当代文学史教程（第二版）",
+        "authors": "陈思和",
+        "edition": "第2版，复旦大学出版社 2005",
+        "page_ranges": [
+          "164–165",
+          "167–168"
+        ],
+        "page_count": 4,
+        "ref_count": 6,
+        "chapters": [
+          "第九章 “文化大革命”时期的文学"
+        ]
+      }
+    ],
+    "stats": {
+      "verified": true,
+      "exact_citations": 20,
+      "total_citations": 20,
+      "books_count": 2,
+      "read_calls": 8
+    },
+    "updated_date": "2026-12-11",
+    "school_count": 3,
+    "school_years": [
+      {
+        "school": "中国人民大学",
+        "year": 2017
+      },
+      {
+        "school": "浙江大学",
+        "year": 2015
+      },
+      {
+        "school": "陕西师范大学",
+        "year": 2015
+      },
+      {
+        "school": "中国人民大学",
+        "year": 2010
       }
     ],
     "domain": "literature",
@@ -10507,6 +15987,275 @@
     ],
     "subjects": [
       "cn_modern_lit"
+    ],
+    "domain": "literature",
+    "subject_label": "中国现当代文学"
+  },
+  {
+    "id": "rd-0105",
+    "qid": "eq-0604",
+    "question": "名词解释：《青春之歌》",
+    "short_topic": "《青春之歌》",
+    "year": 2015,
+    "years": [
+      2015,
+      2013,
+      2002
+    ],
+    "form": "名词解释",
+    "effective_form": "名词解释",
+    "display_form": "名词解释",
+    "prompt_version": "v2.5.1",
+    "schools": [
+      "中国人民大学",
+      "北京师范大学",
+      "四川大学"
+    ],
+    "subjects": [
+      "cn_modern_lit"
+    ],
+    "answer_paragraphs": [
+      "《青春之歌》是杨沫1958年出版的革命历史长篇小说，写知识分子在革命中的“成长史”[S5][S7][S14][S94]。作品带有“自叙传”色彩，以“九·一八”事变至“一二·九”运动为背景，围绕林道静展开[S17]。她逃离家庭后获余永泽救助，又受卢嘉川、江华等共产党人启蒙[S17]。认清余永泽的平庸自私后，她与之决裂并投身抗日救亡，成长为无产阶级革命者[S17]。小说指认知识分子唯有经受思想改造、投入工农大众的集体斗争，才能证明生命价值[S21]。其中隐含的女性命运主题则被淡化，主要作阶级立场转变处理[S21]。作品对林道静心理刻画细致真切，但后半部结构略嫌松散，语言缺乏个性[S17]。",
+      "《青春之歌》初版畅销并搬上银幕，与《小城春秋》被称为“一北一南，互相辉映”[S16][S17]。1959年，《中国青年》《文艺报》就作品的小资产阶级立场及脱离工农展开论争[S3][S22]。茅盾、何其芳等批评家多从写实“文学性”出发予以保护[S30]。杨沫于1960年推出修改本，删削部分“小资产阶级感情”，增补深泽县与工农结合等章节[S6][S23]。小说确立了知识分子“与工农相结合”的成长范式，其论争也折射出当代政治规范与写实文学的张力[S21][S30][S39]。"
+    ],
+    "answer_chars": 378,
+    "notes": "本题主要依据洪子诚《中国当代文学史（修订版）》第八章第五节“《青春之歌》及其讨论”的专节论述，同时参校陈思和《中国当代文学史教程（第二版）》第四章将《青春之歌》归入“现代历史题材创作”代表作及第四节以林道静“与工农相结合”作为知识分子典型参照的评价。两本教材在题材归属上命名略有差异（洪本称“革命历史小说”，陈本称“现代历史题材创作”），本题采用考研高频通行概念“革命历史长篇小说”，并兼采陈本对林道静“与工农相结合”典型意义的概括。因名词解释篇幅严格限定在300–450字，故舍去杨沫生平细节、后两部续作《芳菲之歌》《英华之歌》、“文革”期间被批为“毒草”以及80年代后关于修改本得失的分歧等次要内容，集中呈现成书定性、林道静成长线索、主题意蕴、艺术得失、1959年论争与修改及文学史地位。全篇判断均出自所查教材，未额外引入无书证的自身知识。",
+    "citation_order": [
+      "S5",
+      "S7",
+      "S14",
+      "S94",
+      "S17",
+      "S21",
+      "S16",
+      "S3",
+      "S22",
+      "S30",
+      "S6",
+      "S23",
+      "S39"
+    ],
+    "citations": {
+      "S5": {
+        "ref": "S5",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 369,
+        "chapter": "第二十七章 90 年代的小说"
+      },
+      "S7": {
+        "ref": "S7",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 105,
+        "chapter": "第八章 对历史的叙述"
+      },
+      "S14": {
+        "ref": "S14",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 95,
+        "chapter": "第八章 对历史的叙述"
+      },
+      "S94": {
+        "ref": "S94",
+        "book_id": "chensihe-dangdai-2e",
+        "book_short": "陈思和《当代文学史教程》",
+        "book_abbr": "陈",
+        "color": "ochre",
+        "title": "中国当代文学史教程（第二版）",
+        "authors": "陈思和",
+        "edition": "第2版，复旦大学出版社 2005",
+        "page": 74,
+        "chapter": "第四章 重建现代历史的叙事"
+      },
+      "S17": {
+        "ref": "S17",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 106,
+        "chapter": "第八章 对历史的叙述"
+      },
+      "S21": {
+        "ref": "S21",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 107,
+        "chapter": "第八章 对历史的叙述"
+      },
+      "S16": {
+        "ref": "S16",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 106,
+        "chapter": "第八章 对历史的叙述"
+      },
+      "S3": {
+        "ref": "S3",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 371,
+        "chapter": "第二十七章 90 年代的小说"
+      },
+      "S22": {
+        "ref": "S22",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 107,
+        "chapter": "第八章 对历史的叙述"
+      },
+      "S30": {
+        "ref": "S30",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 108,
+        "chapter": "第八章 对历史的叙述"
+      },
+      "S6": {
+        "ref": "S6",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 372,
+        "chapter": "第二十七章 90 年代的小说"
+      },
+      "S23": {
+        "ref": "S23",
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page": 108,
+        "chapter": "第八章 对历史的叙述"
+      },
+      "S39": {
+        "ref": "S39",
+        "book_id": "chensihe-dangdai-2e",
+        "book_short": "陈思和《当代文学史教程》",
+        "book_abbr": "陈",
+        "color": "ochre",
+        "title": "中国当代文学史教程（第二版）",
+        "authors": "陈思和",
+        "edition": "第2版，复旦大学出版社 2005",
+        "page": 87,
+        "chapter": "第四章 重建现代历史的叙事"
+      }
+    },
+    "book_groups": [
+      {
+        "book_id": "hongzicheng-dangdai-revised",
+        "book_short": "洪子诚《当代文学史》",
+        "book_abbr": "洪",
+        "color": "crimson",
+        "title": "中国当代文学史（修订版）",
+        "authors": "洪子诚",
+        "edition": "第2版，北京大学出版社 2007",
+        "page_ranges": [
+          "95",
+          "105–108",
+          "369",
+          "371–372"
+        ],
+        "page_count": 8,
+        "ref_count": 11,
+        "chapters": [
+          "第二十七章 90 年代的小说",
+          "第八章 对历史的叙述"
+        ]
+      },
+      {
+        "book_id": "chensihe-dangdai-2e",
+        "book_short": "陈思和《当代文学史教程》",
+        "book_abbr": "陈",
+        "color": "ochre",
+        "title": "中国当代文学史教程（第二版）",
+        "authors": "陈思和",
+        "edition": "第2版，复旦大学出版社 2005",
+        "page_ranges": [
+          "74",
+          "87"
+        ],
+        "page_count": 2,
+        "ref_count": 2,
+        "chapters": [
+          "第四章 重建现代历史的叙事"
+        ]
+      }
+    ],
+    "stats": {
+      "verified": true,
+      "exact_citations": 13,
+      "total_citations": 13,
+      "books_count": 2,
+      "read_calls": 10
+    },
+    "updated_date": "2026-12-11",
+    "school_count": 3,
+    "school_years": [
+      {
+        "school": "四川大学",
+        "year": 2015
+      },
+      {
+        "school": "北京师范大学",
+        "year": 2013
+      },
+      {
+        "school": "中国人民大学",
+        "year": 2002
+      }
     ],
     "domain": "literature",
     "subject_label": "中国现当代文学"
