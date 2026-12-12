@@ -9,7 +9,7 @@
   "domain": "qiweibook.cn",
   "repo": "qiwei-book2qa",
   "license": "CC BY-NC-SA 4.0",
-  "updated_at": "2026-12-12 01:35",
+  "updated_at": "2026-12-12 11:36",
   "sharded": true,
   "items_base_path": "./data/items",
   "subjects": [
@@ -18,36 +18,36 @@
       "domain": "literature",
       "label": "中国现当代文学",
       "short_label": "现当代文学",
-      "question_count": 152
+      "question_count": 172
     }
   ],
   "stats": {
-    "total_questions": 152,
-    "total_exact_citations": 3332,
-    "total_citations": 3335,
-    "cross_book_questions": 149,
-    "cross_book_ratio": 0.9803,
+    "total_questions": 172,
+    "total_exact_citations": 3670,
+    "total_citations": 3673,
+    "cross_book_questions": 168,
+    "cross_book_ratio": 0.9767,
     "form_counts": {
-      "名词解释": 39,
+      "名词解释": 57,
       "论述": 34,
-      "简答": 26,
+      "简答": 28,
       "其他": 4,
       "比较": 5,
       "主观题": 44
     },
     "effective_form_counts": {
-      "名词解释": 39,
+      "名词解释": 57,
       "论述": 63,
-      "简答": 50
+      "简答": 52
     },
     "display_form_counts": {
-      "名词解释": 39,
+      "名词解释": 57,
       "论述": 58,
-      "简答": 50,
+      "简答": 52,
       "比较": 5
     },
     "prompt_version_counts": {
-      "v2.5.1": 42,
+      "v2.5.1": 62,
       "v2.4": 20,
       "v2.1.1-expert-refined": 2,
       "v2.1": 4,
@@ -56,55 +56,62 @@
       "v2.3": 5
     },
     "subject_counts": {
-      "cn_modern_lit": 152
+      "cn_modern_lit": 172
     },
-    "schools_count": 46,
+    "schools_count": 53,
     "school_counts": {
-      "中国人民大学": 124,
-      "北京师范大学": 10,
-      "上海师范大学": 6,
-      "福建师范大学": 6,
+      "中国人民大学": 143,
+      "北京师范大学": 11,
+      "上海师范大学": 7,
+      "河北大学": 7,
+      "福建师范大学": 7,
       "南开大学": 5,
       "四川大学": 5,
       "安徽师范大学": 5,
       "广西民族大学": 5,
-      "河北大学": 5,
       "湖南师范大学": 5,
       "华东师范大学": 4,
+      "安徽大学": 4,
       "浙江大学": 4,
       "西北师范大学": 4,
+      "中央民族大学": 3,
       "北京大学": 3,
       "南京师范大学": 3,
+      "吉林大学": 3,
+      "浙江师范大学": 3,
       "辽宁师范大学": 3,
+      "陕西师范大学": 3,
       "上海外国语大学": 2,
-      "中央民族大学": 2,
+      "上海大学": 2,
       "中山大学": 2,
       "云南大学": 2,
       "华中师范大学": 2,
       "南京大学": 2,
-      "吉林大学": 2,
-      "安徽大学": 2,
+      "广西师范大学": 2,
+      "暨南大学": 2,
       "江南大学": 2,
+      "江苏师范大学": 2,
       "河南大学": 2,
       "综合高频题": 2,
+      "西南大学": 2,
       "郑州大学": 2,
-      "陕西师范大学": 2,
-      "上海大学": 1,
       "东北师范大学": 1,
       "兰州大学": 1,
       "华南师范大学": 1,
       "南昌大学": 1,
       "厦门大学": 1,
       "四川师范大学": 1,
+      "宝鸡文理学院": 1,
       "山东师范大学": 1,
-      "广西师范大学": 1,
-      "暨南大学": 1,
+      "广西大学": 1,
+      "延安大学": 1,
       "武汉大学": 1,
       "沈阳师范大学": 1,
-      "浙江师范大学": 1,
       "湖南理工学院": 1,
-      "西南大学": 1,
+      "西南民族大学": 1,
       "重庆三峡学院": 1,
+      "长沙理工大学": 1,
+      "闽南师范大学": 1,
       "首都师范大学": 1
     }
   },
@@ -121,7 +128,7 @@
       "authors": "钱理群、温儒敏、吴福辉",
       "edition": "第3版，北京大学出版社 2024",
       "field": "中国现代文学",
-      "question_count": 97
+      "question_count": 110
     },
     {
       "book_id": "chengguangwei-xiandai-3e",
@@ -135,7 +142,7 @@
       "authors": "程光炜、刘勇、吴晓东、孔庆东、郜元宝",
       "edition": "第三版，北京大学出版社 2011",
       "field": "中国现代文学",
-      "question_count": 94
+      "question_count": 107
     },
     {
       "book_id": "hongzicheng-dangdai-revised",
@@ -149,7 +156,7 @@
       "authors": "洪子诚",
       "edition": "第2版，北京大学出版社 2007",
       "field": "中国当代文学",
-      "question_count": 106
+      "question_count": 119
     },
     {
       "book_id": "chensihe-dangdai-2e",
@@ -163,7 +170,7 @@
       "authors": "陈思和",
       "edition": "第2版，复旦大学出版社 2005",
       "field": "中国当代文学",
-      "question_count": 81
+      "question_count": 92
     }
   ]
 }
